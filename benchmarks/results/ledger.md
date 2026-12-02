@@ -36,6 +36,16 @@ References for speaker attribution are full-context model output, not human labe
 | 2026-12-03 | v2 end to end | zh 30 s wall / RTF | 22.2 s / 0.74 | **9.1 s / 0.30**, same output | LiteRT-LM C API, CPU 4 thr | `s23/litertlm/v2_zh_first30s_cpu.txt` |
 | 2026-12-03 | v2 end to end | peak RSS (jfk) | 2.08 GB | 1.57 GB | VmHWM | `s23/litertlm/` |
 
+## Head-to-head vs Google's Gallery audio models (same phone, same LiteRT-LM runtime, FLEURS 100+100 clips)
+
+| date | system | Mandarin CER (median clip) | English WER (median clip) | s / clip zh / en | peak RAM | size | evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-03 | **MOSS-TD Edge v2** | **4.9% (2.0%)** | **7.2% (4.2%)** | 9.7 / 10.1 | **1.46 GB** | **1.1 GB** | `docs/asr_head_to_head.md` |
+| 2026-12-03 | Gemma-4-E4B-it | 15.0% (10.3%) | 10.0% (7.3%) | 9.3 / 8.6 | 2.8-2.9 GB | 3.7 GB | `s23/asr/` |
+| 2026-12-03 | Gemma-3n-E2B-it | 31.4% (15.7%) | 10.1% (7.4%) | 9.1 / 8.5 | 2.9 GB | 3.7 GB | `s23/asr/` |
+
+Normalized scores (numerals, glosses, Whisper EN normalizer; raw in the doc). Gemma used its shipped default sampler.
+
 ## Pending rows
 - v2 inside Gallery (TTFT on the same kind of clip as v1's 13.8 s).
-- Head-to-head vs Google's Gemma-3n-E2B / Gemma-4-E4B in Gallery's Audio Scribe: CER/WER on human-labeled clips, latency, RAM.
+- Multi-speaker accuracy with human labels (AISHELL-4 / AMI): diarization error, speaker-attributed CER/WER.

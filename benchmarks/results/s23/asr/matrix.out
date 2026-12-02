@@ -1,0 +1,31 @@
+cooled to 41C after 25 s
+start 02:11:51 soc=41C model=/sdcard/Android/data/com.google.ai.edge.gallery/files/Gemma_3n_E2B_it/20260218/gemma-3n-E2B-it-int4.litertlm lang=cmn_hans_cn backend=cpu n=100
+exit=0 end 02:27:01 soc=56C
+asr_gemma3n_e2b_cmn_hans_cn.stats:STATS backend=cpu threads=4 windows=100 init_s=1.38 run_s=906.44 mean_win_s=9.064 worst_win_s=35.006 audio_s=0.0 rtf=-1.000 decode_tokens=0 decode_tok_s=-1.00 peak_rss_mb=2938
+asr_gemma3n_e2b_cmn_hans_cn.log:[init] 1.38 s  VmHWM=809 MB
+cooled to 41C after 55 s
+start 02:27:57 soc=41C model=/sdcard/Android/data/com.google.ai.edge.gallery/files/Gemma_3n_E2B_it/20260218/gemma-3n-E2B-it-int4.litertlm lang=en_us backend=cpu n=100
+exit=0 end 02:42:06 soc=56C
+asr_gemma3n_e2b_en_us.stats:STATS backend=cpu threads=4 windows=100 init_s=1.45 run_s=846.04 mean_win_s=8.460 worst_win_s=14.626 audio_s=0.0 rtf=-1.000 decode_tokens=0 decode_tok_s=-1.00 peak_rss_mb=2892
+asr_gemma3n_e2b_en_us.log:[init] 1.45 s  VmHWM=809 MB
+cooled to 41C after 45 s
+start 02:42:52 soc=41C model=/sdcard/Android/data/com.google.ai.edge.gallery/files/Gemma_4_E4B_it/28299f30ee4d43294517a4ac93abd6163412f07f/gemma-4-E4B-it.litertlm lang=cmn_hans_cn backend=cpu n=100
+exit=0 end 02:58:32 soc=55C
+asr_gemma4_e4b_cmn_hans_cn.stats:STATS backend=cpu threads=4 windows=100 init_s=8.62 run_s=929.30 mean_win_s=9.293 worst_win_s=18.565 audio_s=0.0 rtf=-1.000 decode_tokens=0 decode_tok_s=-1.00 peak_rss_mb=2892
+asr_gemma4_e4b_cmn_hans_cn.log:[init] 8.62 s  VmHWM=745 MB
+cooled to 42C after 30 s
+start 02:59:02 soc=41C model=/sdcard/Android/data/com.google.ai.edge.gallery/files/Gemma_4_E4B_it/28299f30ee4d43294517a4ac93abd6163412f07f/gemma-4-E4B-it.litertlm lang=en_us backend=cpu n=100
+exit=0 end 03:13:26 soc=57C
+asr_gemma4_e4b_en_us.stats:STATS backend=cpu threads=4 windows=100 init_s=1.65 run_s=860.17 mean_win_s=8.602 worst_win_s=22.254 audio_s=0.0 rtf=-1.000 decode_tokens=0 decode_tok_s=-1.00 peak_rss_mb=2811
+asr_gemma4_e4b_en_us.log:[init] 1.65 s  VmHWM=546 MB
+cooled to 42C after 100 s
+start 03:15:07 soc=41C model=MOSS-TD-Edge_q8.litertlm lang=cmn_hans_cn backend=cpu n=100
+exit=0 end 03:31:23 soc=58C
+asr_mossv2b_cmn_hans_cn.stats:STATS backend=cpu threads=4 windows=100 init_s=0.70 run_s=973.90 mean_win_s=9.739 worst_win_s=13.388 audio_s=0.0 rtf=-1.000 decode_tokens=0 decode_tok_s=-1.00 peak_rss_mb=1463
+asr_mossv2b_cmn_hans_cn.log:[init] 0.70 s  VmHWM=549 MB
+cooled to 41C after 50 s
+start 03:32:14 soc=42C model=MOSS-TD-Edge_q8.litertlm lang=en_us backend=cpu n=100
+exit=0 end 03:49:09 soc=59C
+asr_mossv2b_en_us.stats:STATS backend=cpu threads=4 windows=100 init_s=0.76 run_s=1012.54 mean_win_s=10.125 worst_win_s=15.480 audio_s=0.0 rtf=-1.000 decode_tokens=0 decode_tok_s=-1.00 peak_rss_mb=1464
+asr_mossv2b_en_us.log:[init] 0.76 s  VmHWM=549 MB
+ALL DONE

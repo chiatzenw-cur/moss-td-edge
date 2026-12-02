@@ -1,0 +1,8 @@
+﻿STATS backend=cpu threads=4 windows=100 init_s=1.38 run_s=906.44 mean_win_s=9.064 worst_win_s=35.006 audio_s=0.0 rtf=-1.000 decode_tokens=0 decode_tok_s=-1.00 peak_rss_mb=2938
+STATS backend=cpu threads=4 windows=100 init_s=1.45 run_s=846.04 mean_win_s=8.460 worst_win_s=14.626 audio_s=0.0 rtf=-1.000 decode_tokens=0 decode_tok_s=-1.00 peak_rss_mb=2892
+STATS backend=cpu threads=4 windows=100 init_s=8.62 run_s=929.30 mean_win_s=9.293 worst_win_s=18.565 audio_s=0.0 rtf=-1.000 decode_tokens=0 decode_tok_s=-1.00 peak_rss_mb=2892
+STATS backend=cpu threads=4 windows=100 init_s=1.65 run_s=860.17 mean_win_s=8.602 worst_win_s=22.254 audio_s=0.0 rtf=-1.000 decode_tokens=0 decode_tok_s=-1.00 peak_rss_mb=2811
+STATS backend=cpu threads=4 windows=100 init_s=0.68 run_s=1002.47 mean_win_s=10.025 worst_win_s=25.789 audio_s=0.0 rtf=-1.000 decode_tokens=0 decode_tok_s=-1.00 peak_rss_mb=1456
+STATS backend=cpu threads=4 windows=100 init_s=1.29 run_s=967.07 mean_win_s=9.671 worst_win_s=19.428 audio_s=0.0 rtf=-1.000 decode_tokens=0 decode_tok_s=-1.00 peak_rss_mb=1457
+STATS backend=cpu threads=4 windows=100 init_s=0.70 run_s=973.90 mean_win_s=9.739 worst_win_s=13.388 audio_s=0.0 rtf=-1.000 decode_tokens=0 decode_tok_s=-1.00 peak_rss_mb=1463
+STATS backend=cpu threads=4 windows=100 init_s=0.76 run_s=1012.54 mean_win_s=10.125 worst_win_s=15.480 audio_s=0.0 rtf=-1.000 decode_tokens=0 decode_tok_s=-1.00 peak_rss_mb=1464

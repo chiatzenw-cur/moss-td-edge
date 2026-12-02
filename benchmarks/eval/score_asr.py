@@ -138,13 +138,16 @@ def main():
         lm = statistics.mean(lats) if lats else float("nan")
         p50 = statistics.median(lats) if lats else float("nan")
         rtf = sum(lats) / secs if secs else float("nan")
+        med = statistics.median(w[0] for w in worst) if worst else float("nan")
+        runaway = sum(1 for w in worst if w[0] > 1.0)  # more edits than reference units: loops / hallucinated runs
         print(f"{name:34s} {100 * E / max(1, N):8.2f}% {100 * E2 / max(1, N2):8.2f}% {len(lats) + fails:6d} "
-              f"{fails:5d} {lm:8.2f}s {p50:7.2f}s {rtf:6.3f}")
+              f"{fails:5d} {lm:8.2f}s {p50:7.2f}s {rtf:6.3f}   clip-median {100 * med:.1f}%, runaway {runaway}")
         for w in sorted(worst, reverse=True)[: a.show]:
             print(f"    {w[0]:.2f} {w[1]}\n      hyp: {w[2][:110]}\n      ref: {w[3][:110]}")
         summary.append({"system": name, "lang": a.lang, f"{metric.lower()}_raw": round(100 * E / max(1, N), 2),
                         f"{metric.lower()}_norm": round(100 * E2 / max(1, N2), 2), "clips": len(lats) + fails,
-                        "fail": fails, "lat_mean_s": round(lm, 2), "lat_p50_s": round(p50, 2), "rtf": round(rtf, 3)})
+                        "fail": fails, "clip_median": round(100 * med, 2), "runaway": runaway,
+                        "lat_mean_s": round(lm, 2), "lat_p50_s": round(p50, 2), "rtf": round(rtf, 3)})
     if a.json_out:
         with open(a.json_out, "a", encoding="utf-8") as f:
             for s in summary:
