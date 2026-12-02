@@ -26,6 +26,19 @@ Gallery stats: TTFT 13.8 s, prefill 94.9 tok/s, decode 25.4 tok/s, 143 in / 32 o
 the encoder always processing the full 30 s window (fixed cost) — the obvious next win (GPU encoder / shorter windows).
 Screenshot: `benchmarks/results/s23/litertlm/gallery_audio_scribe.png`.
 
+### v2: 2.4x faster end to end (2026-12-03), `MOSS-TD-Edge_v2.litertlm` (1100.5 MB)
+Op profile of v1's encoder: 10.9 s per call, mostly F32 GEMM (weight-only int8 is dequantized to float by XNNPACK)
+plus 26 EXP ops (from the erf polynomial) left on the slow reference path. Two fixes:
+1. **GELU rebuilt from delegable ops** (`gelu_exact_delegable`: no EXP/SIGN; exp(-y) = 1/sigmoid(y) - 1), still exact
+   to 4.6e-7. XNNPACK partitions 61 -> 9.
+2. **The "runtime zero" was being folded** (`n * 0.0`), so the DFT kernel + mel filterbank were int8 constants: that,
+   not the transformer, is why dynamic int8 lost accuracy. `relu(-n)` cannot be folded -> front end stays float and the
+   dynamic-int8 encoder reaches cosine 0.998-0.999 (same as the engine's q8 encoder), 3.9-4.1 s per call (was 10.9 s).
+
+S23, C API, CPU 4 thr: jfk 8.0 s (RTF 0.73, was 1.73), zh 30 s 9.1 s (RTF 0.30, was 0.74), identical transcripts,
+peak RSS 1.57 GB (was 2.08). GPU backend: LiteRT-LM runs only `prefill_decode` on GPU; the audio encoder stays on CPU,
+so encoder speed on CPU is what sets time to first token. All numbers: `benchmarks/results/ledger.md`.
+
 ### Issues found and fixed while building
 1. **Pending time marker** — markers appear only once the duration reaches them; for n_tok in (62k, 62.5k) the
    remaining audio takes the marker's slots. Caught by the exhaustive layout check (n_tok = 187 failed first).

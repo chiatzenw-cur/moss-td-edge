@@ -1,0 +1,41 @@
+# Metrics ledger: every stage, before -> after
+
+One row per change, numbers as measured on the Samsung S23+ (SM8550) unless noted. Keep adding rows; this is the
+source for the final write-up (`docs/linkedin_story.md`). "Same output" means the transcript text is identical.
+References for speaker attribution are full-context model output, not human labels (human-labeled eval pending).
+
+## C++ engine (our runtime)
+
+| date | stage / change | metric | before | after | how measured | evidence |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11 | Port runs on S23 (q8, CPU 4 thr) | 90 s zh, 3 speakers, RTF | — | 0.62 | engine e2e | `docs/s23_benchmark.md` |
+| 2026-11 | Profiling: where time goes (90 s) | decode share of total | — | 70% (38.9 s of 56 s) | per-stage timers | `docs/decision_log.md` |
+| 2026-11 | XNNPACK weight cache | peak RSS | ~2x | halved | /proc VmHWM | `docs/decision_log.md` |
+| 2026-11 | DFlash v1 -> v2 drafter | Mandarin tokens the drafter can produce | 95.4% (48k vocab) | 100% | vocab coverage | `conversion/spec/vocab_coverage.py` |
+| 2026-11 | Draft cache head-major + GQA folding | draft call latency | 680 ms | 23.6 ms | on-device profile | `docs/spec_decode_results.md` |
+| 2026-11 | Speculative decoding (DFlash2, lossless) | decode tok/s, 90 s zh, q8 | 8.8 | 18.6 (int4: 19.4) | engine, greedy-identical | `docs/spec_decode_results.md` |
+| 2026-11 | Speculative decoding | jfk speed-up | 1x | 3.5x | engine | `docs/spec_decode_results.md` |
+| 2026-11 | Native C++ front end (fully on device) | 90 s zh RTF | 0.62 | 0.38 (34.4 s), same output | engine e2e | `benchmarks/results/s23/zh90s_e2e.txt` |
+| 2026-12 | Long audio: windows + speaker linking | speaker attribution, 5 min / 16 min zh / 17.5 min en | 0.22-0.65 (no linking) | 1.000-0.993 / 0.995 / 0.957 | vs full-context model | `docs/long_audio_results.md` |
+| 2026-12 | Long audio | RTF 5 min / 16 min | — | 0.43 / 0.66-0.77 (thermal) | engine e2e | `docs/long_audio_results.md` |
+| 2026-12 | Competitor: VibeVoice-ASR-Streaming-1.5B | 90 s zh RTF / speakers found | — | 0.53 / 1 ("Speaker 0" for all 3) | LiteRT-LM C API | `benchmarks/results/s23/vibevoice/` |
+
+## `.litertlm` in Google's stock LiteRT-LM runtime / AI Edge Gallery
+
+| date | stage / change | metric | before | after | how measured | evidence |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-02 | v1: first `.litertlm` (w8 encoder) | jfk 11 s / zh 30 s wall, peak RSS | — | 19.0 s (RTF 1.73) / 22.2 s (RTF 0.74), 2.17 GB | LiteRT-LM C API, CPU 4 thr | `docs/litertlm_design.md` |
+| 2026-12-02 | Weight-only int8 encoder (vs dynamic int8) | encoder feature cosine (mean) | 0.95-0.97 | 0.9994-0.9998 | host, vs reference path | `verify_encoder_tflite.py` |
+| 2026-12-03 | Weights kept in each section (Gallery runtime 0.18) | loads in Gallery 1.0.23 | fails (`tflite_weights:tf_lite_embedder`) | loads, 1100 MB (was 944) | Gallery import | `docs/litertlm_design.md` |
+| 2026-12-03 | Runs in stock Gallery, Audio Scribe | 4.6 s clip: TTFT / decode / RAM | — | 13.8 s / 25.4 tok/s / 3.25 GB | Gallery stats panel | `s23/litertlm/gallery_audio_scribe.png` |
+| 2026-12-03 | Profile: v1 encoder per call | encoder latency (30 s window) | — | 10.9 s (F32 GEMM 6.8 s, attention 1.7 s, 26 EXP off-XNNPACK 0.45 s) | benchmark_model op profile | `benchmarks/phone_lm_encoder.sh` |
+| 2026-12-03 | GELU rebuilt from XNNPACK-supported ops (same 5e-7 accuracy) | XNNPACK partitions / encoder latency (w8) | 61 / 10.9 s | 9 / 10.2 s | benchmark_model | `benchmarks/phone_lm_encoder.sh` |
+| 2026-12-03 | Found: converter folded the "runtime zero", so the FFT/mel front end was being int8-quantized | q8 encoder cosine (mean) | 0.95-0.97 | 0.998-0.999 | host, vs reference | `verify_encoder_tflite.py` |
+| 2026-12-03 | v2: dynamic int8 encoder with float front end | encoder latency (30 s window) | 10.9 s | 3.9-4.1 s (2.7x) | benchmark_model | `benchmarks/phone_lm_encoder.sh` |
+| 2026-12-03 | v2 end to end | jfk 11 s wall / RTF | 19.0 s / 1.73 | **8.0 s / 0.73**, same output | LiteRT-LM C API, CPU 4 thr | `s23/litertlm/v2_jfk16k_cpu.txt` |
+| 2026-12-03 | v2 end to end | zh 30 s wall / RTF | 22.2 s / 0.74 | **9.1 s / 0.30**, same output | LiteRT-LM C API, CPU 4 thr | `s23/litertlm/v2_zh_first30s_cpu.txt` |
+| 2026-12-03 | v2 end to end | peak RSS (jfk) | 2.08 GB | 1.57 GB | VmHWM | `s23/litertlm/` |
+
+## Pending rows
+- v2 inside Gallery (TTFT on the same kind of clip as v1's 13.8 s).
+- Head-to-head vs Google's Gemma-3n-E2B / Gemma-4-E4B in Gallery's Audio Scribe: CER/WER on human-labeled clips, latency, RAM.

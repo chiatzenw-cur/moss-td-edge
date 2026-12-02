@@ -59,14 +59,30 @@ def gelu_exact_no_erf(x, approximate="none"):
     return 0.5 * x * (1.0 + _erf(x * 0.7071067811865476))
 
 
-def patch_gelu(module: nn.Module):
-    """Route Whisper's functional and module GELUs through gelu_exact_no_erf (call before tracing)."""
+def gelu_exact_delegable(x, approximate="none"):
+    """Same exact GELU, built only from ops XNNPACK and the GPU delegate run (no EXP, no SIGN).
+    x*erf(x/sqrt2) = |x|*E(|x|/sqrt2) with E(a) = 1 - poly(a)*exp(-a^2), and exp(-y) = 1/sigmoid(y) - 1
+    (y >= 0, abs error ~1e-7). The polynomial version left 26 EXP ops on the slow reference path (~0.45 s)."""
+    ax = torch.abs(x)
+    a = ax * 0.7071067811865476
+    t = 1.0 / (1.0 + 0.3275911 * a)
+    poly = ((((_A[4] * t + _A[3]) * t + _A[2]) * t + _A[1]) * t + _A[0]) * t
+    e = 1.0 / torch.sigmoid(a * a) - 1.0
+    return 0.5 * (x + ax * (1.0 - poly * e))
+
+
+GELU_IMPLS = {"exact": gelu_exact_no_erf, "delegable": gelu_exact_delegable}
+
+
+def patch_gelu(module: nn.Module, mode="exact"):
+    """Route Whisper's functional and module GELUs through the chosen erf-free GELU (call before tracing)."""
     import transformers.activations as act
     import transformers.models.whisper.modeling_whisper as mw
-    mw.nn.functional.gelu = gelu_exact_no_erf  # conv1/conv2 activations call nn.functional.gelu directly
+    fn = GELU_IMPLS[mode]
+    mw.nn.functional.gelu = fn  # conv1/conv2 activations call nn.functional.gelu directly
     for sub in module.modules():
         if isinstance(sub, act.GELUActivation):
-            sub.act = gelu_exact_no_erf
+            sub.act = fn
 
 
 # ----------------------------------------------------------------------------- marker layout
@@ -155,16 +171,20 @@ class LMAudioEncoder(nn.Module):
         re, im = spec[:, :201], spec[:, 201:]
         mel = torch.matmul((re * re + im * im).transpose(1, 2), self.melfb_t + z).transpose(1, 2)  # (1, 80, 3001)
         logm = torch.log10(torch.clamp(mel, min=1e-10))[:, :, :3000]
-        logm = torch.maximum(logm, logm.max() - 8.0)
+        logm = torch.maximum(logm, logm.amax(dim=(1, 2), keepdim=True) - 8.0)
         return (logm + 4.0) / 4.0
 
     @torch.inference_mode()
     def forward(self, audio, mask):
+        # No rank-0 tensors anywhere: the GPU delegate rejects them ("bad input dims size: 0").
         x = audio.reshape(1, N_SLOTS * FRAME)[:, :WIN]
-        z = mask.to(torch.float32).sum() * 0.0                                       # runtime zero (see log_mel)
+        n_valid = mask.to(torch.float32).sum(dim=1)                                  # (1,)
+        # Runtime zero (see log_mel). `n_valid * 0.0` was folded away by the converter (the DFT kernel and filterbank
+        # were quantized anyway); relu(-n) is 0 for n >= 0 but no folding pass can prove it.
+        z = torch.relu(-n_valid)
         emb = self.enc(self.log_mel(x, z))[0]                                        # (375, 1024)
         table = torch.cat([emb, self.digit_emb], 0)                                  # (385, 1024)
-        n_tok = torch.clamp(mask.to(torch.float32).sum(), max=float(N_AUDIO))
+        n_tok = torch.clamp(n_valid, max=float(N_AUDIO))                             # (1,)
         # pending marker (base < n < thr): remaining audio takes its slots (see dynamic_indices)
         pend = ((n_tok > self.base[:, 0]) & (n_tok < self.thr)).to(torch.float32)[:, None]   # (6,1)
         sel = pend * (self.slots[None] >= self.pos).to(torch.float32) \
@@ -174,11 +194,11 @@ class LMAudioEncoder(nn.Module):
         idxf = self.idx * (1.0 - s) + (sel * alt).sum(0)
         idxi = torch.clamp(idxf, 0, N_AUDIO + 9).to(torch.int32)
         feats = torch.index_select(table, 0, idxi)[None]                             # (1, 386, 1024)
-        valid = n_tok + ((n_tok >= self.thr).to(torch.float32) * self.nd).sum()
+        valid = n_tok + ((n_tok >= self.thr).to(torch.float32) * self.nd).sum(dim=0, keepdim=True)  # (1,)
         return {"features": feats, "mask_out": (self.slots < valid)[None]}
 
 
-def verify_encoder_torch(snap, tok_dir, wav):
+def verify_encoder_torch(snap, tok_dir, wav, gelu="exact"):
     """LMAudioEncoder (PyTorch, before conversion) vs the reference path: HF WhisperFeatureExtractor ->
     MossAudioEncoder -> prompt span (build_input_ids order) with digit embeddings, for several clip lengths."""
     import soundfile as sf
@@ -203,7 +223,7 @@ def verify_encoder_torch(snap, tok_dir, wav):
             else:
                 ref.append(emb_w[t])
         refs[secs] = (x, n_tok, torch.stack(ref))
-    patch_gelu(m)  # the exported graph uses the erf-free exact GELU
+    patch_gelu(m, gelu)  # the exported graph uses an erf-free GELU
     for secs in lengths:
         x, n_tok, ref = refs[secs]
         a = torch.zeros(1, N_SLOTS * FRAME)
@@ -228,12 +248,13 @@ def qsuffix(quantize):
     return "w8" if quantize == "weight_only_int8" else port_export.suffix(quantize)
 
 
-def export_encoder(snap, tok_dir, out, quantize):
+def export_encoder(snap, tok_dir, out, quantize, gelu="exact"):
     m = LMAudioEncoder(snap, tok_dir)
-    patch_gelu(m)
+    patch_gelu(m, gelu)
     kw = {"audio": torch.zeros(1, N_SLOTS, FRAME), "mask": torch.ones(1, N_SLOTS, dtype=torch.bool)}
     edge = litert_torch.signature("encode", m, sample_kwargs=kw).convert(quant_config=qconfig(quantize))
-    p = os.path.join(out, f"moss_td_lm_audio_encoder_{qsuffix(quantize)}.tflite")
+    tag = "" if gelu == "exact" else f"_{gelu}"
+    p = os.path.join(out, f"moss_td_lm_audio_encoder_{qsuffix(quantize)}{tag}.tflite")
     edge.export(p)
     return p
 
@@ -301,6 +322,9 @@ def main():
     ap.add_argument("--quantize", default="dynamic_int8",
                     choices=["none", "fp16", "dynamic_int8", "weight_only_int8", "dynamic_int4_block32",
                              "dynamic_int4_block128"])
+    ap.add_argument("--gelu", default="delegable", choices=sorted(GELU_IMPLS),
+                    help="encoder GELU (both exact to 5e-7): delegable (XNNPACK/GPU ops only; default) or exact (v1, "
+                         "polynomial with EXP that XNNPACK leaves on the reference path)")
     ap.add_argument("--kv-len", type=int, default=1024)
     ap.add_argument("--prefill-lens", default="128,512")
     ap.add_argument("--out", default="/root/models/lm")
@@ -310,10 +334,10 @@ def main():
     lens = [int(x) for x in a.prefill_lens.split(",")]
     if a.component == "check":
         check_layout(AutoTokenizer.from_pretrained(a.tok))
-        verify_encoder_torch(a.snap, a.tok, a.wav)
+        verify_encoder_torch(a.snap, a.tok, a.wav, a.gelu)
         return
     if a.component == "encoder":
-        p = export_encoder(a.snap, a.tok, a.out, a.quantize)
+        p = export_encoder(a.snap, a.tok, a.out, a.quantize, a.gelu)
     elif a.component == "embedder":
         p = export_embedder(a.snap, a.out, a.quantize, lens)
     else:

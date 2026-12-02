@@ -147,7 +147,9 @@ def main():
     ap.add_argument("--build", action="store_true")
     ap.add_argument("--q", default="q8")
     ap.add_argument("--kv", type=int, default=1024)
-    ap.add_argument("--enc-q", default="w8", help="encoder file suffix (w8 = weight-only int8)")
+    ap.add_argument("--enc-q", default="q8_delegable",
+                    help="encoder file suffix: q8_delegable (dynamic int8, float front end; default, 2.7x faster) or "
+                         "w8 (weight-only int8, v1)")
     ap.add_argument("--lm-dir", default="/root/models/lm")
     ap.add_argument("--out", default="/root/models/lm/MOSS-TD-Edge_q8.litertlm")
     ap.add_argument("--dedupe", action="store_true",
