@@ -15,6 +15,11 @@ Transcripts: `benchmarks/results/s23/litertlm/`. Build: `conversion/litertlm/` (
 `build_litertlm.py`), checks: `--component check` (marker layout for all 375 lengths + graph vs reference),
 `verify_encoder_tflite.py` (exported graph vs reference).
 
+**Gallery build** (`build_litertlm.py --build`, default since 2026-12-03): `MOSS-TD-Edge_q8_gallery.litertlm`, 1100.1 MB,
+weights kept inside each model section. The deduplicated 944 MB file (`--dedupe`) stores the tied embedding in a shared
+`TFLiteWeights` section, which needs LiteRT-LM runtime >= 0.19.0; Gallery 1.0.23 (runtime 0.18.1) fails with
+`Failed to open tflite_weights:tf_lite_embedder`. The 1100 MB file gives the same jfk transcript on the S23 (C API, RTF 1.39).
+
 ### Issues found and fixed while building
 1. **Pending time marker** — markers appear only once the duration reaches them; for n_tok in (62k, 62.5k) the
    remaining audio takes the marker's slots. Caught by the exhaustive layout check (n_tok = 187 failed first).

@@ -91,7 +91,7 @@ def check():
     print("template ok: renders the exact MOSS-TD training prompt (user text ignored)")
 
 
-def build(q, kv, lm_dir, out, enc_q=None):
+def build(q, kv, lm_dir, out, enc_q=None, dedupe=False):
     enc_q = enc_q or q
     stage = os.path.join(lm_dir, "stage")
     os.makedirs(stage, exist_ok=True)
@@ -130,6 +130,12 @@ data_path = "{lm_dir}/moss_td_lm_audio_encoder_{enc_q}.tflite"
     with open(tp, "w", encoding="utf-8") as f:
         f.write(toml)
     cmd = [sys.executable, "-m", "litert_lm_builder.litertlm_builder_cli", "toml", "--path", tp, "output", "--path", out]
+    # Builder 0.20 defaults to moving weights into shared TFLiteWeights sections (dedupes the tied embedding, -155 MB)
+    # but those need runtime >= 0.19.0; Gallery 1.0.23 ships 0.18.1 ("Failed to open tflite_weights:tf_lite_embedder").
+    if dedupe:
+        cmd += ["--dedupe-shared-weights", "true"]
+    else:
+        cmd += ["--weights-in-model-graph", "true", "--dedupe-shared-weights", "false"]
     print(" ".join(cmd))
     subprocess.run(cmd, check=True)
     print(f"built {out}: {os.path.getsize(out) / 1e6:.1f} MB")
@@ -144,11 +150,13 @@ def main():
     ap.add_argument("--enc-q", default="w8", help="encoder file suffix (w8 = weight-only int8)")
     ap.add_argument("--lm-dir", default="/root/models/lm")
     ap.add_argument("--out", default="/root/models/lm/MOSS-TD-Edge_q8.litertlm")
+    ap.add_argument("--dedupe", action="store_true",
+                    help="share the tied embedding across sections (smaller, needs LiteRT-LM runtime >= 0.19.0)")
     a = ap.parse_args()
     if a.check:
         check()
     if a.build:
-        build(a.q, a.kv, a.lm_dir, a.out, a.enc_q)
+        build(a.q, a.kv, a.lm_dir, a.out, a.enc_q, a.dedupe)
 
 
 if __name__ == "__main__":
