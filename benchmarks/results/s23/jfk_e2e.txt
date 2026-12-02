@@ -1,0 +1,4 @@
+[0.28][S01] And so, my fellow Americans,[2.32][3.22][S01] ask not what your country can do for you,[7.71][8.12][S01] ask what you can do for your country.[10.59]
+[   0.28 -    2.32] S01  And so, my fellow Americans,
+[   3.22 -    7.71] S01  ask not what your country can do for you,
+[   8.12 -   10.59] S01  ask what you can do for your country.

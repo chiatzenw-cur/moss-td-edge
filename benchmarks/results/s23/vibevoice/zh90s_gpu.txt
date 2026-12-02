@@ -1,0 +1,31 @@
+{"role":"assistant","content":[{"type":"text","text":""}]}
+{"role":"assistant","content":[{"type":"text","text":"[Noise] \n Speaker 0:各位"}]}
+{"role":"assistant","content":[{"type":"text","text":"同学大家好，大家新年"}]}
+{"role":"assistant","content":[{"type":"text","text":"快乐。今天进行"}]}
+{"role":"assistant","content":[{"type":"text","text":"全英委员谈话会，处理本"}]}
+{"role":"assistant","content":[{"type":"text","text":"委员、曾明中等"}]}
+{"role":"assistant","content":[{"type":"text","text":"人请求召开临时会，邀"}]}
+{"role":"assistant","content":[{"type":"text","text":"请行政院院长率同，"}]}
+{"role":"assistant","content":[{"type":"text","text":"相关部会所长进行专案"}]}
+{"role":"assistant","content":[{"type":"text","text":"报告，请议事人员先读"}]}
+{"role":"assistant","content":[{"type":"text","text":"提案内容。 \n Speaker 0:本议员曾明中"}]}
+{"role":"assistant","content":[{"type":"text","text":"等 37 人为离京高端疫苗重大"}]}
+{"role":"assistant","content":[{"type":"text","text":"争议，原医宪法第 69 条及立法院组织法"}]}
+{"role":"assistant","content":[{"type":"text","text":"第 6 条第 1 项规定要求本月于 120"}]}
+{"role":"assistant","content":[{"type":"text","text":"年 1 月 5 日星期五召开第 1 法会"}]}
+{"role":"assistant","content":[{"type":"text","text":"期第一次临时会，邀请行政院院长率"}]}
+{"role":"assistant","content":[{"type":"text","text":"同相关部会所长就是否公布保"}]}
+{"role":"assistant","content":[{"type":"text","text":"端合约、是否独立场上及危害全民"}]}
+{"role":"assistant","content":[{"type":"text","text":"健康权益进行专案报告并被质询，"}]}
+{"role":"assistant","content":[{"type":"text","text":"是否有当进行公决。宣读完毕。"}]}
+{"role":"assistant","content":[{"type":"text","text":" \n Speaker 0:报告言会，提案委员"}]}
+{"role":"assistant","content":[{"type":"text","text":" \n Speaker 0:不说明"}]}
+{"role":"assistant","content":[{"type":"text","text":"现在就进行处理，专电"}]}
+{"role":"assistant","content":[{"type":"text","text":"针对委员会其召开临时会，"}]}
+{"role":"assistant","content":[{"type":"text","text":"报告各位，各位委员现有"}]}
+{"role":"assistant","content":[{"type":"text","text":" \n Speaker 0:各位党团协商结论，请议事"}]}
+{"role":"assistant","content":[{"type":"text","text":"人员先读。 \n Speaker 0:立法院党团协"}]}
+{"role":"assistant","content":[{"type":"text","text":"商结论，时间 113 年 1 月 8 日星"}]}
+{"role":"assistant","content":[{"type":"text","text":"期一上午 9 时，地点红楼 302 会议室，"}]}
+{"role":"assistant","content":[{"type":"text","text":"决定事项一： 1 月 9 日星期二"}]}
+{"role":"assistant","content":[{"type":"text","text":"邀请行政院长率同相关部"}]}

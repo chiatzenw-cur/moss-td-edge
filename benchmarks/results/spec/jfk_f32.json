@@ -1,0 +1,33 @@
+{
+ "inputs": "data/engine_inputs/jfk",
+ "prompt_tokens": 227,
+ "greedy": {
+  "prefill_s": 1.515835968000033,
+  "decode_s": 12.225583502999939,
+  "target_calls": 70,
+  "tokens": 70,
+  "text": "[0.28][S01] And so, my fellow Americans,[2.32][3.22][S01] ask not what your country can do for you,[7.71][8.12][S01] ask what you can do for your country.[10.59]"
+ },
+ "spec": {
+  "prefill_s": 1.4673448300000018,
+  "decode_s": 7.500833948000036,
+  "draft_s": 1.6077339370000345,
+  "rounds": 11,
+  "target_calls": 11,
+  "mean_accepted": 5.454545454545454,
+  "tokens_per_round": 6.363636363636363,
+  "accept_hist": [
+   0,
+   0,
+   1,
+   3,
+   0,
+   0,
+   0,
+   7
+  ],
+  "tokens": 70,
+  "text": "[0.28][S01] And so, my fellow Americans,[2.32][3.22][S01] ask not what your country can do for you,[7.71][8.12][S01] ask what you can do for your country.[10.59]"
+ },
+ "identical": true
+}

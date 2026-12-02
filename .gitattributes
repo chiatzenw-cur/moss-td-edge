@@ -1,0 +1,5 @@
+# Keep LF everywhere: scripts run on Android (/system/bin/sh) and in WSL.
+* text=auto eol=lf
+*.tflite binary
+*.bin binary
+*.wav binary

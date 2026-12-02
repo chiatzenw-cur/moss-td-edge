@@ -1,0 +1,21 @@
+# weights & data are downloaded, never committed
+models/
+data/audio/
+*.tflite
+*.litertlm
+*.safetensors
+*.part
+# upstream clones (see docs/upstreams.md for pinned commits)
+third_party/
+# build / env
+.venv/
+__pycache__/
+android/**/build/
+android/.gradle/
+*.apk
+tools/
+# build outputs (binaries, prebuilt third-party .so) and generated data (reproducible from scripts/)
+build/
+data/
+# local working logs
+models/*.log

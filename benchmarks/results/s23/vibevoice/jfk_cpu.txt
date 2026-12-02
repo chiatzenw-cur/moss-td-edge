@@ -1,0 +1,4 @@
+{"role":"assistant","content":[{"type":"text","text":" \n Speaker 0:And so, my fellow Americans, "}]}
+{"role":"assistant","content":[{"type":"text","text":"ask not what your "}]}
+{"role":"assistant","content":[{"type":"text","text":"country can do for you, ask what "}]}
+{"role":"assistant","content":[{"type":"text","text":"you can do for your country."}]}

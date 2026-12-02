@@ -1,0 +1,21 @@
+##### CLIP=jfk DEC=moss_td_decoder_spec_q8_ekv2048.tflite EXTRA=--weight-cache
+=== jfk greedy (moss_td_decoder_spec_q8_ekv2048.tflite --weight-cache)
+  soc_temp=33C load1=2.94 avail_mb=1973
+STATS encoder_s=3.43 prefill_s=1.79 prompt_tokens=227 decode_s=7.64 new_tokens=71 tok_per_s=9.29 peak_rss_mb=1168
+=== jfk spec (moss_td_decoder_spec_q8_ekv2048.tflite --weight-cache)
+  soc_temp=38C load1=2.88 avail_mb=2666
+STATS encoder_s=3.04 prefill_s=1.43 prompt_tokens=227 decode_s=2.18 new_tokens=71 tok_per_s=32.50 peak_rss_mb=1390
+SPEC rounds=12 tokens_per_round=5.92 mean_accepted=4.92 draft_s=0.24 unary_s=0.12 select_s=0.11 verify_s=1.52 verify_logits_s=0.18 hist=[0,1,2,1,1,0,2,5]
+IDENTICAL tokens: yes
+##### CLIP=jfk DEC=moss_td_decoder_spec_q4b32_ekv2048.tflite EXTRA=--weight-cache
+=== jfk greedy (moss_td_decoder_spec_q4b32_ekv2048.tflite --weight-cache)
+  soc_temp=40C load1=2.81 avail_mb=2856
+STATS encoder_s=3.07 prefill_s=1.94 prompt_tokens=227 decode_s=7.19 new_tokens=71 tok_per_s=9.88 peak_rss_mb=981
+=== jfk spec (moss_td_decoder_spec_q4b32_ekv2048.tflite --weight-cache)
+  soc_temp=42C load1=2.75 avail_mb=2971
+STATS encoder_s=3.12 prefill_s=1.77 prompt_tokens=227 decode_s=2.37 new_tokens=71 tok_per_s=29.93 peak_rss_mb=1200
+SPEC rounds=13 tokens_per_round=5.46 mean_accepted=4.46 draft_s=0.33 unary_s=0.13 select_s=0.04 verify_s=1.68 verify_logits_s=0.20 hist=[2,1,2,0,1,0,0,7]
+IDENTICAL tokens: yes
+12-02 00:12:15.098  1264  1264 D io_stats: !@ Read_top(KB): moss_td_engine(25268) 31680 martsuggestions(27515) 6852 kworker/u16:5(14978) 4880
+12-02 00:12:19.100  1264  1264 D io_stats: !@ Read_top(KB): moss_td_engine(25268) 244944 ndroid.calendar(21391) 5676 kworker/u16:1(15145) 5120
+12-02 00:12:39.113  1264  1264 D io_stats: !@ Read_top(KB): com.tencent.mm(4126) 2272 moss_td_engine(25405) 2152 id.gms.unstable(17635) 1496

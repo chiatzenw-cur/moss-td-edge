@@ -1,0 +1,19 @@
+##### CLIP=zh90s DEC=moss_td_decoder_spec_q8_ekv2048.tflite EXTRA=--weight-cache
+=== zh90s greedy (moss_td_decoder_spec_q8_ekv2048.tflite --weight-cache)
+  soc_temp=39C load1=1.63 avail_mb=2508
+STATS encoder_s=10.29 prefill_s=7.78 prompt_tokens=1246 decode_s=41.95 new_tokens=369 tok_per_s=8.80 peak_rss_mb=1365
+=== zh90s spec (moss_td_decoder_spec_q8_ekv2048.tflite --weight-cache)
+  soc_temp=42C load1=2.80 avail_mb=3108
+STATS encoder_s=11.59 prefill_s=9.54 prompt_tokens=1246 decode_s=19.83 new_tokens=369 tok_per_s=18.61 peak_rss_mb=1713
+SPEC rounds=91 tokens_per_round=4.05 mean_accepted=3.05 draft_s=2.31 unary_s=1.20 select_s=0.60 verify_s=13.80 verify_logits_s=1.91 hist=[19,13,14,8,5,12,7,13]
+IDENTICAL tokens: yes
+##### CLIP=zh90s DEC=moss_td_decoder_spec_q4b32_ekv2048.tflite EXTRA=--weight-cache
+=== zh90s greedy (moss_td_decoder_spec_q4b32_ekv2048.tflite --weight-cache)
+  soc_temp=44C load1=2.77 avail_mb=3034
+STATS encoder_s=12.58 prefill_s=12.25 prompt_tokens=1246 decode_s=40.40 new_tokens=352 tok_per_s=8.71 peak_rss_mb=1175
+=== zh90s spec (moss_td_decoder_spec_q4b32_ekv2048.tflite --weight-cache)
+  soc_temp=38C load1=2.94 avail_mb=2900
+STATS encoder_s=10.00 prefill_s=9.68 prompt_tokens=1246 decode_s=18.10 new_tokens=352 tok_per_s=19.44 peak_rss_mb=1518
+SPEC rounds=89 tokens_per_round=3.96 mean_accepted=2.96 draft_s=2.06 unary_s=0.88 select_s=0.30 verify_s=13.34 verify_logits_s=1.51 hist=[16,14,12,14,7,9,9,8]
+IDENTICAL tokens: yes
+##### CLIP=jfk DEC=moss_td_decoder_spec_q8_ekv2048.tflite EXTRA=--weight-cache

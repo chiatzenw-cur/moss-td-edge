@@ -1,0 +1,23 @@
+{
+ "mode": "spec",
+ "q": "q8",
+ "draft_q": "q8",
+ "prompt_tokens": 227,
+ "tokens": 70,
+ "rounds": 12,
+ "tokens_per_round": 5.833333333333333,
+ "accept_hist": [
+  0,
+  1,
+  2,
+  1,
+  1,
+  0,
+  2,
+  5
+ ],
+ "prefill_s": 7.000882326999999,
+ "decode_s": 11.757650345999991,
+ "identical_to_torch_greedy": false,
+ "text": "[0.28][S01] And so, my fellow Americans,[2.36][3.22][S01] ask not what your country can do for you,[7.75][8.12][S01] ask what you can do for your country.[10.59]"
+}

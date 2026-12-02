@@ -1,0 +1,936 @@
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+INFO: [environment.cc:30] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0xfdbf6e0, name=NpuAccelerator
+INFO: [npu_registry.cc:30] NPU accelerator registered.
+INFO: [gpu_registry.cc:101] Attempting to load GPU accelerator(/root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/libLiteRtGpuAccelerator.so).
+INFO: [gpu_registry.cc:101] Attempting to load GPU accelerator(/root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/libLiteRtWebGpuAccelerator.so).
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x12b545c0, name=GPU WebGPU
+INFO: [gpu_registry.cc:109] Dynamically loaded GPU accelerator(libLiteRtWebGpuAccelerator.so) registered.
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x12b55160, name=CpuAccelerator
+INFO: [cpu_registry.cc:42] CPU accelerator registered.
+INFO: [environment.cc:30] Creating LiteRT environment with options
+WARNING: [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorInvalidArgument.
+INFO: [gpu_registry.cc:101] Attempting to load GPU accelerator(libLiteRtGpuAccelerator.so).
+INFO: [gpu_registry.cc:101] Attempting to load GPU accelerator(libLiteRtWebGpuAccelerator.so).
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x119abb30, name=GPU WebGPU
+INFO: [gpu_registry.cc:109] Dynamically loaded GPU accelerator(libLiteRtWebGpuAccelerator.so) registered.
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x119abb90, name=CpuAccelerator
+INFO: [cpu_registry.cc:42] CPU accelerator registered.
+INFO: [compiler_plugin.cc:308] Attempting to load plugin at: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/compiler/libLiteRtCompilerPlugin_IntelOpenvino.so
+INFO: [compiler_plugin.cc:250] Loading plugin at: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/compiler/libLiteRtCompilerPlugin_IntelOpenvino.so
+WARNING: [compiler_plugin.cc:312] Failed to load plugin at: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/compiler/libLiteRtCompilerPlugin_IntelOpenvino.so with error: ERROR: [litert/compiler/plugin/compiler_plugin.cc:259]
+└ Could not load shared library /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/compiler/libLiteRtCompilerPlugin_IntelOpenvino.so: libopenvino.so.2630: cannot open shared object file: No such file or directory.
+INFO: [compiled_model.cc:805] Flatbuffer model initialized directly from incoming litert model.
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+INFO: [environment.cc:30] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x12f3a130, name=NpuAccelerator
+INFO: [npu_registry.cc:30] NPU accelerator registered.
+INFO: [gpu_registry.cc:101] Attempting to load GPU accelerator(/root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/libLiteRtGpuAccelerator.so).
+INFO: [gpu_registry.cc:101] Attempting to load GPU accelerator(/root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/libLiteRtWebGpuAccelerator.so).
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x15116610, name=GPU WebGPU
+INFO: [gpu_registry.cc:109] Dynamically loaded GPU accelerator(libLiteRtWebGpuAccelerator.so) registered.
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x13a8ffc0, name=CpuAccelerator
+INFO: [cpu_registry.cc:42] CPU accelerator registered.
+INFO: [compiler_plugin.cc:308] Attempting to load plugin at: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/compiler/libLiteRtCompilerPlugin_IntelOpenvino.so
+INFO: [compiler_plugin.cc:250] Loading plugin at: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/compiler/libLiteRtCompilerPlugin_IntelOpenvino.so
+WARNING: [compiler_plugin.cc:312] Failed to load plugin at: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/compiler/libLiteRtCompilerPlugin_IntelOpenvino.so with error: ERROR: [litert/compiler/plugin/compiler_plugin.cc:259]
+└ Could not load shared library /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/compiler/libLiteRtCompilerPlugin_IntelOpenvino.so: libopenvino.so.2630: cannot open shared object file: No such file or directory.
+INFO: [compiled_model.cc:805] Flatbuffer model initialized directly from incoming litert model.
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [litert_dispatch.cc:152] Loading shared library: /root/venvs/moss/lib/python3.12/site-packages/ai_edge_litert/vendors/intel_openvino/dispatch/libLiteRtDispatch_IntelOpenvino.so
+ERROR: [dispatch_delegate.cc:116] Failed to initialize Dispatch API: ERROR: [litert/runtime/dispatch/dispatch_delegate.cc:175]
+INFO: [environment.cc:30] Creating LiteRT environment with options
+WARNING: [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorInvalidArgument.
+INFO: [gpu_registry.cc:101] Attempting to load GPU accelerator(libLiteRtGpuAccelerator.so).
+INFO: [gpu_registry.cc:101] Attempting to load GPU accelerator(libLiteRtWebGpuAccelerator.so).
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x13a91070, name=GPU WebGPU
+INFO: [gpu_registry.cc:109] Dynamically loaded GPU accelerator(libLiteRtWebGpuAccelerator.so) registered.
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x13a905b0, name=CpuAccelerator
+INFO: [cpu_registry.cc:42] CPU accelerator registered.
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0xfdbf6e0, name=NpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x12b545c0, name=GPU WebGPU
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x12b55160, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x12f3a130, name=NpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x15116610, name=GPU WebGPU
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x13a8ffc0, name=CpuAccelerator
+STATS encoder_s=45.283 fuse_s=0.035 prefill_s=115.439 prompt_tokens=4231 decode_s=0.06 new_tokens=1 load_s=0.0 total_s=172.85 audio_s=318.05
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x13a91070, name=GPU WebGPU
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x13a905b0, name=CpuAccelerator
+	Command being timed: "python -m moss_td.runner --wav /mnt/e/MOSS-TD-EDGE/third_party/litert-moss/litert/samples/asr/moss_td/space/examples/golden_zh_5min.wav --encoder /mnt/e/MOSS-TD-EDGE/models/litert/moss_td_encoder_q8.tflite --embedder /mnt/e/MOSS-TD-EDGE/models/litert/moss_td_embedder_q8.tflite --decoder /mnt/e/MOSS-TD-EDGE/models/litert/moss_td_decoder_v2_q4b32_ekv2560.tflite --checkpoint /mnt/e/MOSS-TD-EDGE/models/litert/tokenizer --threads 16 --engine compiled --free-encoder --progress --out /mnt/e/MOSS-TD-EDGE/benchmarks/results/host/zh5min_compiled_q8enc_q4dec.txt"
+	User time (seconds): 661.94
+	System time (seconds): 16.81
+	Percent of CPU this job got: 385%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:56.08
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2930172
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 594
+	Minor (reclaiming a frame) page faults: 732685
+	Voluntary context switches: 158144
+	Involuntary context switches: 4910
+	Swaps: 0
+	File system inputs: 64676
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
