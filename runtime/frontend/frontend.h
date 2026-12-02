@@ -144,6 +144,73 @@ class LogMel {
   std::vector<double> win_;
 };
 
+// ---------------------------------------------------------------- Kaldi fbank (speaker embedding input)
+// torchaudio.compliance.kaldi.fbank(x * 32768, num_mel_bins=80, frame_length=25, frame_shift=10, dither=0,
+// window_type="hamming", 16 kHz) followed by per-utterance CMN, as the WeSpeaker LiteRT model card specifies.
+// snip_edges, remove DC, preemphasis 0.97, 512-pt FFT, power spectrum, log(max(mel, FLT_EPSILON)).
+class KaldiFbank {
+ public:
+  static constexpr int kWin = 400, kShift = 160, kFft = 512, kFBins = 257, kM = 80;
+  explicit KaldiFbank(const std::string& banks_path) {
+    auto raw = read_all(banks_path);
+    if (raw.size() != (size_t)kM * kFBins * 4) throw std::runtime_error("bad kaldi mel bank file");
+    banks_.resize((size_t)kM * kFBins);
+    memcpy(banks_.data(), raw.data(), raw.size());
+    win_.resize(kWin);
+    for (int i = 0; i < kWin; ++i) win_[i] = 0.54 - 0.46 * std::cos(2.0 * M_PI * i / (kWin - 1));
+    cos_.resize((size_t)kFBins * kWin);
+    sin_.resize((size_t)kFBins * kWin);
+    for (int k = 0; k < kFBins; ++k)
+      for (int n = 0; n < kWin; ++n) {  // samples 400..511 are zero padding: skip them
+        double a = 2.0 * M_PI * (double)((long)k * n % kFft) / kFft;
+        cos_[(size_t)k * kWin + n] = (float)std::cos(a);
+        sin_[(size_t)k * kWin + n] = (float)std::sin(a);
+      }
+  }
+  static int num_frames(int n) { return n < kWin ? 0 : 1 + (n - kWin) / kShift; }
+
+  // x: n samples in [-1,1]; out: [num_frames(n)][80], CMN applied.
+  void compute(const float* x, int n, float* out) const {
+    const int T = num_frames(n);
+    std::vector<double> fr(kWin);
+    std::vector<double> power(kFBins);
+    const double eps = 1.1920928955078125e-07;  // torch.finfo(float32).eps
+    for (int t = 0; t < T; ++t) {
+      const float* s = x + (size_t)t * kShift;
+      double mean = 0;
+      for (int i = 0; i < kWin; ++i) { fr[i] = (double)s[i] * 32768.0; mean += fr[i]; }
+      mean /= kWin;
+      for (int i = 0; i < kWin; ++i) fr[i] -= mean;
+      for (int i = kWin - 1; i > 0; --i) fr[i] -= 0.97 * fr[i - 1];
+      fr[0] -= 0.97 * fr[0];
+      for (int i = 0; i < kWin; ++i) fr[i] *= win_[i];
+      for (int k = 0; k < kFBins; ++k) {
+        const float* c = &cos_[(size_t)k * kWin];
+        const float* sn = &sin_[(size_t)k * kWin];
+        double re = 0, im = 0;
+        for (int i = 0; i < kWin; ++i) { re += fr[i] * c[i]; im += fr[i] * sn[i]; }
+        power[k] = re * re + im * im;
+      }
+      for (int m = 0; m < kM; ++m) {
+        const float* b = &banks_[(size_t)m * kFBins];
+        double acc = 0;
+        for (int k = 0; k < kFBins; ++k) acc += b[k] * power[k];
+        out[(size_t)t * kM + m] = (float)std::log(std::max(acc, eps));
+      }
+    }
+    for (int m = 0; m < kM; ++m) {  // CMN over frames
+      double mu = 0;
+      for (int t = 0; t < T; ++t) mu += out[(size_t)t * kM + m];
+      mu /= std::max(T, 1);
+      for (int t = 0; t < T; ++t) out[(size_t)t * kM + m] -= (float)mu;
+    }
+  }
+
+ private:
+  std::vector<float> banks_, cos_, sin_;
+  std::vector<double> win_;
+};
+
 // Audio tokens per 30 s chunk: (n-1)//(hop*2*merge)+1  (12.5 tokens/s).
 inline std::vector<int> chunk_token_lengths(size_t n_samples) {
   std::vector<int> out;

@@ -1,0 +1,298 @@
+[  10.86 -   14.52] S01   Are we, we're not all like, do the lights so people can see that a bit better.
+[  17.84 -   18.22] S02   Yeah.
+[  18.82 -   20.24] S01   Okay, that's fine.
+[  22.28 -   23.74] S01   Am I supposed to be standing up there?
+[  25.06 -   26.54] S03   So we've got both of these clipped on.
+[  29.04 -   30.24] S03   Is she gonna answer me or not?
+[  29.82 -   30.42] S01   Yeah, I've got.
+[  31.18 -   32.72] S03   So, both of them, okay.
+[  34.18 -   34.64] S01   Yes.
+[  42.58 -   43.42] S03   God.
+[  49.64 -   52.92] S03   Gee, is this gonna fall off if it doesn't, if you put it on?
+[  63.24 -   64.34] S03   Yep, yep, yep.
+[  80.46 -   83.18] S01   Okay. Hello, everybody.
+[  83.21 -   83.72] S03   Hi.
+[  83.75 -   91.51] S01   Um, I'm Sarah, the project manager, and this is our first meeting, surprisingly enough.
+[  91.96 -   99.92] S01   Okay, this is our agenda. Um, we will do some stuff, get to know each other a bit better,
+[  99.95 -  105.34] S01   to feel more comfortable with each other. Um, then we'll go do tool training,
+[ 106.28 -  114.38] S01   talk about the project plan, discuss our own ideas and everything. Um, and we've got twenty five minutes to do that,
+[ 114.41 -  115.92] S01   as far as I can understand.
+[ 117.56 -  124.34] S01   Now, we're developing a remote control, which you probably already know. Um, we want it to be original,
+[ 124.68 -  131.92] S01   something that's people haven't thought of, it's not out in the shops, um, trendy, appealing to a wide market,
+[ 131.95 -  141.12] S01   but, you know, not a hunk of metal, and user-friendly, grannies to kids, maybe even pooches should be able to use it.
+[ 142.81 -  149.12] S01   Okay. Um, first is the functional design. Um, this is where we all go off and do our individual work.
+[ 149.55 -  156.18] S01   Um, what needs need to be fulfilled by the product, um, what effects the product has to have,
+[ 156.58 -  160.98] S01   and how it's actually going to do that. Um, conceptual design.
+[ 162.31 -  167.86] S01   What we're thinking, how it's gonna go, and then the detailed design, how we're actually gonna put it into practice and make it work.
+[ 170.36 -  179.12] S01   Okay, right. We're gonna practise with the pens and draw our favourite animal on the whiteboard. I'll go first.
+[ 179.65 -  184.71] S01   And sum up the characteristics of that animal. So...
+[ 188.81 -  192.92] S01   Okay. I'll leave space for everyone else. Um...
+[ 211.41 -  212.12] S01   That's my thing.
+[ 243.16 -  244.35] S01   We're running out of blue.
+[ 246.91 -  250.61] S01   Okay, I'm not gonna ask you to guess, I'm going to tell you that it's supposed to be a tiger.
+[ 254.51 -  257.31] S01   And I see them as majestic.
+[ 259.84 -  262.21] S01   And independent.
+[ 266.13 -  266.88] S01   And
+[ 268.68 -  269.12] S01   proud.
+[ 272.26 -  274.48] S01   Now, who would like to go next?
+[ 274.98 -  275.48] S02   Me.
+[ 275.52 -  275.81] S01   Okay.
+[ 279.14 -  279.68] S02   Cat.
+[ 285.11 -  286.42] S02   Where did this come from?
+[ 287.64 -  288.54] S01   That you're a power one.
+[ 289.04 -  291.21] S02   Oh, yep, thank you.
+[ 289.82 -  290.11] S01   Go.
+[ 293.31 -  296.14] S02   Uh, maybe you can guess what I'm trying to make?
+[ 306.34 -  307.24] S03   A kind of dog?
+[ 309.21 -  309.58] S02   Yep.
+[ 313.45 -  315.31] S02   It's actually sitting, so if.
+[ 315.74 -  316.34] S03   Sorry?
+[ 316.64 -  321.68] S02   It's sitting, it's not standing. Okay, I see it as one thing, it's very supportive.
+[ 324.09 -  330.63] S02   It's your best friend in your, you can talk to a dog, it can be your best friend, it doesn't discriminate between you, based on what you are.
+[ 331.32 -  333.86] S02   Second, it's loyal.
+[ 335.41 -  338.15] S02   And third thing, it's got intuition.
+[ 340.62 -  349.34] S02   Means dogs can some- sometimes make out between a thief and a person, so basically, these are the three unique features, I think, belong to a dog.
+[ 350.02 -  351.02] S01   Okay, thank you.
+[ 351.04 -  351.54] S04   Thank you.
+[ 353.44 -  354.61] S05   Yeah, okay.
+[ 356.14 -  356.64] S06   Sorry.
+[ 356.48 -  358.81] S03   Please, please leave me a space at the bottom, I'm little.
+[ 359.04 -  359.65] S05   Alright.
+[ 359.16 -  361.71] S03   I can get to the top, be standing on a chair.
+[ 361.69 -  367.31] S05   Well, since you guys have chosen the ones I wanted to do, I'm gonna have to go saying a bit random.
+[ 364.54 -  365.31] S01   Okay.
+[ 365.91 -  367.24] S06   Because it's a good dog, actually.
+[ 371.41 -  373.74] S05   And also, my drawing skill isn't that great.
+[ 373.84 -  376.77] S01   Well, as you can see, the quality of the work today is, um.
+[ 376.76 -  378.15] S03   I think it's outstandingly good.
+[ 378.16 -  378.66] S01   Yeah.
+[ 379.61 -  384.42] S05   Okay, now I'm gonna have to change what it was originally gonna be, because that looks like a beak now, so.
+[ 391.08 -  391.77] S03   Crocodile?
+[ 394.34 -  397.09] S05   Yeah, it can be a crocodile, it can be a crocodile.
+[ 397.92 -  405.31] S05   Well, it was, it was in a, first- firstly, it was an attempt at a T-Rex, and then it sort of changed into a pelican, but it can be a crocodile.
+[ 405.54 -  406.31] S01   Okay.
+[ 420.06 -  420.94] S01   That's lovely.
+[ 421.16 -  426.52] S05   Yeah, and uh I'll have to think on the spot of uh things that it is. Um.
+[ 421.38 -  421.94] S03   Beautiful.
+[ 428.04 -  430.02] S05   Uh scary.
+[ 432.43 -  433.81] S05   Uh strong.
+[ 438.69 -  440.01] S05   Yeah, that's about it, I think.
+[ 439.78 -  440.28] S01   Okay.
+[ 441.14 -  441.82] S01   That's fair.
+[ 441.55 -  442.13] S03   Okay.
+[ 443.11 -  446.59] S03   I'm I'm very impressed with your artistic skills, mine's are dreadful.
+[ 447.89 -  450.65] S03   Oops, this is now coming apart. Let me just put the top in.
+[ 450.44 -  450.72] S05   Oop.
+[ 453.94 -  456.82] S03   I hope that clicks in. I'll just, I'll hold it on. Okay.
+[ 457.92 -  460.62] S03   Oops. Oh dear. What happened there?
+[ 461.06 -  462.04] S01   Technical help.
+[ 465.33 -  467.75] S03   Hopefully that'll stay on. Two-handed version.
+[ 467.91 -  468.39] S05   Okay.
+[ 468.48 -  470.34] S03   Okay, uh.
+[ 474.35 -  478.75] S03   Again, this is off the top of my head. I was gonna do a big cat too. Um.
+[ 481.21 -  483.23] S03   Oh dear, it doesn't look what like what I want it to be.
+[ 487.36 -  487.82] S05   Uh.
+[ 488.76 -  490.14] S03   It's not a vampire bat, honestly.
+[ 492.86 -  494.74] S03   Uh and somewhere there's a body behind.
+[ 497.81 -  501.65] S03   That's my dreadful, that's the worst, yeah, that's meant to be an eagle.
+[ 501.71 -  502.25] S01   Right.
+[ 501.82 -  502.85] S05   Eagle, right.
+[ 502.74 -  504.53] S03   You can tell it's a flying animal.
+[ 505.63 -  510.88] S03   Could have been a seagull, I never thought of a seagull. An eagle, um, again, I'm thinking on my feet, goodness.
+[ 511.45 -  514.06] S03   Suppose they're also independent, I'd put that one down again.
+[ 516.06 -  516.54] S03   Dun dun.
+[ 517.88 -  518.68] S03   Um.
+[ 519.83 -  520.54] S05   They're good at golf.
+[ 520.15 -  524.24] S03   Indepen- independent, right. Did you say they're good at golf?
+[ 524.28 -  524.72] S05   Yeah.
+[ 524.89 -  525.31] S03   Are they?
+[ 525.34 -  525.65] S05   Yeah.
+[ 525.47 -  525.93] S01   Eagle.
+[ 526.21 -  526.62] S03   Oh.
+[ 526.29 -  526.81] S05   Eagle.
+[ 526.87 -  533.31] S03   Oh, right, okay, I'm not good at golf. I'll say they're quite free spirited, flying around everywhere.
+[ 535.53 -  536.62] S03   Doing their own thing.
+[ 541.38 -  548.72] S03   And, uh, birds of prey, aren't they? Oh dear. Intrepid, intrepid.
+[ 553.62 -  556.31] S03   There we go. Hope that pen's gonna be okay.
+[ 561.06 -  561.54] S01   Okay.
+[ 563.03 -  573.64] S01   That was fine. Right. Um, finance wise, we've got a selling price at twenty five euros, which I don't actually know what that is in pounds at all.
+[ 574.61 -  575.22] S01   Any ideas?
+[ 575.14 -  575.64] S05   It's about.
+[ 576.44 -  577.14] S03   Seventeen.
+[ 576.65 -  578.24] S05   One point four, something like that.
+[ 578.62 -  581.15] S02   One point four euro would make a pound or something like that.
+[ 580.81 -  587.15] S05   Yeah, yeah, something like that. So the yeah, about seventeen seventeen pounds, something like that.
+[ 582.54 -  582.91] S02   So the.
+[ 584.38 -  584.91] S01   Fifteen.
+[ 584.84 -  585.75] S03   Seventeen pounds.
+[ 586.34 -  586.75] S01   Okay.
+[ 587.22 -  588.01] S01   That's expensive.
+[ 588.35 -  591.05] S03   Should we be making notes of this? We can just refer to this later, can't we?
+[ 590.84 -  591.11] S05   But.
+[ 590.95 -  595.55] S01   I think so. I think so. I'd be able to um pull it up or I could put it in the shared folder or something.
+[ 591.71 -  592.31] S03   Yeah, okay.
+[ 593.74 -  594.21] S03   Okay.
+[ 594.18 -  603.51] S05   Having having said that though, if you wanna get one of those, the the ones on the market at the moment, they're they're about twenty pounds anyway. So.
+[ 603.44 -  603.95] S03   Right.
+[ 603.78 -  604.21] S01   Really?
+[ 603.87 -  606.31] S05   It's probably, yeah. We had to buy one.
+[ 606.61 -  607.01] S01   Oh.
+[ 608.03 -  613.71] S03   So I suppose later it depends if we want to undercut the price. We'd or or is it going to make our product look a cheapy, cheapy option?
+[ 613.51 -  617.75] S01   Yeah, um, production costs at twelve fifty, so.
+[ 617.64 -  619.15] S02   Okay, pretty huge margin.
+[ 619.08 -  623.45] S01   Half of the selling price is taken out by building it.
+[ 621.42 -  621.78] S05   Yeah.
+[ 623.81 -  624.25] S03   Mm-hmm.
+[ 624.25 -  629.38] S01   Um, and profit aim is fifty million euros, which is a.
+[ 630.34 -  631.25] S03   In our first year?
+[ 631.24 -  635.38] S01   Ye- yes. Um, yeah. I presume so.
+[ 635.48 -  635.91] S03   Mm-hmm.
+[ 636.18 -  637.08] S02   So then.
+[ 636.38 -  637.08] S01   Um.
+[ 638.04 -  651.51] S03   You've got market range international and you did say earlier it's got to be a um accessible and usable by sort of all age groups. Just we're not focusing on business market, any particular thing. It's everyone, user friendly to everyone. Okay.
+[ 645.14 -  645.55] S01   Mm.
+[ 649.11 -  650.21] S01   No, yeah.
+[ 653.38 -  654.25] S03   Big target group.
+[ 664.32 -  670.22] S01   Just that it's going to be in the international market, like Australia, America, things like that. Okay.
+[ 666.58 -  666.96] S03   Mm-hmm.
+[ 675.16 -  688.04] S01   What are your experiences with remote controls? I mean, I've got, we got, um, we had three videos, a T V and a sort of amp thing all set up.
+[ 688.09 -  688.41] S05   Yeah.
+[ 688.36 -  690.98] S01   So we got one of the universal remote controls.
+[ 691.06 -  691.44] S03   Alright.
+[ 691.22 -  691.52] S05   Yeah.
+[ 691.48 -  692.04] S02   Yeah, okay.
+[ 691.67 -  700.85] S01   Um, that you program each of your things into, but that kept losing the signals, so we'd have to reprogram it every now and again. I think it was quite a cheapy as well.
+[ 701.06 -  701.36] S03   Mm-hmm.
+[ 701.12 -  701.48] S05   Yeah.
+[ 701.38 -  704.72] S01   So that might have had something to do with it, but that was quite good, the fact that you could.
+[ 705.16 -  706.72] S05   Use all the ones at the same time.
+[ 706.08 -  708.74] S01   Didn't have six remote controls sitting in front of you.
+[ 708.02 -  708.62] S03   Right.
+[ 708.62 -  710.94] S02   Okay, you wanted to create everything into one, like.
+[ 711.20 -  711.64] S05   Yeah.
+[ 711.85 -  712.24] S03   Mm-hmm.
+[ 712.32 -  712.74] S01   Okay.
+[ 712.84 -  713.24] S05   Cause he.
+[ 712.89 -  722.01] S03   My experience has only been being given the remote control with the object I buy, not doing any tampering with it and programming, using it to program T V remo- uh, videos and things.
+[ 722.41 -  731.82] S03   But basically, on, off, volume up and down, channel one, two, that basic function, I don't think I could go any further with it than that, so.
+[ 732.34 -  735.02] S03   I suppose it's got to be something usable by someone like me as well.
+[ 734.98 -  742.76] S01   Yeah, the main, that's the main stuff anyway, I mean, and you don't want to, I hate, I hate looking at a control.
+[ 742.92 -  751.68] S01   And seeing a million tiny little buttons with tiny little words saying what they all do and just sitting there searching for the teletext button or something like that.
+[ 746.36 -  746.74] S03   Mm.
+[ 747.61 -  748.05] S05   Yeah.
+[ 749.78 -  755.34] S03   Mm. And symbols that you don't necessarily understand, symbols you're meant to understand that you don't.
+[ 752.55 -  752.95] S01   Yeah.
+[ 755.01 -  757.31] S02   It's a certification of symbols you put in.
+[ 755.44 -  755.95] S01   Um.
+[ 757.38 -  769.31] S01   When they're when you've got the main things on the front of it and a section opens up or something to the other functions when you can do sound or options kind of.
+[ 768.44 -  769.01] S03   Oh, yeah.
+[ 770.04 -  772.31] S01   Recording, things like that inside it.
+[ 772.28 -  772.71] S03   Mm-hmm.
+[ 772.78 -  779.74] S01   Cause it doesn't make when you pick it up, it doesn't make it really complicated to look at. It's obvious what you're doing. Um.
+[ 775.54 -  775.91] S03   Mm.
+[ 777.31 -  777.68] S03   Mm.
+[ 779.74 -  794.51] S03   Actually, that just raises a point. I wonder what our design people think. But you know, on a mobile phone, you can press a key and it gives you a menu. It's got a menu display. I wonder if incorporating that into the design of a remote control might be useful. So you've got a little L C D display.
+[ 784.94 -  785.31] S02   Mm-hmm.
+[ 786.98 -  787.74] S02   Menu, right.
+[ 792.14 -  792.68] S05   Yeah.
+[ 794.48 -  803.48] S02   Right. I was thinking on the same lines, you instead of having too many buttons and make it complicated for the user, may ha- maybe have an L C D di- display or something like that, like a mobile.
+[ 803.74 -  805.08] S03   With menus, yeah.
+[ 804.34 -  805.48] S02   And with menus.
+[ 805.51 -  805.94] S03   Yeah.
+[ 806.01 -  810.98] S02   And if it's somewhat similar to what you have on mobile phone, people might find it easier to browse and navigate also.
+[ 811.08 -  811.54] S03   Yeah.
+[ 811.74 -  812.14] S02   Maybe.
+[ 812.31 -  816.64] S01   What about the older generation? What about granny and grandads? Um.
+[ 816.21 -  818.21] S02   You mean to say with less number?
+[ 817.68 -  823.34] S01   My grandad can answer his mobile phone, but he couldn't even dream of texting or something like that.
+[ 823.72 -  826.94] S03   Can he program his remote control, or is he basic with that too?
+[ 825.95 -  826.55] S05   Right.
+[ 828.04 -  829.49] S01   I don't think they tape things.
+[ 829.31 -  829.81] S05   Yeah.
+[ 829.98 -  830.48] S03   Right.
+[ 830.32 -  833.14] S05   My granddad's actually better than me at using teletext, so.
+[ 833.21 -  833.71] S03   Right.
+[ 834.58 -  838.62] S03   So that's a problem regardless of of any design modifications you you come up with.
+[ 838.58 -  839.08] S05   Yeah.
+[ 839.24 -  844.65] S03   That's gonna be a problem anyway with the older generation perhaps, and that's another issue, how we tackle that.
+[ 841.18 -  841.78] S01   Yeah.
+[ 842.38 -  842.88] S01   Right.
+[ 843.66 -  844.16] S05   Yeah.
+[ 844.61 -  849.61] S05   Why, it just needs to be, as long as it's sort of self intuitive and you can can work out.
+[ 850.92 -  862.11] S05   Why everything's doing, cause I mean menus on sort of new phones now, they're sort of got all these pictures and stuff, which makes it fairly obvious what you're trying to do.
+[ 862.28 -  862.78] S01   Hmm.
+[ 863.15 -  863.55] S05   Mm-hmm.
+[ 864.22 -  864.91] S01   I don't know, I d-.
+[ 864.64 -  865.55] S05   I don't know how.
+[ 866.22 -  870.15] S01   I don't like the, you know, the new phones that have kind of got a Windows based.
+[ 870.16 -  870.71] S05   Oh, yeah.
+[ 870.74 -  871.75] S01   Running system.
+[ 872.16 -  872.66] S03   Mm-hmm.
+[ 872.87 -  879.48] S01   I find it really confusing. I kept getting lost in the phone. I d- I have not got a new one, but um my friend got a new one.
+[ 878.28 -  878.78] S03   Mm-hmm.
+[ 879.78 -  885.15] S01   And I was trying to do things with it, and I just kept getting lost, but that's just me.
+[ 885.15 -  893.62] S05   Yeah, I don't I don't know how for twenty five or twelve euros fifty, how much of a excellent screen you could get.
+[ 885.38 -  885.88] S03   Mm-hmm.
+[ 893.62 -  894.12] S01   Yeah.
+[ 894.12 -  898.65] S05   You'd have to sort of keep it down to a black and white L C D thing anyway.
+[ 898.65 -  904.95] S03   Is it possible that that for the older generation, you could have like an extra button that you press for large print, like you do in large print books?
+[ 905.58 -   -1.00] S03   Obviously it displays less on the screen.[8
+[ 908.22 -  911.72] S03   It displays less on the screen, but as long as they can read it, that's the main thing.
+[ 911.82 -  912.34] S01   Yeah.
+[ 913.66 -  923.72] S01   Or what about kind of a dual function in that you've got the basic buttons just for your play, volume, programme things.
+[ 923.61 -  924.05] S03   Mm-hmm.
+[ 924.23 -  934.91] S01   And also, and then a menu to go into with obvious pictures, obvious symbols and that's where you control recording and things like that.
+[ 930.76 -  931.25] S03   Yeah.
+[ 932.95 -  933.41] S03   Mm-hmm.
+[ 934.68 -  943.21] S03   Mm. The other thing is just ta- tacking into mobile phone design features again, could have a flip-top remote control so that when you flip over the top,
+[ 943.51 -  947.07] S03   your screen is, you can have a bigger screen in the the flip-over.
+[ 945.51 -  945.95] S01   Yeah.
+[ 946.24 -  946.65] S02   Okay.
+[ 948.38 -  950.31] S01   I think that's a cost thing. I don't.
+[ 949.94 -  950.38] S02   It might.
+[ 950.98 -  951.41] S03   Yeah.
+[ 951.07 -  952.91] S01   I don't know how much we're gonna know about this.
+[ 952.68 -  956.54] S02   It might save a bit of space instead of looking bulky, it might look small.
+[ 954.88 -  955.31] S03   Mm-hmm.
+[ 955.96 -  957.45] S01   Yes, no, that's important.
+[ 956.72 -  957.14] S03   Yeah.
+[ 957.22 -  957.61] S05   Yeah.
+[ 957.38 -  959.28] S02   But it might have its cost implications.
+[ 958.02 -  958.64] S03   It's smaller.
+[ 959.44 -  959.85] S01   Okay.
+[ 959.64 -  965.98] S03   And there's no reason we need to make it look as fashionable and stylish as a mobile phone. It can still be lightweight plastic, you know?
+[ 965.08 -  965.54] S01   Mm.
+[ 966.16 -  966.54] S02   Right.
+[ 966.29 -  968.84] S03   Something that's easily molded and produced.
+[ 968.81 -  969.21] S01   Yeah.
+[ 969.14 -  970.91] S03   Sorry, I'm treading on your territory, guys.
+[ 970.64 -  971.45] S05   No, you're not.
+[ 972.91 -  978.61] S01   Um, right, okay, we've got half an hour before the next meeting, so we're all gonna go off and do our individual things.
+[ 979.31 -  985.11] S01   Um, I think that's probably about it, and then we'll come back and liaise again.
+[ 985.36 -  985.91] S05   Yeah.
+[ 985.92 -  987.04] S01   And I get to do another.
+[ 987.55 -  989.49] S01   Fantastic PowerPoint presentation.
+[ 988.75 - 1000.18] S05   Just, just a quick thing about the um, about what you were saying about the doesn't, doesn't need to be fashionable, the sort of I, I had a quick look at the company website.
+[1000.18 - 1005.02] S05   And it's like the, the uh, we put the fashion into electronics.
+[1004.98 - 1005.71] S03   Ah, right.
+[1005.24 - 1014.64] S05   So I think, I think the whole design thing might be quite, I mean, you don't, you, you can still have plastic and it look quite good, but.
+[1005.78 - 1006.34] S01   Okay.
+[1006.84 - 1007.44] S03   Okay.
+[1009.12 - 1009.71] S03   Sure.
+[1010.62 - 1011.18] S03   Yeah.
+[1014.68 - 1022.05] S03   Yeah, I mean, it doesn't have to be that, you know, but that was my main point, we don't have to use metal, I don't know if using plastic does make it cheaper, I presume it would.
+[1018.54 - 1018.94] S05   Yeah.
+[1021.96 - 1022.34] S05   Yeah.
+[1022.24 - 1023.98] S01   It would, it would, probably.
+[1022.78 - 1023.18] S03   Yeah.
+[1024.02 - 1024.44] S03   Yeah.
+[1024.98 - 1034.81] S01   I mean, the Sky remote controls and everything, they're kind of molded and look a bit different, and the Telly West remote controls are silver or plastic, which looks a bit smarter.
+[1032.82 - 1033.44] S03   Right.
+[1035.02 - 1037.64] S01   So, yeah, I guess that's stuff we can think about.
+[1037.14 - 1037.94] S03   Okay.
+[1038.55 - 1041.64] S01   Okay, so, let's break it up there.
+[1042.08 - 1042.64] S03   Okay.
+[1042.48 - 1043.04] S05   Okay.
+[1043.11 - 1044.24] S01   So, see you in half an hour.
+[1046.32 - 1047.94] S03   Do we go back to our room?
+[1047.74 - 1049.04] S01   I think so, yeah.

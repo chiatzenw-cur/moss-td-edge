@@ -4,7 +4,7 @@ Fully offline multi-speaker transcription (ASR + diarization + timestamps) on An
 built on [MOSS-Transcribe-Diarize](https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize)
 (0.9B, Apache-2.0) and LiteRT. Output format: `[start][S01]text[end]...`.
 
-> Status: **Fully on-device on a Galaxy S23+:** WAV -> native front end -> speculative decoding (DFlash2) -> speaker-labelled transcript. 90 s, 3-speaker Mandarin in 34.4 s (RTF 0.38, 1.7 GB peak), byte-identical to greedy. See [docs/spec_decode_results.md](docs/spec_decode_results.md). Next: >90 s windowing + cross-window speaker linking, Android app.
+> Status: **Fully on-device on a Galaxy S23+:** WAV -> native front end -> speculative decoding (DFlash2) -> speaker-labelled transcript, with 90 s windowing + cross-window speaker linking for long meetings. 90 s clip RTF 0.38; 16-17 min meetings RTF 0.66-0.77 (throttled), speaker attribution 0.96-1.00 vs the full-context model. See [docs/long_audio_results.md](docs/long_audio_results.md), [docs/spec_decode_results.md](docs/spec_decode_results.md).
 
 ## Layout
 

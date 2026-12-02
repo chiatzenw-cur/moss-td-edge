@@ -1,0 +1,28 @@
+=== regression: zh 90 s single window (must equal zh90s_e2e_spec.bin)
+WARNING: [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorInvalidArgument.
+[win 0] 0.0-90.0 s  prompt=1246 tokens=369  enc=10.3 prefill=8.2 dec=16.4  segs=7  rss=1621 MB
+[speakers] 3 units -> 3 global speakers (threshold 0.50) in 2.83 s
+E2E windows=1 frontend_s=0.66 speaker_s=2.83 total_s=38.50 audio_s=90.00 rtf=0.428
+STATS encoder_s=10.33 prefill_s=8.24 prompt_tokens=1246 decode_s=16.44 new_tokens=369 tok_per_s=22.45 peak_rss_mb=1775
+SPEC rounds=90 tokens_per_round=4.10 mean_accepted=3.10 draft_s=1.88 unary_s=0.85 select_s=0.48 verify_s=11.89 verify_logits_s=1.33 hist=[19,11,12,11,8,7,10,12]
+REGRESSION: identical
+=== golden_zh_5min
+WARNING: [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorInvalidArgument.
+[win 0] 0.0-83.3 s  prompt=1159 tokens=325  enc=10.3 prefill=7.9 dec=14.7  segs=6  rss=1624 MB
+[win 1] 83.3-171.9 s  prompt=1227 tokens=572  enc=11.3 prefill=8.1 dec=24.4  segs=18  rss=1415 MB
+[win 2] 171.9-254.6 s  prompt=1151 tokens=191  enc=11.9 prefill=8.2 dec=10.0  segs=5  rss=1609 MB
+[win 3] 254.6-318.1 s  prompt=903 tokens=1  enc=11.7 prefill=6.8 dec=0.0  segs=0  rss=1438 MB
+[speakers] 6 units -> 3 global speakers (threshold 0.50) in 8.31 s
+E2E windows=4 frontend_s=3.00 speaker_s=8.31 total_s=136.84 audio_s=318.05 rtf=0.430
+STATS encoder_s=45.33 prefill_s=31.04 prompt_tokens=4440 decode_s=49.17 new_tokens=1089 tok_per_s=22.15 peak_rss_mb=2048
+SPEC rounds=264 tokens_per_round=4.12 mean_accepted=3.12 draft_s=5.74 unary_s=2.24 select_s=0.98 verify_s=36.48 verify_logits_s=3.71 hist=[56,38,40,26,20,13,14,57]
+=== golden_en_5min
+WARNING: [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorInvalidArgument.
+[win 0] 0.0-80.3 s  prompt=1121 tokens=294  enc=10.7 prefill=7.5 dec=10.5  segs=12  rss=1690 MB
+[win 1] 80.3-161.3 s  prompt=1130 tokens=453  enc=11.8 prefill=7.3 dec=13.8  segs=13  rss=1628 MB
+[win 2] 161.3-240.7 s  prompt=1108 tokens=166  enc=12.5 prefill=8.3 dec=6.2  segs=5  rss=1603 MB
+[win 3] 240.7-300.0 s  prompt=849 tokens=337  enc=8.3 prefill=7.4 dec=13.1  segs=15  rss=1446 MB
+[speakers] 8 units -> 3 global speakers (threshold 0.50) in 12.45 s
+E2E windows=4 frontend_s=2.74 speaker_s=12.45 total_s=132.58 audio_s=300.00 rtf=0.442
+STATS encoder_s=43.29 prefill_s=30.44 prompt_tokens=4208 decode_s=43.66 new_tokens=1250 tok_per_s=28.63 peak_rss_mb=2108
+SPEC rounds=222 tokens_per_round=5.63 mean_accepted=4.63 draft_s=5.13 unary_s=1.93 select_s=1.11 verify_s=32.11 verify_logits_s=3.34 hist=[27,10,16,19,22,17,21,90]

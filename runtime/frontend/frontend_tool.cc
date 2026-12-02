@@ -48,6 +48,16 @@ int main(int argc, char** argv) {
     double ms = std::chrono::duration<double, std::milli>(std::chrono::steady_clock::now() - t0).count();
     printf("prep: %.2f s audio, %zu chunks, %d audio tokens, %zu prompt ids, %.0f ms\n",
            pcm.size() / 16000.0, lens.size(), n_audio, ids.size(), ms);
+  } else if (mode == "spkfb" && argc >= 5) {  // speaker fbank of the first 5.015 s (tile-padded), CMN'd
+    auto pcm = read_wav(argv[2]);
+    const int N = 80240;
+    std::vector<float> snip(N);
+    for (int i = 0; i < N; ++i) snip[i] = pcm[i % pcm.size()];
+    KaldiFbank fb(dir + "/kaldi_mel_80x257.f32");
+    std::vector<float> out((size_t)KaldiFbank::num_frames(N) * 80);
+    fb.compute(snip.data(), N, out.data());
+    write_file(argv[4], out.data(), out.size() * 4);
+    printf("spkfb: %d frames\n", KaldiFbank::num_frames(N));
   } else if (mode == "decode") {
     auto raw = read_all(argv[2]);
     Detokenizer dt(dir + "/vocab.bin");

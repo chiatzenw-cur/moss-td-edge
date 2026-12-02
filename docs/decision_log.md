@@ -118,3 +118,14 @@ Numbers link back to `docs/phase0_results.md`, `docs/s23_benchmark.md`, `docs/co
 - **Mel:** direct real DFT (n_fft 400 is not a power of 2) with precomputed twiddles; 0.68 s for 90 s on the phone —
   fast enough; an FFT is an easy later win if needed.
 - **Result:** WAV -> transcript fully on the S23+: 90 s, 3 speakers in 34.4 s (RTF 0.38), lossless vs greedy.
+
+### D14. Long audio: reuse the port's validated linking design, swap the embedder, tune offline (2026-12-02)
+- **Design kept from the moss-td Space** (developed on AMI/zh sweeps there): 90 s pause-cut windows, units =
+  (window, local speaker) with pooled audio, constrained agglomerative clustering with a soft cannot-link penalty.
+  Their notes: this beat greedy running-mean linking (68% -> 99% speaker accuracy).
+- **Embedder swapped** CAM++ (rapidspeech C++, not available in the LiteRT port) -> WeSpeaker ResNet34 LiteRT
+  (13 MB). Kaldi fbank re-implemented in C++; embedding cosine 1.000000 vs the torchaudio reference.
+- **Threshold tuned offline:** the engine dumps unit embeddings; a Python port of the clustering sweeps thresholds
+  against reference speaker labels. 0.50 is best on all four clips (5-17.5 min, 3-6 speakers): accuracy
+  0.957-1.000 vs 0.219-0.652 without linking. Details: `docs/long_audio_results.md`.
+- **Found:** sustained runs throttle (RTF 0.43 at 5 min -> 0.66-0.77 at 16 min); embedding is 5-8% of total.

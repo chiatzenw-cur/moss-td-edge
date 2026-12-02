@@ -1,0 +1,45 @@
+[  10.86 -   14.52] S01   Are we, we're not all like, do the lights so people can see that a bit better.
+[  17.84 -   18.22] S02   Yeah.
+[  18.82 -   20.24] S01   Okay, that's fine.
+[  22.28 -   23.74] S01   Am I supposed to be standing up there?
+[  25.06 -   26.54] S03   So we've got both of these clipped on.
+[  29.04 -   30.24] S03   Is she gonna answer me or not?
+[  29.82 -   30.42] S01   Yeah, I've got.
+[  31.18 -   32.72] S03   So, both of them, okay.
+[  34.18 -   34.64] S01   Yes.
+[  42.58 -   43.42] S03   God.
+[  49.64 -   52.92] S03   Gee, is this gonna fall off if it doesn't, if you put it on?
+[  63.24 -   64.34] S03   Yep, yep, yep.
+[  80.46 -   83.18] S01   Okay. Hello, everybody.
+[  83.21 -   83.72] S03   Hi.
+[  83.75 -   91.51] S01   Um, I'm Sarah, the project manager, and this is our first meeting, surprisingly enough.
+[  91.96 -   99.92] S01   Okay, this is our agenda. Um, we will do some stuff, get to know each other a bit better,
+[  99.95 -  105.34] S01   to feel more comfortable with each other. Um, then we'll go do tool training,
+[ 106.28 -  114.38] S01   talk about the project plan, discuss our own ideas and everything. Um, and we've got twenty five minutes to do that,
+[ 114.41 -  115.92] S01   as far as I can understand.
+[ 117.56 -  124.34] S01   Now, we're developing a remote control, which you probably already know. Um, we want it to be original,
+[ 124.68 -  131.92] S01   something that's people haven't thought of, it's not out in the shops, um, trendy, appealing to a wide market,
+[ 131.95 -  141.12] S01   but, you know, not a hunk of metal, and user-friendly, grannies to kids, maybe even pooches should be able to use it.
+[ 142.81 -  149.12] S01   Okay. Um, first is the functional design. Um, this is where we all go off and do our individual work.
+[ 149.55 -  156.18] S01   Um, what needs need to be fulfilled by the product, um, what effects the product has to have,
+[ 156.58 -  160.98] S01   and how it's actually going to do that. Um, conceptual design.
+[ 162.31 -  167.86] S01   What we're thinking, how it's gonna go, and then the detailed design, how we're actually gonna put it into practice and make it work.
+[ 170.36 -  179.12] S01   Okay, right. We're gonna practise with the pens and draw our favourite animal on the whiteboard. I'll go first.
+[ 179.65 -  184.71] S01   And sum up the characteristics of that animal. So...
+[ 188.81 -  192.92] S01   Okay. I'll leave space for everyone else. Um...
+[ 211.41 -  212.12] S01   That's my thing.
+[ 243.16 -  244.36] S01   We're running out of blue.
+[ 246.91 -  250.63] S01   Okay, I'm not gonna ask you to guess, I'm going to tell you that that's supposed to be a tiger.
+[ 254.48 -  257.31] S01   And I see them as majestic.
+[ 259.83 -  262.24] S01   And independent.
+[ 266.12 -  266.92] S01   And...
+[ 268.66 -  269.16] S01   Proud.
+[ 272.25 -  274.48] S01   Now, who would like to go next?
+[ 274.98 -  275.48] S02   Me?
+[ 275.51 -  276.01] S01   Okay.
+[ 279.12 -  279.71] S02   Cat.
+[ 285.08 -  286.41] S02   Where did this come from?
+[ 287.62 -  288.52] S01   That you're a power one.
+[ 289.03 -  291.21] S02   Oh, yep, thank you.
+[ 289.81 -  290.31] S01   Go.
+[ 293.28 -  296.16] S02   Uh, maybe you can guess what I'm trying to make?
