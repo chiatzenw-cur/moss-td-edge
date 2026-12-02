@@ -6,6 +6,10 @@
 //
 // One window wav per conversation turn (the model card's streaming protocol). Greedy decoding.
 // Reports init time, per-window latency, total wall, RTF, decode tok/s and peak RSS (VmHWM).
+//
+// Eval mode: --independent gives every wav a fresh conversation (same engine) and --jsonl F writes one line per
+// clip: {"wav":..., "latency_s":..., "response":<model JSON>}. --prompt T adds a text item after the audio
+// (Gemma needs an instruction; MOSS-TD's template ignores it). --list F reads wav paths from a file.
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -105,9 +109,21 @@ static long vm_hwm_mb(void) {
   return kb / 1024;
 }
 
+// JSON string escape for paths and prompts (quotes, backslashes, control chars).
+static void json_esc(char* dst, size_t cap, const char* s) {
+  size_t k = 0;
+  for (; *s && k + 7 < cap; ++s) {
+    unsigned char c = (unsigned char)*s;
+    if (c == '"' || c == '\\') { dst[k++] = '\\'; dst[k++] = c; }
+    else if (c < 0x20) k += snprintf(dst + k, cap - k, "\\u%04x", c);
+    else dst[k++] = c;
+  }
+  dst[k] = 0;
+}
+
 int main(int argc, char** argv) {
-  const char *model = NULL, *backend = "cpu", *out_p = NULL;
-  int threads = 4, max_tokens = 2048;
+  const char *model = NULL, *backend = "cpu", *out_p = NULL, *prompt = NULL, *jsonl_p = NULL, *list_p = NULL;
+  int threads = 4, max_tokens = 2048, independent = 0, max_out = 256;
   double audio_s = 0;
   int first_wav = argc;
   for (int i = 1; i < argc; ++i) {
@@ -115,11 +131,34 @@ int main(int argc, char** argv) {
     else if (!strcmp(argv[i], "--backend")) backend = argv[++i];
     else if (!strcmp(argv[i], "--threads")) threads = atoi(argv[++i]);
     else if (!strcmp(argv[i], "--max-tokens")) max_tokens = atoi(argv[++i]);
+    else if (!strcmp(argv[i], "--max-output")) max_out = atoi(argv[++i]);
     else if (!strcmp(argv[i], "--audio-seconds")) audio_s = atof(argv[++i]);
     else if (!strcmp(argv[i], "--out")) out_p = argv[++i];
+    else if (!strcmp(argv[i], "--prompt")) prompt = argv[++i];
+    else if (!strcmp(argv[i], "--jsonl")) jsonl_p = argv[++i];
+    else if (!strcmp(argv[i], "--list")) list_p = argv[++i];
+    else if (!strcmp(argv[i], "--independent")) independent = 1;
     else { first_wav = i; break; }
   }
-  if (!model || first_wav >= argc) {
+  // Wav list: from --list (one path per line) or the remaining argv.
+  char** wavs = argv + first_wav;
+  int n_wavs = argc - first_wav;
+  if (list_p) {
+    FILE* lf = fopen(list_p, "r");
+    if (!lf) { fprintf(stderr, "cannot open %s\n", list_p); return 2; }
+    int cap = 64;
+    wavs = malloc(cap * sizeof *wavs);
+    n_wavs = 0;
+    char line[1024];
+    while (fgets(line, sizeof line, lf)) {
+      line[strcspn(line, "\r\n")] = 0;
+      if (!*line) continue;
+      if (n_wavs == cap) wavs = realloc(wavs, (cap *= 2) * sizeof *wavs);
+      wavs[n_wavs++] = strdup(line);
+    }
+    fclose(lf);
+  }
+  if (!model || n_wavs <= 0) {
     fprintf(stderr, "usage: %s --model M --backend cpu|gpu [--threads N] [--audio-seconds S] [--out F] w*.wav\n", argv[0]);
     return 2;
   }
@@ -141,7 +180,7 @@ int main(int argc, char** argv) {
   LiteRtLmSessionConfig* sc;
   CHECK(p_litert_lm_session_config_create(&sc));
   if (getenv("FORCE_SAMPLER")) CHECK(p_litert_lm_session_config_set_sampler_params(sc, sp));  // default: model metadata sampler (type 1/3 UNIMPLEMENTED on CPU in v0.19.1)
-  CHECK(p_litert_lm_session_config_set_max_output_tokens(sc, 256));
+  CHECK(p_litert_lm_session_config_set_max_output_tokens(sc, max_out));
   LiteRtLmConversationConfig* cc;
   CHECK(p_litert_lm_conversation_config_create(&cc));
   CHECK(p_litert_lm_conversation_config_set_session_config(cc, sc));
@@ -151,25 +190,47 @@ int main(int argc, char** argv) {
   fprintf(stderr, "[init] %.2f s  VmHWM=%ld MB\n", init_s, vm_hwm_mb());
 
   FILE* out = out_p ? fopen(out_p, "w") : NULL;
+  FILE* jl = jsonl_p ? fopen(jsonl_p, "w") : NULL;
+  char ptxt[2048] = "";
+  if (prompt) {
+    char pe[1536];
+    json_esc(pe, sizeof pe, prompt);
+    snprintf(ptxt, sizeof ptxt, ",{\"type\":\"text\",\"text\":\"%s\"}", pe);
+  }
   double t_run = now_s(), worst = 0;
-  int n = argc - first_wav;
-  for (int i = first_wav; i < argc; ++i) {
-    char msg[1024];
+  int n = n_wavs;
+  for (int i = 0; i < n_wavs; ++i) {
+    if (independent && i > 0) {  // fresh context per clip; engine (weights, caches) is reused
+      p_litert_lm_conversation_delete(conv);
+      CHECK(p_litert_lm_conversation_create(engine, cc, &conv));
+    }
+    char path[1024], msg[4096];
+    json_esc(path, sizeof path, wavs[i]);
     snprintf(msg, sizeof msg,
-             "{\"role\":\"user\",\"content\":[{\"type\":\"audio\",\"path\":\"%s\"}]}",
-             argv[i]);
+             "{\"role\":\"user\",\"content\":[{\"type\":\"audio\",\"path\":\"%s\"}%s]}", path, ptxt);
     double tw = now_s();
     LiteRtLmJsonResponse* resp;
-    CHECK(p_litert_lm_conversation_send_message(conv, msg, NULL, NULL, &resp));
+    LiteRtLmStatusCode st = p_litert_lm_conversation_send_message(conv, msg, NULL, NULL, &resp);
     double dt = now_s() - tw;
+    if (st != kLiteRtLmStatusOk) {  // keep going in eval mode; record the failure
+      fprintf(stderr, "[win %3d] FAILED status %d  %s\n", i, (int)st, wavs[i]);
+      if (jl) fprintf(jl, "{\"wav\":\"%s\",\"latency_s\":%.3f,\"error\":%d}\n", path, dt, (int)st);
+      if (!independent) exit(1);
+      continue;
+    }
     if (dt > worst) worst = dt;
     const char* js = NULL;
     CHECK(p_litert_lm_json_response_get_string(resp, &js));
-    fprintf(stderr, "[win %3d] %.3f s  %s\n", i - first_wav, dt, js);
+    fprintf(stderr, "[win %3d] %.3f s  %s\n", i, dt, js);
     if (out) fprintf(out, "%s\n", js);
+    if (jl) {
+      fprintf(jl, "{\"wav\":\"%s\",\"latency_s\":%.3f,\"response\":%s}\n", path, dt, js);
+      fflush(jl);
+    }
     p_litert_lm_json_response_delete(resp);
   }
   double run_s = now_s() - t_run;
+  if (jl) fclose(jl);
 
   // Per-turn decode stats.
   LiteRtLmBenchmarkInfo* bi = NULL;
