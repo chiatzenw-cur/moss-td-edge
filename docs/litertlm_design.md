@@ -20,6 +20,12 @@ weights kept inside each model section. The deduplicated 944 MB file (`--dedupe`
 `TFLiteWeights` section, which needs LiteRT-LM runtime >= 0.19.0; Gallery 1.0.23 (runtime 0.18.1) fails with
 `Failed to open tflite_weights:tf_lite_embedder`. The 1100 MB file gives the same jfk transcript on the S23 (C API, RTF 1.39).
 
+**Runs in stock Google AI Edge Gallery 1.0.23 (Play Store), Audio Scribe task, 2026-12-03:** local import (audio on,
+TopK 1, temperature 0, max tokens 1024), 4.6 s recorded clip -> `[0.48][S01]哈基米哈基米哈基米哈基米哈基米[4.22]`.
+Gallery stats: TTFT 13.8 s, prefill 94.9 tok/s, decode 25.4 tok/s, 143 in / 32 out, RAM 3.25 GB. TTFT is dominated by
+the encoder always processing the full 30 s window (fixed cost) — the obvious next win (GPU encoder / shorter windows).
+Screenshot: `benchmarks/results/s23/litertlm/gallery_audio_scribe.png`.
+
 ### Issues found and fixed while building
 1. **Pending time marker** — markers appear only once the duration reaches them; for n_tok in (62k, 62.5k) the
    remaining audio takes the marker's slots. Caught by the exhaustive layout check (n_tok = 187 failed first).
