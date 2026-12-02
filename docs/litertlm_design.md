@@ -1,4 +1,28 @@
-# MOSS-TD as a `.litertlm` (stock LiteRT-LM / Google AI Edge Gallery) — design (2026-12-02)
+# MOSS-TD as a `.litertlm` (stock LiteRT-LM / Google AI Edge Gallery) — design + results (2026-12-02)
+
+## Result: it runs in the stock runtime
+`MOSS-TD-Edge_q8.litertlm` (944.5 MB: encoder weight-only int8 + in-graph float mel front end, embedder and
+decoder dynamic int8, tied embedding deduplicated by the builder) runs with **no MOSS-TD code in the runtime**:
+
+| where | clip | time | RTF | peak RSS | output |
+| --- | --- | --- | --- | --- | --- |
+| host, `litert-lm` Python (CPU) | jfk 11 s | 16.5 s | — | — | correct text, timestamps, [S01] |
+| host | zh 30 s | 16.8 s | — | — | correct structure, minor char diffs |
+| **S23+, LiteRT-LM Android C API (CPU, 4 thr)** | jfk 11 s | 19.0 s | 1.73 | 2.08 GB | identical to host |
+| **S23+** | zh 30 s | 22.2 s | 0.74 | 2.17 GB | 2 char slips (处里/帅同 vs 处理/率同) |
+
+Transcripts: `benchmarks/results/s23/litertlm/`. Build: `conversion/litertlm/` (`export_litertlm_graphs.py`,
+`build_litertlm.py`), checks: `--component check` (marker layout for all 375 lengths + graph vs reference),
+`verify_encoder_tflite.py` (exported graph vs reference).
+
+### Issues found and fixed while building
+1. **Pending time marker** — markers appear only once the duration reaches them; for n_tok in (62k, 62.5k) the
+   remaining audio takes the marker's slots. Caught by the exhaustive layout check (n_tok = 187 failed first).
+2. **erf GELU** — litert-torch 0.9.1 lowers exact GELU via its JAX bridge, which fails to serialize; replaced by an
+   erf-free exact GELU (Abramowitz-Stegun 7.1.26, |err| < 1.5e-7). Graph still matches the original to ~1e-4.
+3. **Hybrid BATCH_MATMUL** — an int8 constant on the left operand fails to prepare in TFLite; filterbank moved right.
+4. **Dynamic int8 hurt this encoder** — mean feature cosine 0.95-0.97 (min 0.40) vs 0.998 for the port's q8
+   encoder; f32 graph exact (1.0000). Weight-only int8 (int8 weights, float activations): **0.9994-0.9998**, same size.
 
 Goal: a single `.litertlm` that the **stock** LiteRT-LM runtime (and so Gallery's audio task, via local import or a
 future allowlist entry) runs with no custom code. Our C++ engine stays the full experience (speculative decoding,
