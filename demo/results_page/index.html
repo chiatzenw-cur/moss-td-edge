@@ -51,6 +51,8 @@ footer{border-top:1px solid var(--ink)}
 @media(max-width:900px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.cols{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.bar{grid-template-columns:minmax(0,1fr)}.fig{min-height:300px}
 table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@page{size:A4;margin:12mm 12mm 14mm}
+@media print{body{font-size:12.5px;overflow:visible}.band{padding:16px 0}.lede{font-size:14px}h1{font-size:34px}h2{font-size:22px}table{font-size:11px}th{font-size:10px}th,td{padding:5px 6px 5px 0}.scroll,pre{overflow:visible;white-space:pre-wrap}.tx{font-size:12.5px}.tx .t,.tx .s,.small,.key,.bar,.num span{font-size:11px}.num b{font-size:28px}tr,.fig,.bar,pre,.band:has(.journey){break-inside:avoid}h2{break-after:avoid}}
 @media(prefers-reduced-motion:no-preference){.fill{transition:width .8s ease-out}}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
 
