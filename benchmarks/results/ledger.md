@@ -35,6 +35,8 @@ Long-audio speaker-attribution rows use full-context model output as the referen
 | 2026-12-03 | v2 end to end | jfk 11 s wall / RTF | 19.0 s / 1.73 | **8.0 s / 0.73**, same output | LiteRT-LM C API, CPU 4 thr | `s23/litertlm/v2_jfk16k_cpu.txt` |
 | 2026-12-03 | v2 end to end | zh 30 s wall / RTF | 22.2 s / 0.74 | **9.1 s / 0.30**, same output | LiteRT-LM C API, CPU 4 thr | `s23/litertlm/v2_zh_first30s_cpu.txt` |
 | 2026-12-03 | v2 end to end | peak RSS (jfk) | 2.08 GB | 1.57 GB | VmHWM | `s23/litertlm/` |
+| 2026-12-03 | v2 in stock Gallery, Audio Scribe (26.3 s, 5-speaker meeting cut) | TTFT / decode / RAM | v1: 13.8 s / 25.4 tok/s / 3.25 GB (4.6 s clip; encoder runs a full 30 s window either way) | **8.1 s / 21.5 tok/s / 1.69 GB**, 16.1 s total, 5/5 speakers | Gallery live metrics | `s23/litertlm/gallery/` |
+| 2026-12-03 | Gemma-4-E4B-it in the same Gallery task (Gallery default: GPU), same clip | RAM / app survival | — | 4.06 GB; Gallery killed by Android `LOW_MEMORY` twice (after load; after answering), phone in normal use | `dumpsys activity exit-info` | `s23/litertlm/gallery/README.md` |
 
 ## Head-to-head vs Google's Gallery audio models (same phone, same LiteRT-LM runtime, FLEURS 100+100 clips)
 
@@ -65,5 +67,4 @@ Normalized scores (numerals, glosses, Whisper EN normalizer; raw in the doc). Ge
 | 2026-12-03 | AISHELL-4 zh | found: large room over-splits speakers | 6 real -> 11 labels, confusion 10% (fixed 0.50 threshold) | DER parts | `s23/diar/aishell4_analysis.txt` |
 
 ## Pending rows
-- v2 inside Gallery (TTFT on the same kind of clip as v1's 13.8 s).
 - Better speaker embedding for far-field rooms (linking is embedding-limited; oracle bound 2.6% confusion).

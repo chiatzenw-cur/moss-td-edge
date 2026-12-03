@@ -444,8 +444,9 @@ meetings). The same tokens greedily cost about 506 ms. <code>verify_8</code> is 
       "The file loaded in the LiteRT-LM C API but failed in Gallery 1.0.23: <code>Failed to open tflite_weights:tf_lite_embedder</code>.",
       "Builder 0.20 deduplicates the tied embedding into a shared <code>TFLiteWeights</code> section, which needs runtime ≥ 0.19; Gallery ships 0.18.1.",
       "Keep weights inside each model section (<code>--weights-in-model-graph</code>, no dedupe): 944 → 1,100 MB.",
-      "Runs in the stock Play Store Gallery (Audio Scribe): correct speaker-tagged transcript, decode 25.4 tok/s.",
-      "benchmarks/results/s23/litertlm/gallery_audio_scribe.png")}
+      "Runs in the stock Play Store Gallery (Audio Scribe). v2 on a 26 s, five-speaker meeting cut: all speakers separated, "
+      "time to first token 13.8 → 8.1 s (v1 → v2), RAM 3.25 → 1.69 GB.",
+      "benchmarks/results/s23/litertlm/gallery/")}
 {case("2.6 Long meetings: windowing, speaker linking, and the context-limit bug the benchmark found",
       "One pass holds ~90 s. On human-labelled meetings, 117 s of one 36-min meeting (5.5%) was never transcribed.",
       "Every early stop ended exactly where prompt + output reached about 2,040 of the 2,048 KV slots (1233+807, 1142+898, 1192+848). Fast "
@@ -475,6 +476,16 @@ meetings). The same tokens greedily cost about 506 ms. <code>verify_8</code> is 
 <p class=small>Caveats: Gemma ran with its shipped default sampler (the C API's greedy/top-k overrides are unimplemented on CPU). MOSS-TD is
 5-18% slower per clip because it also writes timestamps and speaker tags. One FLEURS English reference is truncated; all three models
 produced the same extra sentence beyond it.</p>
+<h4>Inside the Gallery app itself</h4>
+<p>Same Audio Scribe task, same 26.3 s clip (AISHELL-4 S_R004S01C01, 0:04-0:30: five people introduce themselves, then the
+manager speaks), each model as Gallery runs it by default. The phone was in normal use, with other apps open.</p>
+<table><thead><tr><th>model in Gallery</th><th>accelerator</th><th class=n>load</th><th class=n>first token</th><th class=n>decode</th><th class=n>RAM</th><th>result</th></tr></thead><tbody>
+<tr class=me><td>MOSS-TD Edge v2 (imported)</td><td>CPU</td><td class=n>2.9 s</td><td class=n>8.1 s</td><td class=n>21.5 tok/s</td><td class=n>1.69 GB</td><td>transcript, 5/5 speakers, timestamps</td></tr>
+<tr><td>Gemma-4-E4B-it</td><td>GPU</td><td class=n>22-31 s</td><td class=n>12.1 s</td><td class=n>5.8 tok/s</td><td class=n>4.06 GB</td><td>app killed by Android for low memory, twice</td></tr>
+</tbody></table>
+<p class=small>Android's exit record for both Gemma runs is <code>LOW_MEMORY</code> with the app in the foreground: once right after
+loading, once after answering. That Gemma run had no text prompt, so its output is not used for accuracy; the FLEURS table above is the
+accuracy comparison. Recordings and logs: <code>benchmarks/results/s23/litertlm/gallery/</code>.</p>
 <h3>3.2 Whole meetings against human labels</h3>
 <p>Eight public meetings, 4 h of audio, one settings file for everything. Each meeting is one engine run on the phone,
 cooled below 42 °C first. DER: pyannote.metrics, ±0.25 s collar, overlap scored. cp-err: each speaker's words joined, speakers matched

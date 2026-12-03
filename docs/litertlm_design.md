@@ -26,6 +26,12 @@ Gallery stats: TTFT 13.8 s, prefill 94.9 tok/s, decode 25.4 tok/s, 143 in / 32 o
 the encoder always processing the full 30 s window (fixed cost) — the obvious next win (GPU encoder / shorter windows).
 Screenshot: `benchmarks/results/s23/litertlm/gallery_audio_scribe.png`.
 
+**v2 in stock Gallery (same import settings), 2026-12-03:** 26.3 s cut of a 5-speaker AISHELL-4 meeting: init 2.9 s,
+TTFT 8.1 s (v1: 13.8 s), prefill 165.5 tok/s, decode 21.5 tok/s, 414 in / 173 out, **RAM 1.69 GB** (v1: 3.25 GB), all 5
+speakers separated, same text as the C++ engine. Gemma-4-E4B-it in the same task on the same clip used 4.06 GB, and
+Android killed Gallery with `LOW_MEMORY` twice (phone in normal use). Details, recordings and caveats:
+`benchmarks/results/s23/litertlm/gallery/README.md`.
+
 ### v2: 2.4x faster end to end (2026-12-03), `MOSS-TD-Edge_v2.litertlm` (1100.5 MB)
 Op profile of v1's encoder: 10.9 s per call, mostly F32 GEMM (weight-only int8 is dequantized to float by XNNPACK)
 plus 26 EXP ops (from the erf polynomial) left on the slow reference path. Two fixes:
