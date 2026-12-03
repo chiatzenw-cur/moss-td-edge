@@ -21,9 +21,13 @@ Output (times relative to the cut; the human label for the first turn starts at 
 [10.35][10.64][S05]零零九鞋帽。[11.84][13.48][S01]就是今天咱简单开一个早会，呃。[17.82][18.55][S01]嗯把上个季度的咱咱这个呃销售的情况，呃咱简单大家都说一下。[25.51]
 ```
 
-All five speakers are separated and the text matches the C++ engine on the same audio. The text prompt in the
-screenshot was garbled by the phone's pinyin keyboard; MOSS-TD's prompt template ignores the text item, so it has no
-effect on the output. Files: `moss_v2_meeting_result.png`, `moss_v2_meeting.mp4`.
+All five speakers are separated and the text matches the C++ engine on the same audio.
+
+Re-run for the recording (same session, model cached: init 540 ms) with the English prompt "Write down exactly what is said
+in this audio.": identical output, TTFT 8.5 s, prefill 155.9 tok/s, decode 21.9 tok/s, 414 / 173 tokens, RAM 1.51 GB,
+16.4 s total. (The first run's text prompt had been garbled by the phone's pinyin keyboard; MOSS-TD's template ignores
+the text item, so the output did not change.) Files: `moss_v2_meeting_result.png`, `moss_v2_meeting.mp4` (repo size),
+`docs/media/moss_v2_gallery_meeting.mp4` (720 px, for sharing).
 
 ## Gemma-4-E4B-it (Gallery download, Gallery defaults: GPU)
 
