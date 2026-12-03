@@ -20,3 +20,11 @@ data/
 # local working logs
 models/*.log
 docs/report/report.html
+# private working notes (kept locally, not published)
+docs/linkedin_post.md
+docs/linkedin_story.md
+docs/media/post/
+docs/competitive_landscape.md
+scripts/pyfile.sh
+scripts/pygrep.sh
+scripts/wsl_health.sh

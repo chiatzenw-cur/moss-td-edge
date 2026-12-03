@@ -54,4 +54,4 @@ Per-clip outputs: `benchmarks/results/s23/asr/asr_<model>_<lang>.jsonl`; summary
 - One reference is truncated (en clip 1672): every model produced the same extra sentence; it costs all systems equally.
 - 100 clips per language: differences of ~1 point are within noise; the gaps here (3-6x zh, ~28% en) are not.
 - FLEURS is single-speaker read speech: it measures transcription only. MOSS-TD's diarization (its main purpose) is not
-  exercised here; multi-speaker evaluation with human labels (AISHELL-4 / AMI) is pending.
+  exercised here; it is scored separately against human labels on AISHELL-4 and AMI meetings (`docs/diarization_results.md`).

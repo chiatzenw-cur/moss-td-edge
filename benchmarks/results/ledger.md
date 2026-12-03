@@ -1,7 +1,6 @@
 # Metrics ledger: every stage, before -> after
 
-One row per change, numbers as measured on the Samsung S23+ (SM8550) unless noted. Keep adding rows; this is the
-source for the final write-up (`docs/linkedin_story.md`). "Same output" means the transcript text is identical.
+One row per change, numbers as measured on the Samsung S23+ (SM8550) unless noted. "Same output" means the transcript text is identical.
 Long-audio speaker-attribution rows use full-context model output as the reference; the meeting section uses human labels.
 
 ## C++ engine (our runtime)
@@ -66,5 +65,5 @@ Normalized scores (numerals, glosses, Whisper EN normalizer; raw in the doc). Ge
 | 2026-12-03 | AISHELL-4 zh | RTF / peak RAM | 0.59-0.77 / ~2.1 GB | engine e2e | `s23/diar/aishell4_*.log` |
 | 2026-12-03 | AISHELL-4 zh | found: large room over-splits speakers | 6 real -> 11 labels, confusion 10% (fixed 0.50 threshold) | DER parts | `s23/diar/aishell4_analysis.txt` |
 
-## Pending rows
+## Next
 - Better speaker embedding for far-field rooms (linking is embedding-limited; oracle bound 2.6% confusion).

@@ -1,7 +1,7 @@
 # Decision log
 
 Engineering choices for MOSS-TD Edge, with the evidence behind each. Newest last. All dates 2026-12-01 unless noted.
-Numbers link back to `docs/phase0_results.md`, `docs/s23_benchmark.md`, `docs/competitive_landscape.md`.
+Numbers link back to `docs/phase0_results.md`, `docs/s23_benchmark.md`.
 
 ---
 

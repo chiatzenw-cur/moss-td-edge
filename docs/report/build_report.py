@@ -249,17 +249,6 @@ def md_tables(md):
     return "\n".join(out)
 
 
-def post_html():
-    md = open(os.path.join(ROOT, "docs/linkedin_post.md"), encoding="utf-8").read()
-    body = md.split("---", 1)[1].split("---", 1)[0].strip()
-    paras = []
-    for block in body.split("\n\n"):
-        t = e(block.strip())
-        t = re.sub(r"\*\*([^*]+)\*\*", r"<b>\1</b>", t).replace("\n", "<br>")
-        paras.append(f"<p>{t}</p>")
-    return "\n".join(paras)
-
-
 # ------------------------------------------------------------------ document
 CSS = """
 @page{size:A4;margin:16mm 16mm 18mm 16mm;@bottom-left{content:"MOSS-TD Edge · technical report";font:8pt 'IBM Plex Sans',Segoe UI,sans-serif;color:#5a6070}
@@ -293,8 +282,6 @@ td.n,th.n{text-align:right;white-space:nowrap}tr.me td{font-weight:600}tr{break-
 .case .row{display:grid;grid-template-columns:20mm 1fr;gap:6pt;font-size:9pt;margin:1pt 0}
 .case .row b{color:#5a6070;font-weight:600;font-size:8.2pt;text-transform:none}
 .res{font-weight:600}
-.post{border:.8pt solid #d9dce3;border-radius:4pt;padding:12pt 14pt;font-size:9.8pt;line-height:1.55;background:#fff}
-.post p{margin:0 0 7pt}
 .callout{background:#f3f4f7;border-radius:3pt;padding:7pt 9pt;margin:4pt 0 8pt;break-inside:avoid}
 .toc td{border:0;padding:1.5pt 0}.toc td.n{color:#5a6070}
 .cover-meta{font-size:8.6pt;color:#5a6070;margin-top:6pt}
@@ -302,7 +289,7 @@ td.n,th.n{text-align:right;white-space:nowrap}tr.me td{font-weight:600}tr{break-
 
 
 def build_html(toc=None):
-    toc = toc or {k: "?" for k in ("s1", "s2", "s3", "s4", "s5", "A", "B", "C")}
+    toc = toc or {k: "?" for k in ("s1", "s2", "s3", "s4", "s5", "B", "C")}
     rows, before = meetings()
     order_zh = ["S_R004S01C01", "M_R003S01C01", "S_R003S01C01", "L_R003S01C02"]
     order_en = ["ES2004a", "IS1009a", "TS3003a", "EN2002a"]
@@ -358,9 +345,8 @@ after, with lossless checks where the change should not alter output. It also re
 <tr><td>3. Accuracy: head-to-head and real meetings</td><td class=n>{toc["s3"]}</td></tr>
 <tr><td>4. Negative results and limits</td><td class=n>{toc["s4"]}</td></tr>
 <tr><td>5. Method and reproducibility · 6. Next steps</td><td class=n>{toc["s5"]}</td></tr>
-<tr><td>Appendix A. LinkedIn post (final text)</td><td class=n>{toc["A"]}</td></tr>
-<tr><td>Appendix B. Metrics ledger: every stage, before → after</td><td class=n>{toc["B"]}</td></tr>
-<tr><td>Appendix C. Public results page (as printed)</td><td class=n>{toc["C"]}</td></tr>
+<tr><td>Appendix A. Metrics ledger: every stage, before → after</td><td class=n>{toc["B"]}</td></tr>
+<tr><td>Appendix B. Public results page (as printed)</td><td class=n>{toc["C"]}</td></tr>
 </tbody></table>
 </section>""")
 
@@ -563,7 +549,7 @@ are verified against the PyTorch reference by feature cosine and exhaustive layo
 <li><b>Metrics.</b> CER/WER after a fixed normalizer, with clip medians and runaway counts alongside means. DER from pyannote.metrics with
 explicit collar and UEM. cpWER/cpCER with Hungarian speaker assignment. Missed speech split into edges, overlap and truncation by
 <code>diar_analyze.py</code>.</li>
-<li><b>Ledger.</b> Every stage has a before/after row with the command and the raw log (Appendix B).</li>
+<li><b>Ledger.</b> Every stage has a before/after row with the command and the raw log (Appendix A).</li>
 </ul>
 <pre>python benchmarks/eval/fleurs_prep.py ...                      # FLEURS subsets (CC BY 4.0)
 sh benchmarks/phone_asr_matrix.sh                             # head-to-head on the phone
@@ -589,12 +575,7 @@ AMI (CC BY 4.0), AISHELL-4 (CC BY-SA 4.0). Gemma models were used only as benchm
     # ---------------- appendices
     a(f"""<section class=sec>
 <div class=kicker>Appendix A</div>
-<h2>LinkedIn post (final text)</h2>
-<p class=mute small>Repository and results: github.com/chiatzenw-cur/moss-td-edge.</p>
-<div class=post>{post_html()}</div>
-</section>""")
-    a(f"""<section class=sec>
-<div class=kicker>Appendix B</div>
+<p class="mute small">Repository: github.com/chiatzenw-cur/moss-td-edge.</p>
 <h2>Metrics ledger: every stage, before → after</h2>
 {md_tables(ledger)}
 </section>""")
@@ -618,10 +599,10 @@ def to_pdf(src, dst):
 
 HEADS = (("s1", "1. Problem and constraints"), ("s2", "2. Optimization log"), ("s3", "3. Accuracy: head-to-head"),
          ("s4", "4. Negative results and limits"), ("s5", "5. Method and reproducibility"),
-         ("A", "LinkedIn post (final text)"), ("B", "Metrics ledger: every stage"))
+         ("B", "Metrics ledger: every stage"))
 TITLES = {"s1": "1. Problem and constraints", "s2": "2. Optimization log", "s3": "3. Accuracy", "s4": "4. Negative results and limits",
-          "s5": "5. Method, reproducibility, next steps", "A": "Appendix A. LinkedIn post", "B": "Appendix B. Metrics ledger",
-          "C": "Appendix C. Results page"}
+          "s5": "5. Method, reproducibility, next steps", "B": "Appendix A. Metrics ledger",
+          "C": "Appendix B. Results page"}
 
 
 def find_pages(pdf):
