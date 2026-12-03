@@ -3,7 +3,15 @@
 MOSS-TD Edge transcribes whole meetings on a Samsung S23+ (CPU, 4 threads, fully offline) and labels every line with
 a speaker and timestamps. This page scores that output against **human labels** on public meeting corpora.
 
-Status: AMI (English) done; AISHELL-4 (Mandarin) running on the phone. Numbers will be added below when it finishes.
+**Summary (8 meetings, 4 h of audio, one settings file for all):**
+
+| set | audio | DER | cpWER / cpCER | WER / CER ignoring speakers | speed | RAM |
+| --- | --- | --- | --- | --- | --- | --- |
+| AMI (English, headset mix) | 92 min | 24.8% | 24.2% | 23.2% | 0.54-0.81× real time | ~2.1 GB |
+| AISHELL-4 (Mandarin, far-field) | 154 min | 10.4% | 25.7% | 14.5% | 0.59-0.77× real time | ~2.1 GB |
+
+On English, the DER is mostly missed speech: tight segment edges, overlapped talk and windows that stop early. Who-said-what
+is reliable. On Mandarin, the DER is low, and the error that remains is speaker confusion in the large room.
 
 ## Setup
 
@@ -13,8 +21,9 @@ Status: AMI (English) done; AISHELL-4 (Mandarin) running on the phone. Numbers w
 - **AMI** (CC BY 4.0), 4 meetings: IS1009a, ES2004a, TS3003a, EN2002a. Audio is the Mix-Headset recording (mix of
   the close-talk mics). Reference segments + scoring region come from the standard `only_words` setup of
   `pyannote/AMI-diarization-setup`. Reference words come from the AMI manual annotations 1.6.2.
-- **AISHELL-4** (CC BY-SA 4.0), 4 test meetings, one per room size (S/M/L): far-field array, channel 0 only.
-  The reference keeps fillers (呃, 嗯), which the model often omits, so CER is pessimistic.
+- **AISHELL-4** (CC BY-SA 4.0), 4 test meetings covering all three room sizes (S/M/L): far-field array, channel 0
+  only. Reference segments and text come from the TextGrids; tags like `<sil>` are removed. The UEM is the whole
+  recording.
 - **Metrics** (`benchmarks/eval/score_diar.py`):
   - **DER**: pyannote.metrics, ±0.25 s collar, overlap scored, inside the UEM. Split into missed speech, false alarm
     and speaker confusion.
@@ -58,9 +67,29 @@ How to read it:
 - **Speed and memory**: 0.54-0.81× real time (a 36-minute meeting takes 29 minutes), ~2.1 GB peak, all on CPU.
   The longer meetings are slower because the phone heats up and throttles.
 
-## AISHELL-4 results (Mandarin)
+## AISHELL-4 results (Mandarin, far-field, 154 min, 5-6 speakers per meeting)
 
-Running: S_R003S01C01, S_R004S01C01, M_R003S01C01, L_R003S01C02 (37-39 min each, 5-6 speakers).
+| meeting (room) | min | speakers ref / found | DER | missed | false alarm | confusion | cpCER | CER ignoring speakers | RTF | peak RAM |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| S_R003S01C01 (small) | 37.0 | 5 / 6 | 9.2% | 1.6% | 1.2% | 6.3% | 25.6% | 12.5% | 0.68 | 2.17 GB |
+| S_R004S01C01 (small) | 39.1 | 5 / 5 | 5.5% | 4.0% | 0.1% | 1.4% | 9.9% | 6.9% | 0.59 | 2.14 GB |
+| M_R003S01C01 (medium) | 38.0 | 6 / 7 | 7.7% | 3.6% | 0.3% | 3.8% | 22.7% | 16.0% | 0.70 | 2.12 GB |
+| L_R003S01C02 (large) | 39.4 | 6 / 11 | 19.1% | 5.9% | 3.1% | 10.1% | 43.7% | 22.4% | 0.77 | 2.11 GB |
+| **pooled** | 153.5 | | **10.4%** | | | | **25.7%** | 14.5% | 0.59-0.77 | ~2.1 GB |
+
+How to read it:
+- **Low DER even from a single far-field mic**: 5.5-9.2% in the small and medium rooms. These meetings have little
+  overlap (1.4-9%). The segment edges also match the human ones better than on AMI: missed speech is only 1.6-5.9%.
+- **cpCER is about twice the plain CER whenever speakers are confused.** A character given to the wrong speaker
+  counts twice: once as a deletion for the real speaker and once as an insertion for the wrong one. In S_R004S01C01,
+  where all 5 speakers were found, cpCER is 9.9%.
+- **The large room is the weak spot.** The speaker linker split 6 people into 11 labels (10% confusion). Speaker
+  embeddings from a distant, echoey single channel vary more, and the 0.50 linking threshold is the same one used
+  everywhere. A per-room threshold, or clustering to a target speaker count, is the obvious next step. This is not
+  tuned here: one threshold for every meeting.
+- **Windows that stop early** happen here too, but rarely: 6 windows in 4 meetings, 52 s of audio in total (0.6% of
+  154 min). Breakdown: `benchmarks/results/s23/diar/aishell4_analysis.txt`.
+- The model transcribes fillers (呃, 嗯) like the references do, so keeping them in the reference does not inflate CER.
 
 ## Reproduce
 

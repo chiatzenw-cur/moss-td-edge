@@ -1,0 +1,18 @@
+aishell4 S_R003S01C01: speech 34.1 min, overlapped 4.0%
+  speech with no hypothesis: 86 s (4.2%) = single-speaker 83 s + overlapped 3 s; 423 pieces, 11 s in gaps >= 3 s
+  windows stopped mid-segment: 2, audio left untranscribed 12 s (0.6% of meeting)
+    at 1756.5 s, window ends 1766.3 s
+    at 2108.0 s, window ends 2110.4 s
+aishell4 S_R004S01C01: speech 34.8 min, overlapped 1.4%
+  speech with no hypothesis: 119 s (5.7%) = single-speaker 119 s + overlapped 1 s; 430 pieces, 0 s in gaps >= 3 s
+  windows stopped mid-segment: 0, audio left untranscribed 0 s (0.0% of meeting)
+aishell4 M_R003S01C01: speech 34.3 min, overlapped 6.3%
+  speech with no hypothesis: 110 s (5.3%) = single-speaker 108 s + overlapped 2 s; 464 pieces, 8 s in gaps >= 3 s
+  windows stopped mid-segment: 1, audio left untranscribed 5 s (0.2% of meeting)
+    at 2005.8 s, window ends 2010.8 s
+aishell4 L_R003S01C02: speech 35.2 min, overlapped 9.0%
+  speech with no hypothesis: 153 s (7.2%) = single-speaker 145 s + overlapped 8 s; 403 pieces, 29 s in gaps >= 3 s
+  windows stopped mid-segment: 3, audio left untranscribed 35 s (1.5% of meeting)
+    at 907.1 s, window ends 922.7 s
+    at 1755.7 s, window ends 1760.3 s
+    at 1829.1 s, window ends 1843.8 s

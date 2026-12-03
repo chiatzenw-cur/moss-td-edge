@@ -54,8 +54,12 @@ Normalized scores (numerals, glosses, Whisper EN normalizer; raw in the doc). Ge
 | 2026-12-03 | AMI en | cpWER / WER ignoring speakers | **24.2% / 23.2%** | min-permutation over speakers | `s23/diar/summary.jsonl` |
 | 2026-12-03 | AMI en | RTF / peak RAM | 0.54-0.81 (thermal) / ~2.1 GB | engine e2e | `s23/diar/ami_*.log` |
 | 2026-12-03 | AMI en | found: windows that stop mid-segment | 7 of 26 windows in EN2002a, 5.5% of audio untranscribed (fix: re-decode from last timestamp) | `diar_analyze.py` | `s23/diar/ami_analysis.txt` |
+| 2026-12-03 | AISHELL-4 zh far-field, 4 meetings, 154 min | DER | **10.4%** (small/medium rooms 5.5-9.2%; large room 19.1%) | same | `docs/diarization_results.md` |
+| 2026-12-03 | AISHELL-4 zh | cpCER / CER ignoring speakers | **25.7% / 14.5%** (best meeting 9.9% / 6.9%) | same | `s23/diar/summary.jsonl` |
+| 2026-12-03 | AISHELL-4 zh | RTF / peak RAM | 0.59-0.77 / ~2.1 GB | engine e2e | `s23/diar/aishell4_*.log` |
+| 2026-12-03 | AISHELL-4 zh | found: large room over-splits speakers | 6 real -> 11 labels, confusion 10% (fixed 0.50 threshold) | DER parts | `s23/diar/aishell4_analysis.txt` |
 
 ## Pending rows
 - v2 inside Gallery (TTFT on the same kind of clip as v1's 13.8 s).
-- AISHELL-4 (zh) human-labeled meetings: running on the phone.
+- Speaker-linking threshold / target-count clustering: before/after on L_R003S01C02.
 - Early-stop fix (re-decode from last timestamp): before/after on EN2002a.
