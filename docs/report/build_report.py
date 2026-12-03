@@ -29,7 +29,7 @@ def pct(v, nd=1):
 def hbars(rows, width=520, unit="", maxv=None, label_w=200, bar_h=16, gap=8, fmt=None, note=None):
     """rows: (label, value, colour). Horizontal bars with value labels."""
     maxv = maxv or max(r[1] for r in rows) * 1.15
-    fmt = fmt or (lambda v: f"{v:g}{unit}")
+    fmt = fmt or (lambda v: f"{v:.1f}{unit}" if unit == "%" else f"{v:g}{unit}")
     h = len(rows) * (bar_h + gap) + 4
     W = width - label_w - 60
     o = [f'<svg viewBox="0 0 {width} {h}" width="{width}" xmlns="http://www.w3.org/2000/svg" font-size="10">']
@@ -590,7 +590,7 @@ AMI (CC BY 4.0), AISHELL-4 (CC BY-SA 4.0). Gemma models were used only as benchm
     a(f"""<section class=sec>
 <div class=kicker>Appendix A</div>
 <h2>LinkedIn post (final text)</h2>
-<p class=mute small>Repository: github.com/chiatzenw-cur/moss-td-edge. The results-page link is filled at posting time.</p>
+<p class=mute small>Repository and results: github.com/chiatzenw-cur/moss-td-edge.</p>
 <div class=post>{post_html()}</div>
 </section>""")
     a(f"""<section class=sec>
