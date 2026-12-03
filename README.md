@@ -4,7 +4,7 @@ Fully offline multi-speaker transcription (ASR + diarization + timestamps) on An
 built on [MOSS-Transcribe-Diarize](https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize)
 (0.9B, Apache-2.0) and LiteRT. Output format: `[start][S01]text[end]...`.
 
-> Status: **Fully on-device on a Galaxy S23+:** WAV -> native front end -> speculative decoding (DFlash2) -> speaker-labelled transcript, with 90 s windowing + cross-window speaker linking for long meetings. 90 s clip RTF 0.38; 16-17 min meetings RTF 0.66-0.77 (throttled), speaker attribution 0.96-1.00 vs the full-context model. See [docs/long_audio_results.md](docs/long_audio_results.md), [docs/spec_decode_results.md](docs/spec_decode_results.md).
+> Status: **Fully on-device on a Galaxy S23+:** WAV -> native front end -> speculative decoding (DFlash2) -> speaker-labelled transcript, with windowing + cross-window speaker linking for long meetings. Also packaged as a stock `.litertlm` that runs in Google AI Edge Gallery. Results below.
 
 ## Layout
 
@@ -30,20 +30,27 @@ bash scripts/run_host_baseline.sh $S/jfk.wav jfk
 bash scripts/run_host_baseline.sh $S/golden_zh_5min.wav zh5min
 ```
 
-## Benchmarks
+## Results (Samsung Galaxy S23+, CPU only, offline)
 
-| Metric | Reference | Edge baseline | Optimized |
-| --- | --- | --- | --- |
-| WER / CER | TBD | TBD | TBD |
-| DER | TBD | TBD | TBD |
-| Speaker-attributed WER | TBD | TBD | TBD |
-| RTF | TBD | TBD | TBD |
-| Time to first segment | TBD | TBD | TBD |
-| Peak RSS | TBD | TBD | TBD |
-| Model size | TBD | ~700 MB (q8 enc/emb + int4 dec) | TBD |
-| 30-min thermal stability | — | TBD | TBD |
+| what | result | details |
+| --- | --- | --- |
+| Accuracy vs Google's Gallery audio models (FLEURS, 100 clips/lang, same phone + stock LiteRT-LM) | zh CER **4.9%** vs 15.0% (Gemma-4-E4B) / 31.4% (Gemma-3n-E2B); en WER **7.2%** vs 10.0% / 10.1% | [docs/asr_head_to_head.md](docs/asr_head_to_head.md) |
+| Memory / size in the stock runtime | **1.46 GB** peak, 1.1 GB file (Gemma: 2.8-2.9 GB, 3.7 GB) | same |
+| Whole meetings vs human labels, Mandarin far-field (AISHELL-4, 4 meetings, 154 min) | DER **10.4%** (best 5.5%), cpCER 25.7% | [docs/diarization_results.md](docs/diarization_results.md) |
+| Whole meetings vs human labels, English (AMI, 4 meetings, 92 min) | DER 22.8%, cpWER 22.2% | same |
+| Speculative decoding (DFlash2), lossless | decode 8.8 -> **18.6 tok/s**, token-identical | [docs/spec_decode_results.md](docs/spec_decode_results.md) |
+| 90 s, 3-speaker clip, end to end | RTF **0.38** (34 s) | same |
+| Meetings, end to end | 0.54-0.84x real time, ~2.1 GB peak | [docs/diarization_results.md](docs/diarization_results.md) |
+| Runs in the unmodified Google AI Edge Gallery app | yes (`.litertlm`, Audio Scribe) | [docs/litertlm_design.md](docs/litertlm_design.md) |
+
+Every number, before and after each change: [benchmarks/results/ledger.md](benchmarks/results/ledger.md).
 
 ## License & attribution
 
-Apache-2.0. Model weights © OpenMOSS (Apache-2.0); LiteRT conversion by the
-`vieenrose/LiteRT` moss-td-port (Apache-2.0). Modifications are documented per file.
+Apache-2.0 (see [LICENSE](LICENSE)). Model weights © OpenMOSS (MOSS-Transcribe-Diarize, Apache-2.0); LiteRT conversion
+by the `vieenrose/LiteRT` moss-td-port (Apache-2.0); DFlash2 speculative-decoding drafter by wilsonzheng0327
+(served in sglang-omni; architecture from vllm-project speculators); runtime: Google LiteRT and LiteRT-LM (Apache-2.0); speaker
+embedding: WeSpeaker. Modifications are documented per file.
+
+Evaluation data (downloaded by the scripts, not redistributed): FLEURS (CC BY 4.0), AMI Meeting Corpus (CC BY 4.0),
+AISHELL-4 (CC BY-SA 4.0).

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MOSS-TD Edge results</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Noto+Serif+SC:wght@400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a lab notebook plate, exact and calm; the finding first, numbers with their source.
+   IDEA: a printed meeting record: who spoke when, the human mark against the machine's.
+   PICTURE: speaker lanes from a real 39-min far-field meeting: human labels vs the phone's output.
+   COLOUR and TYPE: white plate, ink, prussian for the human reference, carmine for the phone. Literata.
+   LAYOUT: finding + figure first, key numbers under it, then comparisons, the journey, limits, credits. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e8eaee);--mute:light-dark(#5a6070,#9aa1ae);
+--rule:light-dark(#d9dce3,#2a2f39);--ref:light-dark(#0b4f8a,#6aa8e6);--mine:light-dark(#c1121f,#ff6b73);--soft:light-dark(#f4f5f8,#161a21)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Literata,Georgia,serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+h1{font-weight:600;font-size:clamp(32px,4.6vw,50px);line-height:1.05;text-wrap:balance;margin:0 0 14px;max-width:22ch}
+h2{font-weight:600;font-size:clamp(24px,2.6vw,32px);line-height:1.15;text-wrap:balance;margin:0 0 10px;max-width:34ch}
+p{max-width:68ch;margin:0 0 12px}.lede{font-size:18px;color:var(--mute);max-width:62ch}
+.mute{color:var(--mute)}.small{font-size:14px}a{color:var(--ref)}
+.top{display:grid;gap:28px}
+.fig{position:relative;min-height:340px;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);margin-top:8px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.key{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin:10px 0 0}
+.key i{display:inline-block;width:22px;height:8px;margin-right:6px;vertical-align:middle;border-radius:2px}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--rule);margin-top:28px}
+.num{padding:18px 18px 14px 0;border-bottom:1px solid var(--rule)}
+.num b{display:block;font-weight:600;font-size:clamp(30px,3.6vw,44px);line-height:1;font-variant-numeric:tabular-nums}
+.num span{display:block;font-size:14px;color:var(--mute);margin-top:6px;max-width:26ch}
+.soft{background:var(--soft)}
+table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:9px 10px 9px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mute)}td.n,th.n{text-align:right;white-space:nowrap}
+tr.me td{font-weight:600}
+.bars{display:grid;gap:14px;margin-top:14px}
+.bar{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:12px;align-items:center;font-size:15px}
+.track{position:relative;height:26px}
+.fill{position:absolute;left:0;top:3px;height:20px;border-radius:2px}
+.fill em{position:absolute;left:calc(100% + 8px);top:0;font-style:normal;font-size:14px;white-space:nowrap;line-height:20px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.tx{font-family:"Noto Serif SC",Literata,serif;font-size:16px;line-height:1.7;margin:14px 0 0;padding:0;list-style:none}
+.tx li{display:grid;grid-template-columns:4.2em 4.6em minmax(0,1fr);gap:8px;padding:6px 0;border-bottom:1px solid var(--rule)}
+.tx .t{color:var(--mute);font-family:Literata,serif;font-size:14px;font-variant-numeric:tabular-nums}
+.tx .s{color:var(--mine);font-family:Literata,serif;font-size:14px}
+.journey td:first-child{width:38%}
+.arrow{white-space:nowrap}.arrow b{font-weight:600}
+pre{overflow-x:auto;background:var(--soft);padding:14px;font-size:14px;line-height:1.5;border-radius:4px}
+.scroll{overflow-x:auto}
+footer{border-top:1px solid var(--ink)}
+@media(max-width:900px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.bar{grid-template-columns:minmax(0,1fr)}.fig{min-height:300px}
+table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.fill{transition:width .8s ease-out}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+
+<section class="band"><div class="wrap top">
+<div>
+<h1>Who said what, transcribed on a phone with no network</h1>
+<p class="lede">MOSS-TD Edge runs a 0.9B speech model (MOSS-Transcribe-Diarize) fully offline on a Samsung Galaxy S23+. It writes the transcript, labels every line with a speaker and timestamps it, on the CPU alone. Below, three minutes of a real 39-minute far-field meeting: the human annotators' speaker labels against what the phone produced.</p>
+</div>
+<div>
+<div class="fig" id="lanes"><svg id="lsvg" role="img" aria-label="Speaker lanes: human labels and phone output for four speakers over three minutes"></svg></div>
+<div class="key"><span><i style="background:var(--ref)"></i>human labels (AISHELL-4)</span><span><i style="background:var(--mine)"></i>phone output, same speaker</span><span>Meeting S_R004S01C01, 5:30-8:30 · whole meeting: DER 5.5%, all 5 speakers found</span></div>
+</div>
+<div class="nums">
+<div class="num"><b>4.9%</b><span>Mandarin character error on FLEURS (Gemma-4-E4B in Google's Gallery: 15.0%)</span></div>
+<div class="num"><b>10.4%</b><span>diarization error over 2.5 h of far-field Mandarin meetings, single mic</span></div>
+<div class="num"><b>2.1×</b><span>faster decoding from speculative decoding, output token-identical</span></div>
+<div class="num"><b>1.46 GB</b><span>peak RAM in Google's stock LiteRT-LM runtime (Gemma: 2.8-2.9 GB)</span></div>
+</div>
+</div></section>
+
+<section class="band soft"><div class="wrap cols">
+<div>
+<h2>More accurate than the audio models Google ships in its own app</h2>
+<p>Same phone, same stock LiteRT-LM runtime, 100 FLEURS clips per language, scored with the same normalizer. MOSS-TD also emits speakers and timestamps; the Gemma models only transcribe.</p>
+<div class="bars" id="h2h"></div>
+<p class="small mute" style="margin-top:14px">Character/word error rate, normalized (numerals, glosses, Whisper English normalizer). Gemma ran with its shipped default sampler.</p>
+</div>
+<div>
+<table class="stack"><thead><tr><th>system</th><th class="n">zh CER</th><th class="n">en WER</th><th class="n">s / clip</th><th class="n">peak RAM</th><th class="n">size</th></tr></thead>
+<tbody>
+<tr class="me"><td>MOSS-TD Edge v2</td><td class="n">4.9%</td><td class="n">7.2%</td><td class="n">9.7 / 10.1</td><td class="n">1.46 GB</td><td class="n">1.1 GB</td></tr>
+<tr><td>Gemma-4-E4B-it</td><td class="n">15.0%</td><td class="n">10.0%</td><td class="n">9.3 / 8.6</td><td class="n">2.8-2.9 GB</td><td class="n">3.7 GB</td></tr>
+<tr><td>Gemma-3n-E2B-it</td><td class="n">31.4%</td><td class="n">10.1%</td><td class="n">9.1 / 8.5</td><td class="n">2.9 GB</td><td class="n">3.7 GB</td></tr>
+</tbody></table>
+<p class="small mute" style="margin-top:12px">The model is packaged as a standard <code>.litertlm</code> file and runs in the unmodified Google AI Edge Gallery app (Audio Scribe).</p>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Whole meetings, scored against human labels</h2>
+<p>Eight public meetings, four hours of audio, one settings file for all. Each meeting is one run on the phone: about 80-second windows, then speakers are linked across windows with a voice embedding.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>meeting</th><th class="n">min</th><th class="n">speakers ref / found</th><th class="n">DER</th><th class="n">confusion</th><th class="n">cpWER / cpCER</th><th class="n">ignoring speakers</th><th class="n">× real time</th></tr></thead>
+<tbody id="meet"></tbody></table></div>
+<p class="small mute" style="margin-top:12px">DER: pyannote.metrics, ±0.25 s collar, overlapped speech scored. cp-error: each speaker's words joined, speakers matched to minimize edits. AMI uses the headset mix; AISHELL-4 a single far-field channel. Peak RAM about 2.1 GB throughout.</p>
+<div class="cols" style="margin-top:22px">
+<div>
+<h2>What the phone wrote</h2>
+<p class="mute">Model output for the first 45 seconds of the window in the figure, unedited, speaker names mapped to the annotators'.</p>
+<ul class="tx" id="tx"></ul>
+</div>
+<div>
+<h2>Where it still falls short</h2>
+<p><b>Overlapping talk.</b> The model writes one speaker at a time. In the most informal English meeting, 27% of the speech overlaps, and that is most of its 28% DER.</p>
+<p><b>Large, echoey rooms.</b> In the large-room meeting the voice embeddings blur: six people became eleven labels and confusion is 10%. With perfect cross-window linking it would be 2.6%, so the transcription itself is fine and the speaker embedding is the bottleneck. Retuning the clustering did not close the gap; it needs a better embedding.</p>
+<p><b>Dense dialogue (fixed).</b> Fast back-and-forth produced more timestamp and speaker tokens than the decoder's 2,048-token context holds, and the rest of the window went unwritten. __RESUME_NOTE__</p>
+</div>
+</div>
+</div></section>
+
+<section class="band soft"><div class="wrap">
+<h2>How it got fast enough: every change, measured before and after</h2>
+<div class="scroll"><table class="journey stack"><thead><tr><th>change</th><th>metric</th><th class="n">before → after</th></tr></thead><tbody id="jr"></tbody></table></div>
+</div></section>
+
+<footer class="band"><div class="wrap cols">
+<div>
+<h2>Credits</h2>
+<p>Model: MOSS-Transcribe-Diarize by OpenMOSS (Apache-2.0). LiteRT conversion this builds on: the moss-td port by vieenrose. Speculative-decoding drafter: DFlash2 by wilsonzheng0327, served in sglang-omni. Runtime: Google LiteRT and LiteRT-LM. Speaker embedding: WeSpeaker.</p>
+<p>Data: FLEURS (CC BY 4.0), AMI Meeting Corpus (CC BY 4.0), AISHELL-4 (CC BY-SA 4.0).</p>
+</div>
+<div>
+<h2>Reproduce</h2>
+<p class="mute">Every number on this page has a command and a raw log in the repository (<code>benchmarks/results/ledger.md</code>).</p>
+<pre>python benchmarks/eval/diar_prep.py aishell4 S_R004S01C01
+sh benchmarks/phone_diar.sh aishell4_S_R004S01C01   # on the phone
+python benchmarks/eval/score_diar.py --set aishell4 \
+  --meeting S_R004S01C01 aishell4_S_R004S01C01.txt</pre>
+</div>
+</div></footer>
+
+<script>{
+const L=__LANES__;
+const MEET=__MEET__;
+const H2H=[["Mandarin CER · MOSS-TD Edge",4.9,1],["Mandarin CER · Gemma-4-E4B",15.0,0],["Mandarin CER · Gemma-3n-E2B",31.4,0],
+["English WER · MOSS-TD Edge",7.2,1],["English WER · Gemma-4-E4B",10.0,0],["English WER · Gemma-3n-E2B",10.1,0]];
+const JR=[["Speculative decoding (DFlash2), lossless","decode speed, 90 s meeting","8.8 → 18.6 tokens/s"],
+["Drafter attention rebuilt (head-major cache)","draft call","680 → 23.6 ms"],
+["File-backed weight cache","peak memory","2.6-2.9 → 1.37 GB"],
+["Native C++ front end + speculation","90 s, 3 speakers, × real time","0.67 → 0.38"],
+["Encoder: float front end + dynamic int8","encoder per 30 s window","10.9 → 4.0 s"],
+["Stock runtime, end to end","30 s Mandarin clip, wall time","22.2 → 9.1 s"],
+["Window resume at the context limit","EN2002a, audio left untranscribed","__RESUME_ROW__"]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const mx=35;
+document.getElementById('h2h').innerHTML=H2H.map(([l,v,me])=>`<div class="bar"><span>${esc(l)}</span><div class="track"><div class="fill" style="width:${(v/mx*80).toFixed(1)}%;background:${me?'var(--mine)':'var(--mute)'}"><em>${v.toFixed(1)}%</em></div></div></div>`).join('');
+document.getElementById('meet').innerHTML=MEET.map(r=>`<tr${r[0].startsWith('S_R004')?' class="me"':''}><td>${esc(r[0])}</td>${r.slice(1).map(v=>`<td class="n">${esc(v)}</td>`).join('')}</tr>`).join('');
+document.getElementById('jr').innerHTML=JR.map(([a,b,c])=>`<tr><td>${esc(a)}</td><td>${esc(b)}</td><td class="n arrow"><b>${esc(c)}</b></td></tr>`).join('');
+const name=s=>'Speaker '+s.split('-')[0].replace(/^0+/,'');
+document.getElementById('tx').innerHTML=L.lines.filter(l=>l.t<L.t0+45).map(l=>{const t=l.t-0,m=Math.floor(t/60),s=(t%60).toFixed(0).padStart(2,'0');return `<li><span class="t">${m}:${s}</span><span class="s">${esc(name(l.s))}</span><span>${esc(l.x)}</span></li>`}).join('');
+const svg=document.getElementById('lsvg');
+const draw=()=>{const W=svg.clientWidth,H=svg.clientHeight;if(!W||!H)return;const narrow=W<520;
+const padL=narrow?74:110,padR=12,padT=26,padB=30,sp=L.speakers,lane=(H-padT-padB)/sp.length,dur=L.t1-L.t0;
+const x=t=>padL+(t/dur)*(W-padL-padR);let o='';
+for(let k=0;k<=dur;k+=30){const X=x(k);if(narrow&&k%60)continue;const mm=Math.floor((L.t0+k)/60),ss=String((L.t0+k)%60).padStart(2,'0');
+o+=`<line x1="${X}" x2="${X}" y1="${padT-6}" y2="${H-padB}" stroke="var(--rule)"/><text x="${X}" y="${H-10}" text-anchor="middle" font-size="13" fill="var(--mute)">${mm}:${ss}</text>`}
+sp.forEach((s,i)=>{const y=padT+i*lane,c=y+lane/2;
+o+=`<text x="0" y="${c+5}" font-size="${narrow?13:15}" fill="var(--ink)">${esc(name(s))}</text>`;
+o+=`<line x1="${padL}" x2="${W-padR}" y1="${c}" y2="${c}" stroke="var(--rule)" stroke-dasharray="2 4"/>`;
+(L.ref[s]||[]).forEach(([a,b])=>{o+=`<rect x="${x(a)}" y="${c-15}" width="${Math.max(1.5,x(b)-x(a))}" height="12" rx="2" fill="var(--ref)"/>`});
+(L.hyp[s]||[]).forEach(([a,b])=>{o+=`<rect x="${x(a)}" y="${c+3}" width="${Math.max(1.5,x(b)-x(a))}" height="12" rx="2" fill="var(--mine)"/>`});});
+o+=`<text x="${padL}" y="14" font-size="13" fill="var(--mute)">top bar: human · bottom bar: phone</text>`;
+svg.innerHTML=o};
+const ro=new ResizeObserver(draw);ro.observe(svg);draw();
+}</script>
+</body></html>
