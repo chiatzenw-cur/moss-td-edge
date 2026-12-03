@@ -780,6 +780,7 @@ int main(int argc, char** argv) {
   std::string wav_p, fe_dir, text_p, spk_p, dump_p;
   int max_new = 5120;
   double window_s = 90.0, link_thr = 0.5;
+  bool no_resume = false;
   for (int i = 1; i < argc; ++i) {
     std::string a = argv[i];
     if (a == "--weight-cache") { g_weight_cache = true; continue; }
@@ -796,6 +797,7 @@ int main(int argc, char** argv) {
     else if (a == "--window") window_s = atof(v.c_str());
     else if (a == "--link-threshold") link_thr = atof(v.c_str());
     else if (a == "--dump-units") dump_p = v;
+    else if (a == "--no-resume") no_resume = atoi(v.c_str()) != 0;
     else { fprintf(stderr, "unknown flag %s\n", a.c_str()); return 2; }
   }
   if (!drf_p.empty() && sel_p.empty()) { fprintf(stderr, "--draft needs --selector\n"); return 2; }
@@ -826,6 +828,8 @@ int main(int argc, char** argv) {
     std::vector<std::string> win_text;
     std::vector<std::pair<double, double>> win_span;
     const double snap = window_s >= 90 ? 12 : 5;
+    const double kMinResumeAdvance = 10.0;  // never resume a window that advanced less than this (no loops)
+    int n_resumed = 0;
     double cursor = 0;
     for (int w = 0; cursor < audio_s - 0.5; ++w) {
       size_t frm = (size_t)(cursor * 16000);
@@ -853,11 +857,29 @@ int main(int argc, char** argv) {
       total.add(st);
       all_ids.insert(all_ids.end(), out.begin(), out.end());
       std::string text = detok.decode(out.data(), out.size());
+      auto parsed = mosstd::parse_transcript(text, cursor);
+      // Output that ends without EOS ran out of decoder context (dense talk = many timestamp/speaker tokens):
+      // keep only closed segments and end the window at the last closed timestamp, so the next window
+      // re-decodes the rest with a fresh context instead of dropping it.
+      const bool truncated = !no_resume && (out.empty() || out.back() != kEosTokenId);
+      bool resumed = false;
+      if (truncated) {
+        double end_abs = -1;
+        for (auto& s : parsed) if (s.end > 0) end_abs = std::max(end_abs, s.end);
+        if (end_abs - cursor >= kMinResumeAdvance && end_abs < cursor + cut - 0.5) {
+          fprintf(stderr, "[win %d] output hit the decoder context at %.1f s; resuming from there (window was %.1f-%.1f)\n",
+                  w, end_abs, cursor, cursor + cut);
+          cut = end_abs - cursor;
+          resumed = true;
+          ++n_resumed;
+        }
+      }
       win_text.push_back(text);
       win_span.push_back({cursor, cursor + cut});
       int kept = 0;
-      for (auto& s : mosstd::parse_transcript(text, cursor)) {
+      for (auto& s : parsed) {
         if (s.start >= cursor + cut - 0.01 || s.text.empty()) continue;
+        if (resumed && s.end <= 0) continue;  // the unclosed tail is re-decoded by the next window
         segs.push_back({w, s.speaker.empty() ? "S01" : s.speaker, s.start, s.end, s.text});
         ++kept;
       }
@@ -865,7 +887,7 @@ int main(int argc, char** argv) {
               w, cursor, cursor + cut, st.prompt, st.new_tokens, st.enc_s, st.prefill_s, st.dec_s, kept,
               read_status_kb("VmRSS:") / 1024.0);
       cursor += cut;
-      if (last) break;
+      if (last && !resumed) break;
     }
     // ---- units: (window, local speaker) -> pooled audio (<= 30 s, segments capped at 12 s / next start)
     std::vector<Unit> units;
@@ -944,8 +966,8 @@ int main(int argc, char** argv) {
       fclose(f);
     }
     const double tot = fe_s + total.enc_s + total.prefill_s + total.dec_s + spk_s;
-    fprintf(stderr, "E2E windows=%zu frontend_s=%.2f speaker_s=%.2f total_s=%.2f audio_s=%.2f rtf=%.3f\n",
-            win_text.size(), fe_s, spk_s, tot, audio_s, tot / audio_s);
+    fprintf(stderr, "E2E windows=%zu resumed=%d frontend_s=%.2f speaker_s=%.2f total_s=%.2f audio_s=%.2f rtf=%.3f\n",
+            win_text.size(), n_resumed, fe_s, spk_s, tot, audio_s, tot / audio_s);
   }
   fprintf(stderr, "STATS encoder_s=%.2f prefill_s=%.2f prompt_tokens=%d decode_s=%.2f new_tokens=%zu "
                   "tok_per_s=%.2f peak_rss_mb=%.0f\n", total.enc_s, total.prefill_s, total.prompt, total.dec_s,

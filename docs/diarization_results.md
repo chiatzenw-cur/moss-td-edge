@@ -7,11 +7,11 @@ a speaker and timestamps. This page scores that output against **human labels** 
 
 | set | audio | DER | cpWER / cpCER | WER / CER ignoring speakers | speed | RAM |
 | --- | --- | --- | --- | --- | --- | --- |
-| AMI (English, headset mix) | 92 min | 24.8% | 24.2% | 23.2% | 0.54-0.81× real time | ~2.1 GB |
+| AMI (English, headset mix) | 92 min | 22.8% | 22.2% | 21.2% | 0.54-0.84× real time | ~2.1 GB |
 | AISHELL-4 (Mandarin, far-field) | 154 min | 10.4% | 25.7% | 14.5% | 0.59-0.77× real time | ~2.1 GB |
 
-On English, the DER is mostly missed speech: tight segment edges, overlapped talk and windows that stop early. Who-said-what
-is reliable. On Mandarin, the DER is low, and the error that remains is speaker confusion in the large room.
+On English, the DER is mostly missed speech: tight segment edges and overlapped talk. Who-said-what is reliable.
+The English numbers include the resume fix below (EN2002a: DER 32.4% -> 28.2%; pooled 24.8% -> 22.8%). On Mandarin, the DER is low, and the error that remains is speaker confusion in the large room.
 
 ## Setup
 
@@ -41,8 +41,10 @@ is reliable. On Mandarin, the DER is low, and the error that remains is speaker 
 | IS1009a | 14.0 | 4 / 5 | 14.8% | 12.0% | 1.0% | 1.7% | 21.4% | 18.3% | 0.54 | 2.15 GB |
 | ES2004a | 17.5 | 4 / 6 | 15.2% | 14.3% | 0.5% | 0.4% | 12.8% | 15.3% | 0.66 | 2.07 GB |
 | TS3003a | 25.1 | 4 / 5 | 22.7% | 18.4% | 1.1% | 3.2% | 21.9% | 12.5% | 0.61 | 2.04 GB |
-| EN2002a | 35.7 | 4 / 4 | 32.4% | 31.2% | 0.2% | 1.0% | 29.5% | 30.6% | 0.81 | 2.13 GB |
-| **pooled** | 92.3 | | **24.8%** | | | | **24.2%** | 23.2% | 0.54-0.81 | ~2.1 GB |
+| EN2002a, before the fix | 35.7 | 4 / 4 | 32.4% | 31.2% | 0.2% | 1.0% | 29.5% | 30.6% | 0.81 | 2.13 GB |
+| EN2002a, with resume | 35.7 | 4 / 5 | **28.2%** | 26.8% | 0.4% | 1.0% | **25.8%** | 26.8% | 0.84 | 2.13 GB |
+| **pooled** (with resume) | 92.3 | | **22.8%** | | | | **22.2%** | 21.2% | 0.54-0.84 | ~2.1 GB |
+| pooled, before the fix | 92.3 | | 24.8% | | | | 24.2% | 23.2% | 0.54-0.81 | ~2.1 GB |
 
 Pooled DER is accumulated over all four meetings. Pooled cpWER and WER are weighted by reference words.
 
@@ -61,10 +63,9 @@ How to read it:
      No words are lost: TS3003a has the best plain WER (12.5%).
   2. **Overlapped speech.** The model writes one speaker at a time. When two people talk at once, the second counts
      as missed. EN2002a is 27% overlapped speech.
-  3. **Windows that stop early.** In 7 of EN2002a's 26 windows (1 in ES2004a), the model ended its output
-     mid-segment. The rest of that window, 117 s or 5.5% of the meeting, was never transcribed. This is fixable in
-     the engine: when a window ends on an unclosed segment, re-decode from the last closed timestamp.
-- **Speed and memory**: 0.54-0.81× real time (a 36-minute meeting takes 29 minutes), ~2.1 GB peak, all on CPU.
+  3. **Windows that stop early (fixed).** In 7 of EN2002a's 26 windows (1 in ES2004a) the output stopped
+     mid-segment, and 117 s (5.5% of the meeting) was never transcribed. See "Fix: resume at the context limit".
+- **Speed and memory**: 0.54-0.84× real time (a 36-minute meeting takes 30 minutes), ~2.1 GB peak, all on CPU.
   The longer meetings are slower because the phone heats up and throttles.
 
 ## AISHELL-4 results (Mandarin, far-field, 154 min, 5-6 speakers per meeting)
@@ -91,6 +92,52 @@ How to read it:
   154 min). Breakdown: `benchmarks/results/s23/diar/aishell4_analysis.txt`.
 - The model transcribes fillers (呃, 嗯) like the references do, so keeping them in the reference does not inflate CER.
 
+## Fix: resume at the context limit (engine)
+
+**Cause.** Every early stop ended exactly where prompt + output reached the decoder's 2,048-token context
+(1233 + 807, 1142 + 898, 1192 + 848 = 2,040). Dense back-and-forth produces many timestamp and speaker tokens per
+second of audio, so the context filled before the window's audio was done. The model did not choose to stop: its
+output has no end-of-sequence token and ends mid-token.
+
+**Fix** (`runtime/engine/moss_td_engine.cc`). If a window's output does not end with EOS, keep only its closed
+segments and end the window at the last closed timestamp. The next window starts there and re-decodes the rest with a
+fresh context. There is no extra pass: the cut only moves where the next window begins. A guard (a window must advance
+at least 10 s) prevents loops; `--no-resume 1` restores the old behaviour.
+
+| EN2002a (35.7 min, 27% overlapped) | before | with resume |
+| --- | --- | --- |
+| windows / resumed | 26 / 0 | 28 / 11 |
+| audio left untranscribed | 117 s (5.5%) | **0 s** |
+| DER (missed) | 32.4% (31.2%) | **28.2% (26.8%)** |
+| cpWER | 29.5% | **25.8%** |
+| WER ignoring speakers | 30.6% | **26.8%** |
+| speed | 0.81× real time | 0.84× real time |
+
+Log: `benchmarks/results/s23/diar/resume/`. The other AMI meetings had 0-1 early stops (≤ 3 s) and were not rerun.
+
+## Attempted: better speaker linking (no change shipped)
+
+The large-room meeting has 10% speaker confusion. To find which stage causes it, `benchmarks/eval/relink.py` replays
+the engine's linking offline on the dumped unit embeddings (the port reproduces the engine's output exactly), and
+an oracle gives every (window, local speaker) unit its true majority speaker:
+
+| meeting | confusion, engine | confusion, oracle linking |
+| --- | --- | --- |
+| L_R003S01C02 (large room) | 10.1% | 2.6% |
+| S_R003S01C01 | 6.3% | 0.5% |
+| EN2002a | 1.0% | 0.8% |
+
+So the model's own speaker tags within a window are mostly right; linking across windows causes the confusion.
+The speaker embeddings are the limit: in the large room, units of the same speaker average cosine 0.51 and units of
+different speakers 0.27, with wide overlap (10th percentile of same-speaker 0.16; 90th percentile of different-speaker 0.50).
+Many units hold only 1-3 s of speech.
+
+A sweep over 30+ settings on all 8 meetings found nothing that helps the large room without hurting others: linking
+thresholds 0.40-0.60, folding of small clusters, and clustering only long units then assigning short ones with
+centroid refinement. The best large-room setting (18.0% vs 19.1%) raised S_R004S01C01 from 5.5% to 9.4%, so the
+current linker stays. The next lever is a better embedding (cleaner audio per unit, or a stronger speaker model),
+not clustering.
+
 ## Reproduce
 
 ```
@@ -100,6 +147,7 @@ adb push data/diar/<set>/<m>/audio.wav /data/local/tmp/moss/diar/<set>_<m>.wav
 adb shell "cd /data/local/tmp/moss && setsid nohup sh phone_diar.sh <set>_<m> ... > diar.out 2>&1 < /dev/null &"
 python benchmarks/eval/score_diar.py --set ami --meeting IS1009a benchmarks/results/s23/diar/ami_IS1009a.txt
 python benchmarks/eval/diar_analyze.py --set ami IS1009a ES2004a TS3003a EN2002a
+python benchmarks/eval/relink.py --sweep        # offline linking replay (needs the --dump-units files)
 ```
 
 Run it detached with `setsid`. A plain `nohup` run was killed when the USB cable was unplugged.

@@ -53,7 +53,10 @@ Normalized scores (numerals, glosses, Whisper EN normalizer; raw in the doc). Ge
 | 2026-12-03 | AMI en, 4 meetings, 92 min | DER (missed / false alarm / confusion) | **24.8%** (missed is nearly all of it; confusion 0.4-3.2% per meeting) | pyannote.metrics, ±0.25 s collar, overlap scored | `docs/diarization_results.md` |
 | 2026-12-03 | AMI en | cpWER / WER ignoring speakers | **24.2% / 23.2%** | min-permutation over speakers | `s23/diar/summary.jsonl` |
 | 2026-12-03 | AMI en | RTF / peak RAM | 0.54-0.81 (thermal) / ~2.1 GB | engine e2e | `s23/diar/ami_*.log` |
-| 2026-12-03 | AMI en | found: windows that stop mid-segment | 7 of 26 windows in EN2002a, 5.5% of audio untranscribed (fix: re-decode from last timestamp) | `diar_analyze.py` | `s23/diar/ami_analysis.txt` |
+| 2026-12-03 | AMI en | found: windows that stop mid-segment | 7 of 26 windows in EN2002a, 5.5% of audio untranscribed; cause: output hits the 2,048-token decoder context | `diar_analyze.py` | `s23/diar/ami_analysis.txt` |
+| 2026-12-03 | **Fix: resume window at last closed timestamp** | EN2002a untranscribed / DER / cpWER / RTF | 117 s / 32.4% / 29.5% / 0.81 -> **0 s / 28.2% / 25.8% / 0.84** | engine rerun, same phone | `s23/diar/resume/` |
+| 2026-12-03 | Fix: resume (pooled AMI, 4 meetings) | DER / cpWER / WER ignoring speakers | 24.8% / 24.2% / 23.2% -> **22.8% / 22.2% / 21.2%** | EN2002a rerun, others unchanged | `docs/diarization_results.md` |
+| 2026-12-03 | Attempted: speaker-linking retune (30+ settings, offline replay) | large-room confusion; oracle-linking bound | no setting helps without hurting others (kept); oracle 10.1% -> 2.6% = embedding-limited | `relink.py` | `docs/diarization_results.md` |
 | 2026-12-03 | AISHELL-4 zh far-field, 4 meetings, 154 min | DER | **10.4%** (small/medium rooms 5.5-9.2%; large room 19.1%) | same | `docs/diarization_results.md` |
 | 2026-12-03 | AISHELL-4 zh | cpCER / CER ignoring speakers | **25.7% / 14.5%** (best meeting 9.9% / 6.9%) | same | `s23/diar/summary.jsonl` |
 | 2026-12-03 | AISHELL-4 zh | RTF / peak RAM | 0.59-0.77 / ~2.1 GB | engine e2e | `s23/diar/aishell4_*.log` |
@@ -61,5 +64,4 @@ Normalized scores (numerals, glosses, Whisper EN normalizer; raw in the doc). Ge
 
 ## Pending rows
 - v2 inside Gallery (TTFT on the same kind of clip as v1's 13.8 s).
-- Speaker-linking threshold / target-count clustering: before/after on L_R003S01C02.
-- Early-stop fix (re-decode from last timestamp): before/after on EN2002a.
+- Better speaker embedding for far-field rooms (linking is embedding-limited; oracle bound 2.6% confusion).

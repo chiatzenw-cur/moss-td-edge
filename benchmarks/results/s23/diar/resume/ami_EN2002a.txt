@@ -1,0 +1,791 @@
+[   0.42 -    3.58] S01   I wonder how much of the meetings is talking about the stuff at the meetings.
+[   3.59 -    5.35] S02   Yeah, exactly, yeah, yeah, yeah.
+[   5.37 -    6.62] S03   Look at all this stuff, man.
+[   8.54 -    8.91] S02   Okay.
+[   8.82 -    9.21] S03   Okay.
+[  11.81 -   12.21] S03   Right.
+[  12.24 -   14.55] S02   So, what do we need to talk about?
+[  15.38 -   18.99] S04   Shall we just go around and everyone says what they, what they've been doing?
+[  19.04 -   19.97] S03   Has anyone done anything?
+[  21.42 -   22.11] S01   Not a lot.
+[  24.15 -   25.08] S04   Well, I'm sorry.
+[  25.73 -   26.11] S02   Yeah.
+[  26.36 -   27.85] S01   Okay, sounds like you've done some.
+[  29.84 -   34.61] S04   Okay, well, I've got a browser now, which, whoops, already gone.
+[  35.41 -   36.11] S04   Good start.
+[  36.24 -   36.63] S02   Mm-hmm.
+[  37.99 -   39.11] S02   Oh, I dropped mine as well.
+[  42.91 -   43.44] S03   Good at this.
+[  43.71 -   45.04] S02   This wasn't a good start.
+[  48.21 -   48.71] S02   Okay.
+[  48.71 -   49.04] S04   Okay.
+[  49.24 -   49.71] S02   Sorry.
+[  49.74 -   50.04] S04   Yeah.
+[  50.31 -   58.74] S04   So, yeah, we've got a browser with, um, which comes up automatically with the transcription box and the topics.
+[  59.28 -   66.71] S04   And then when you go on the menu, you can select a summarization box, which pops up, and an audio player.
+[  68.14 -   68.54] S03   Right.
+[  68.74 -   72.71] S04   Um, and I s- I think the search works as well, so you can pop up a search.
+[  73.01 -   81.04] S04   And it loads up, um, just the background window, so empty, and, um, so when you start, you have to either open.
+[  81.55 -   84.76] S04   Open a particular observation or do a search and open it through that.
+[  86.44 -   87.12] S04   Does that make sense?
+[  88.55 -   95.24] S04   Um, the transcription box has got a summarize but- button which doesn't do anything yet.
+[  95.98 -  103.94] S04   Um, now, I wonder how we wanna do, you know, we want a pop-up window with a speaker characterization?
+[ 106.12 -  106.68] S03   Yeah.
+[ 106.18 -  109.52] S04   Um, either we could do that, you know, when does a pop-up come?
+[ 109.53 -  115.04] S04   Either we can, when you click on the, the ID, any sort of ID in the transcription box.
+[ 115.76 -  123.11] S04   Or we can put an extra button, extra few buttons next to the summarize button, so that you, actually in the transcription box.
+[ 123.12 -  127.31] S04   But so that you click on a button and then it opens whatever that speaker characterization is.
+[ 128.31 -  134.86] S04   The problem is, the, the left click is already used because it highlights that, um.
+[ 136.54 -  139.18] S04   That part of speech or whatever that, what he's been saying.
+[ 139.21 -  140.56] S03   The left click or the right click?
+[ 140.58 -  142.07] S04   The left click highlights it.
+[ 142.10 -  142.51] S03   Right.
+[ 142.53 -  143.64] S04   So that you can.
+[ 142.61 -  144.04] S02   Can you just double-click or?
+[ 145.11 -  151.78] S04   I don't know what happens when you double-click actually, but that'd be a bit annoying if you have left-click for one thing and double-click for something else.
+[ 152.31 -  152.84] S02   Hmm.
+[ 152.86 -  160.68] S04   Um, I think, so yeah, when you left-click it, you can, for example, set, set the marker there so that the, the audio goes from there, I think.
+[ 162.61 -  168.74] S04   Um, so we can't put it on left-click, we could put it on the right-click, we could, for example, have a little menu that pops up.
+[ 169.35 -  170.72] S03   Yeah, that might be quite good, I suppose.
+[ 170.73 -  176.72] S04   So, right click on it, menu, you know, and you can click on speaker characterization, it pops a window.
+[ 176.85 -  179.84] S03   What else could we have in the menu?
+[ 180.26 -  182.18] S04   That's a good point. I don't know.
+[ 183.01 -  184.82] S03   So, otherwise we just have a right click or two.
+[ 185.12 -  192.31] S04   Yeah, yeah, but um, I don't know about you, but usually in Windows, right click doesn't do anything, does it? It opens a menu.
+[ 192.32 -  197.92] S03   A menu, yeah, yeah, that's what everybody does, yeah. It might be a bit weird for it to just start bringing up stuff, wouldn't it?
+[ 197.95 -  201.88] S01   Yeah, to just have the same sort of medium throughout, kinda.
+[ 202.06 -  202.54] S04   Yeah.
+[ 203.16 -  203.61] S03   Yeah.
+[ 204.54 -  206.55] S04   Um, or just, you know, or just a button.
+[ 207.73 -  218.01] S02   I guess a button button makes a bit more sense, cause otherwise you don't really know that, oh, what if I right click now, what happens then?
+[ 218.22 -  221.54] S04   Well, no, no, you still have the menu, the menu pop up that.
+[ 222.98 -  225.11] S04   Well, oh yeah, it's more obvious, isn't it?
+[ 225.12 -  227.31] S03   It's more idiot proof, isn't it? It's got a button.
+[ 227.76 -  230.54] S04   Yeah, that's true. That's true, yeah, it's more intuitive.
+[ 230.55 -  234.58] S01   But then it's not as accessible, like you wanna add more things in the future, then we have to, well, new buttons.
+[ 234.60 -  235.31] S03   Add more buttons.
+[ 235.32 -  236.82] S01   Maybe, maybe.
+[ 236.86 -  238.01] S01   More flexible that way.
+[ 238.85 -  244.95] S03   Yeah, well, in, I guess in, in, in meeting browser one point one, you can have a menu instead of a button.
+[ 248.14 -  248.68] S03   This one.
+[ 250.04 -  257.64] S04   Uh, but actually, what we could do is on, in that menu as well, we could have an option that pops up a window with all the.
+[ 258.18 -  260.06] S04   All the meetings that that user has been in.
+[ 261.04 -  261.37] S03   Hmm.
+[ 261.39 -  263.24] S04   Like a search for that user.
+[ 263.34 -  263.82] S03   Yeah.
+[ 264.28 -  266.74] S04   Is that gonna be useful or too much or?
+[ 267.54 -  272.71] S03   I guess so. So what do you, part of the the menu that comes down is says, give me all your meetings or something.
+[ 272.72 -  279.16] S04   Yeah, so when you right click on it, one, one option will be, give me all your meetings, characterize the speaker.
+[ 279.98 -  280.68] S03   Yep.
+[ 283.98 -  285.52] S04   Or is that too much, I mean?
+[ 285.66 -  286.05] S02   I don't.
+[ 286.06 -  286.71] S03   I guess so.
+[ 286.74 -  296.46] S02   I mean, it's more like part of the browsing sort of thingy, more than the speaker charact- characterization.
+[ 296.51 -  301.02] S02   As Steve mentioned, I don't really know how to involve the speaker characteristics.
+[ 301.03 -  303.35] S04   Yeah, that's true. It'd be nice to have it in connect, interconnected.
+[ 303.36 -  311.36] S01   Yeah, like maybe tie that in with dialogue acts or something as well. I mean, speaker characterization tied into, I don't know, just some way to sort of leverage that information.
+[ 311.37 -  316.46] S01   Like, we have it, we're doing it, but what, how does it help the browsing? Or what can it give us?
+[ 316.51 -  319.82] S04   Well, you mean the, the speaker characterization? Oh, well, yeah, I mean.
+[ 321.26 -  326.86] S04   I don't know about that. I mean, it's, the speaker characterization is a bit like you said. I mean, it's like a nice thing.
+[ 327.22 -  332.34] S04   We don't, we're not actually sure what the user wants with it, but it's interesting, so why not give it to him?
+[ 332.66 -  333.62] S03   Yeah, yeah, right.
+[ 333.75 -  335.37] S04   I, I think we should do it, I mean.
+[ 335.38 -  335.78] S02   Yeah.
+[ 336.45 -  347.12] S02   I mean, I guess maybe we could have that as another thing of like, well, if you get the speaker characterization that someone's talks a lot in a certain topic.
+[ 347.43 -  354.44] S02   And then if you, I don't know, click on that topic, you'll get everything that's in that topic or whatever.
+[ 354.71 -  358.82] S04   Yeah, I mean, that's that's still another level further. I mean, we're not even there yet, you know.
+[ 354.91 -  356.34] S02   And in that way, but I don't know.
+[ 358.81 -  359.44] S02   No, no, no.
+[ 359.45 -  364.24] S04   There's a pop-up of the speaker characterization yet. You we have to first define what what happens when you click on a user.
+[ 359.46 -  359.91] S03   Yeah.
+[ 364.36 -  367.31] S03   We have to have a speaker characterization first before we cross any other.
+[ 366.91 -  367.38] S04   Yeah.
+[ 367.61 -  368.12] S01   Yeah.
+[ 369.31 -  371.94] S04   So should we try try to do a right-click menu then?
+[ 374.68 -  376.31] S03   Yeah, alright, why not?
+[ 376.24 -  377.21] S01   Is that just from the main?
+[ 377.86 -  378.14] S04   Sorry?
+[ 378.07 -  379.34] S03   Even if only one thing comes up.
+[ 378.68 -  387.24] S01   Is that from any particular window? Like if we wanna sort of get, like if we're on the users versus like a topic or something, have a right-click from for these various things to.
+[ 385.65 -  386.01] S04   Yeah.
+[ 386.83 -  397.62] S04   Yes, wait, yeah, there's a second thing about the topics. The topic window, where you wanna somehow click, be able to click on a topic and it pops up with all the meetings that contain that.
+[ 397.63 -  398.24] S01   Right, yeah.
+[ 398.11 -  398.44] S02   Hmm.
+[ 398.56 -  398.91] S04   Yeah?
+[ 398.98 -  399.24] S01   Yep.
+[ 399.51 -  402.04] S04   So we could do that in a similar way, do it right-click as well.
+[ 401.41 -  401.84] S03   So.
+[ 402.21 -  403.04] S01   Okay, yeah.
+[ 402.78 -  404.84] S03   So this lot is for um.
+[ 403.31 -  404.74] S04   Have a different menu for that.
+[ 404.68 -  406.04] S01   Consistent around, so.
+[ 406.11 -  406.44] S04   Yeah.
+[ 406.51 -  408.17] S03   On the speaker.
+[ 409.58 -  415.99] S04   So, yeah, so we have basically two options of of browsing the meetings is by either.
+[ 410.32 -  411.65] S03   And then this lot is on.
+[ 416.88 -  424.15] S04   Um, searching and opening individual observations and when then we have the interlinking by right click, basically.
+[ 424.49 -  424.80] S01   Right.
+[ 426.06 -  435.99] S01   Actually, yeah, like um, another common thing, like if we have it so it's set up that um, if you double click and it goes to a default thing on the menu, I mean, that's kind of a typical kind of action that would happen.
+[ 435.36 -  435.96] S04   Double click.
+[ 436.20 -  439.78] S01   If you double click on a particular topic or something, then it goes to sort of like a default.
+[ 440.66 -  441.07] S04   Oh.
+[ 440.73 -  451.65] S01   View, so it'll be like all the um, cases of that topic, either whatever we decide the default to be, whether it's in all meetings or just in one meeting and just show up the the particular instances of that topic.
+[ 452.27 -  462.72] S01   In the meeting, like and just thinking to have the default there, so if somebody knows exactly what they wanna do and we know that that's the most common thing that's gonna happen, so the double click will do that and just save them the trouble of right clicking and choosing the item on the menu.
+[ 459.02 -  459.78] S04   Yeah.
+[ 462.75 -  466.76] S04   I don't see there's anything obvious that was that would be able, you know, that would be.
+[ 466.08 -  469.32] S01   Well, it might come to us, start playing with it.
+[ 469.38 -  469.69] S04   Yeah.
+[ 469.46 -  471.55] S03   What was that? I didn't quite understand, do you mean?
+[ 471.38 -  480.19] S01   Um, like we have the the right click menu, you know, the menu on right clicking, but instead of like have a default double click, so there's it'll be a choice from the menu.
+[ 473.43 -  473.98] S03   Yeah.
+[ 478.18 -  481.15] S03   Oh, so and it figures out what's the most common.
+[ 478.62 -  478.95] S04   Yeah.
+[ 481.06 -  481.60] S01   Yeah, exactly.
+[ 481.60 -  481.87] S04   Yeah.
+[ 481.75 -  482.88] S03   Use to double click.
+[ 483.60 -  487.55] S02   Like, I don't know, show the speaker characterization, for instance, or just.
+[ 486.05 -  486.36] S01   Yeah.
+[ 487.60 -  493.84] S04   There's the problem with a lot of windows popping up again, and they pop up without you even being quite sure what it is, you know.
+[ 494.70 -  495.66] S01   Yeah.
+[ 496.23 -  502.03] S02   But if you do double click on something, don't you expect something to happen then?
+[ 502.73 -  503.36] S04   Yeah, maybe.
+[ 503.33 -  503.76] S02   Sort of.
+[ 504.53 -  507.90] S03   It's not touchy that way, actually, no, you go, go away, stop coming up.
+[ 507.86 -  508.57] S01   Well, then they close it.
+[ 508.89 -  509.40] S03   Yeah.
+[ 509.57 -  509.88] S04   Yeah.
+[ 509.90 -  511.17] S01   It's not, it's not the end of the world.
+[ 511.79 -  513.13] S04   Especially if you have a touchpad.
+[ 513.57 -  514.76] S03   Yeah, yeah, oh yeah.
+[ 517.47 -  521.36] S04   Well, I'll, I'll check what it does on, on the double click at the moment.
+[ 521.58 -  521.89] S02   Yeah.
+[ 521.91 -  522.22] S01   Okay.
+[ 521.97 -  523.76] S04   Cause I think it might do something, but.
+[ 524.46 -  525.43] S02   Yeah, that's a good start.
+[ 526.57 -  530.53] S04   But I don't, I don't, I really don't see anything obvious that, that.
+[ 532.30 -  533.63] S04   I mean, if you can think of something, but.
+[ 537.13 -  537.63] S02   I don't know.
+[ 538.66 -  539.17] S04   So.
+[ 542.30 -  544.56] S02   I guess it depends on the.
+[ 546.23 -  546.63] S04   Yeah.
+[ 546.66 -  548.73] S02   What you're clicking on, obviously.
+[ 548.47 -  551.89] S04   So, um, yeah, another thing.
+[ 553.63 -  556.56] S04   Single audio files, do we wanna use them or not?
+[ 558.56 -  561.56] S03   We don't know yet, do we, I don't think. Do you mean single channel?
+[ 561.73 -  565.30] S04   Yeah, single chan- the single channel files, do we want them? I mean.
+[ 565.76 -  568.89] S03   Probably not, but we might need them for the fluences.
+[ 569.07 -  570.30] S03   If we tried to do it in audio.
+[ 570.31 -  572.16] S04   Yeah, yeah, I mean, we might use them while.
+[ 572.17 -  572.84] S03   At the moment, no, but.
+[ 572.86 -  577.46] S04   To work with them, but do we wanna integrate them so that when you browse, you can?
+[ 577.87 -  580.98] S03   We might want to be able to say, oh, just give me what that person's saying.
+[ 581.33 -  585.01] S04   Do you though? I mean, it's not gonna make much sense if you listen to it on its own, do you?
+[ 585.03 -  589.66] S03   Unless, um, you can't hear it properly or something, somebody's talking over somebody else or something.
+[ 591.26 -  593.16] S03   We'll just say no for now and put it in later.
+[ 594.27 -  594.68] S04   Yeah.
+[ 596.77 -  601.26] S03   Yeah, cause otherwise it will, the, it will increase the amount of data we need by a lot, won't it?
+[ 601.48 -  601.90] S04   Yeah.
+[ 602.10 -  603.36] S03   The footprint will be bigger.
+[ 609.99 -  614.60] S04   Yeah, wha- what do people think in general about the Windows cluttering that you mentioned? Do you think?
+[ 615.36 -  619.16] S01   I think we probably need that though, to have the, the full flexibility, we need to have that there.
+[ 619.17 -  624.96] S04   That's what I feel as well. I mean, I'm, I'm very much, I, I wanna have everything customizable.
+[ 625.60 -  626.14] S04   Um.
+[ 626.30 -  630.46] S01   Although, the thing is typically though, is someone can have five windows open at the same time, probably not.
+[ 630.79 -  632.06] S04   Probably not, no, yeah.
+[ 632.07 -  635.27] S01   Two or three of whatever, whatever they're looking at, like dialogue acts, whatever.
+[ 635.40 -  639.06] S04   But, yeah, it depends. I mean, I, I really wanna put the summary in somewhere, you know?
+[ 639.63 -  645.89] S04   And the summary, for example, it's typical, you open the window, you read through it, you might click on, you know, close it again straight away.
+[ 646.16 -  646.51] S01   Yeah.
+[ 646.53 -  647.76] S04   But it'd be good to have it there.
+[ 647.77 -  648.30] S03   I think it's fine, it's fine.
+[ 648.30 -  656.22] S02   But well, couldn't we, I mean, you probably, I don't know if you wanna have like the the full transcription and the summary at the same time.
+[ 657.52 -  663.41] S02   So maybe you can just like choose the same window for transcription and summary.
+[ 663.62 -  664.62] S01   Just like have a tab there.
+[ 666.29 -  668.71] S02   Yeah, tabs are nice.
+[ 669.11 -  670.84] S03   Yeah, tabs are good, Mozilla style.
+[ 672.96 -  674.92] S04   That's right, I'm not sure, yeah.
+[ 674.94 -  675.21] S02   I don't know.
+[ 675.22 -  676.21] S03   Does anybody know how to do that?
+[ 678.98 -  680.41] S03   Maybe, you probably can, but.
+[ 680.42 -  682.62] S04   I'm sure, I'm sure you can do anything.
+[ 682.91 -  684.92] S03   If you really knew what you're doing, but I don't know.
+[ 685.76 -  690.58] S03   It's a bit of a cripple, Java's windowing toolkit, the eight, is it sometimes, it's a bit of a cripple.
+[ 690.91 -  692.78] S02   Yeah, I can have a look.
+[ 694.09 -  694.51] S03   Yeah.
+[ 694.81 -  696.48] S02   Yeah, or just, I don't know.
+[ 696.91 -  698.98] S04   But yeah, that might be an idea, yeah.
+[ 700.18 -  703.31] S02   Contents of the same window, like from transcription to summary.
+[ 704.31 -  704.62] S03   Yeah.
+[ 707.71 -  712.58] S01   Yeah, or even just have buttons on it, toggle buttons or something on the toolbar for that window.
+[ 713.11 -  713.51] S02   Hmm.
+[ 714.38 -  715.01] S01   Something.
+[ 715.98 -  717.18] S02   Yeah, yeah, that could probably.
+[ 717.20 -  718.91] S01   Doesn't doesn't have to be a tab or whatever.
+[ 719.01 -  723.71] S02   No, no, it could be like transcription, summary, like two buttons and you just.
+[ 723.91 -  724.21] S03   Yeah.
+[ 724.31 -  725.18] S02   Press on whichever.
+[ 725.19 -  726.18] S01   Or checkmarks even have.
+[ 726.19 -  728.21] S03   Yeah, that would reduce the number of, um.
+[ 728.42 -  738.32] S03   Windows, we needed, wouldn't it, which is quite good. Otherwise Photoshop has a lot of windows. If you have to use Photoshop, it's got loads and you're always forever going, oh get out of the way, there's always stuff in the ways and there's.
+[ 738.98 -  740.34] S02   Yeah, I don't like.
+[ 740.38 -  747.52] S04   I don't mean people get used to it, I mean, when you use a Windows or Linux for that matter, you have a lot of windows open.
+[ 747.71 -  748.68] S03   You do, yeah.
+[ 747.82 -  748.72] S04   You manage them.
+[ 749.28 -  749.72] S03   Yeah.
+[ 751.74 -  752.06] S01   True.
+[ 752.03 -  752.51] S03   Yeah.
+[ 753.45 -  756.33] S03   Unless, can you, I don't suppose you can minimize them and stuff like that?
+[ 756.34 -  757.28] S04   Yeah, you can minimize them.
+[ 757.24 -  757.78] S03   Can you do that?
+[ 757.71 -  758.25] S04   Yeah, yeah.
+[ 758.34 -  758.72] S01   Okay.
+[ 758.84 -  762.16] S03   Okay, well, that's what I mean, yeah, of course you can, actually, yes.
+[ 762.18 -  769.71] S01   Yeah, like a lot of these can be, like, once we get the disfluencies out, then we can, you know, transcript with a, the disfluency, transcript with a disflu- disfluency.
+[ 769.65 -  771.58] S04   Yeah, that's true, they're, they're definitely.
+[ 769.98 -  773.32] S01   Have all these, you know, have all these sort of using the same window and so we can.
+[ 773.05 -  775.21] S04   Yeah, they're definitely gonna be in the same window, yeah.
+[ 774.58 -  777.28] S01   And probably mutually, um, what if.
+[ 777.78 -  778.74] S04   It's exclusive.
+[ 779.58 -  781.92] S04   Yeah, that, that was the plan for the disfluencies anyway.
+[ 781.86 -  782.18] S01   Yeah.
+[ 782.25 -  782.71] S04   So.
+[ 784.01 -  785.82] S04   Yeah, do you wanna do that with summaries then?
+[ 786.71 -  789.18] S04   Put the summaries in, in the same window.
+[ 790.21 -  791.48] S04   Mutually exclusive with.
+[ 790.74 -  800.32] S02   Yeah, um, well, could, I don't know, with transcripts, it sounds reasonable to have like transcripts, like maybe three alternatives then, like.
+[ 800.32 -  800.72] S01   Right.
+[ 800.38 -  803.92] S02   Full meeting, meeting without disfluencies and summarize.
+[ 803.21 -  804.32] S04   Summary, yeah?
+[ 804.42 -  804.74] S01   Yeah.
+[ 804.74 -  805.24] S04   Do you wanna do that?
+[ 805.11 -  805.88] S01   That kind of makes sense.
+[ 805.88 -  806.12] S02   Yeah.
+[ 806.33 -  806.64] S04   Yeah.
+[ 806.86 -  807.69] S03   Yeah, sounds good.
+[ 810.26 -  811.46] S02   Um, yeah.
+[ 816.49 -  822.40] S04   And finally, the prototype you spoke about, what kind of prototype could be produced?
+[ 823.02 -  823.90] S03   By the end of February?
+[ 824.26 -  829.12] S04   Cause I'm, I'm just, you know, I go into the lab and I say, right, what am I gonna change today, you know?
+[ 829.63 -  836.46] S04   And it kind of just, it just develops. I'm not aiming for anything. Do we wanna aim for something?
+[ 837.76 -  838.70] S03   Um.
+[ 841.47 -  846.60] S04   I'm, I'm pretty much getting there anyway, to be honest. It's not, it's not gonna be a lot more work.
+[ 846.60 -  856.29] S02   I guess it is. I mean, just to try and, I mean, for us to, to be able to do something that we can include with your thing, so, so we s- yeah, yeah.
+[ 854.56 -  858.82] S03   Yeah, that's what we need, yeah. Something just slightly more than just that on its own.
+[ 855.80 -  856.12] S05   Yeah.
+[ 858.42 -  859.12] S02   Mm, yeah.
+[ 858.50 -  860.06] S05   And so you can plug it in and just.
+[ 859.82 -  860.12] S03   Yeah.
+[ 860.06 -  864.76] S02   Yeah, just so see the integration works sort of between the different company.
+[ 865.04 -  865.74] S04   Mm, true.
+[ 865.33 -  866.40] S03   Yeah, definitely.
+[ 866.80 -  867.30] S02   Um.
+[ 868.43 -  868.86] S03   Hmm.
+[ 868.86 -  870.94] S02   So I guess that's what we need to aim for.
+[ 870.92 -  876.14] S03   I think that's kinda what he meant as well, isn't it, really? Seeing it, seeing it sort of start to do stuff rather than just be.
+[ 872.76 -  873.06] S02   Yeah.
+[ 876.27 -  877.50] S04   Oh, I see, mm.
+[ 877.62 -  879.20] S03   Mm-hmm. A prototype of the GUI.
+[ 879.28 -  886.50] S02   Yeah. Well, if, I guess, I mean, that was probably our intention, but we might not have written it down, so.
+[ 886.34 -  887.70] S03   Yeah, yeah, yeah.
+[ 888.30 -  888.72] S02   I know.
+[ 890.73 -  891.23] S04   Yeah.
+[ 891.90 -  900.29] S01   Actually, is the code accessible, like the GUI stuff that you've done, like can we just like copy like the latest stuff out of your directory somewhere?
+[ 900.32 -  900.83] S04   Um.
+[ 900.84 -  903.23] S01   Like if we're gonna just try and like take a look or something.
+[ 903.31 -  905.09] S04   I don't know, can you access other people's?
+[ 905.06 -  907.39] S03   You can make it, if you make it world readable, then anybody can.
+[ 907.26 -  912.59] S01   Well, if you just tell us the directory and just make the file readable, then we know the directory to get in then and just.
+[ 912.40 -  913.59] S04   Yeah, sure.
+[ 913.59 -  914.23] S01   That might be.
+[ 914.50 -  916.53] S04   I don't know if it's readable at the moment, but you can sure have.
+[ 916.82 -  918.23] S01   I think by default they are.
+[ 918.29 -  925.43] S03   No, they're not world readable, they're not done default, they're only default, then only you can read them by default. You can see them, but you can't read them.
+[ 923.59 -  924.13] S04   Oh, right.
+[ 925.59 -  926.13] S01   Okay.
+[ 926.26 -  927.73] S04   Right, well, I'll make that readable then.
+[ 927.79 -  928.09] S01   Okay.
+[ 927.99 -  928.36] S03   Yeah.
+[ 928.73 -  932.43] S04   Um, so the directory is my number.
+[ 932.53 -  934.83] S01   Or you could just email to us. Okay, yeah, yeah, okay.
+[ 934.66 -  935.73] S04   Well, this is not difficult.
+[ 936.39 -  937.16] S03   What's your number?
+[ 937.29 -  937.73] S01   Okay.
+[ 937.79 -  939.03] S04   It's in all the emails.
+[ 939.13 -  939.43] S01   Yeah.
+[ 940.43 -  941.09] S03   Your number.
+[ 941.99 -  943.43] S04   No, oh four.
+[ 943.86 -  944.36] S03   Okay.
+[ 944.36 -  952.73] S04   Oh four, five, five, five, six, oh. Say that again, oh four, oh four, five, five, five, six, oh.
+[ 952.93 -  953.86] S03   And then it's.
+[ 954.89 -  958.36] S04   And then, um, there's a folder, um, N L S S D.
+[ 958.59 -  959.43] S03   N L S S D.
+[ 959.49 -  961.79] S04   And it's called the M browser.
+[ 962.46 -  963.59] S03   The M browser?
+[ 963.66 -  964.03] S04   Yes.
+[ 963.99 -  964.53] S01   For meetings.
+[ 964.43 -  965.49] S04   M for meetings.
+[ 966.33 -  970.00] S03   Hope you never have to look in my directory, it's just pure chaos.
+[ 971.33 -  973.60] S04   No, I'm extremely organized, isn't it?
+[ 974.02 -  976.02] S04   I've got folders, everything, I love folders.
+[ 976.04 -  977.65] S03   Mine is serious chaos.
+[ 980.00 -  980.91] S03   Files everywhere.
+[ 986.21 -  989.33] S04   Yep, so that's me then. Someone else wanna talk about their stuff?
+[ 991.83 -  992.91] S03   Don't all jump at once.
+[ 994.61 -  996.27] S02   Could tell you what I've done in SBT.
+[ 999.81 - 1010.21] S02   So, um, I don't know, I basically, I started like browsing a bit, just like trying to see if there's anything out there to use, sort of.
+[1010.51 - 1011.43] S02   Um, just.
+[1011.61 - 1012.77] S04   What were you doing again?
+[1013.37 - 1013.87] S02   Yeah.
+[1013.87 - 1014.43] S01   I'll just search.
+[1014.43 - 1015.31] S02   Yeah, oh yeah.
+[1015.71 - 1016.21] S01   Yeah.
+[1016.71 - 1017.43] S02   Yeah, yeah.
+[1017.83 - 1018.43] S02   So I just.
+[1018.83 - 1019.33] S04   Okay.
+[1019.43 - 1024.31] S02   Found a tutorial, but inverted search indexing, but I haven't read it yet.
+[1024.91 - 1027.03] S01   Like that was behind the question she asked him earlier?
+[1027.05 - 1027.55] S02   Yeah.
+[1028.05 - 1030.77] S01   You know, the reusing code and stuff, it's just like, okay.
+[1030.83 - 1032.33] S03   And you found some code for it?
+[1032.73 - 1040.61] S02   Yeah, well, I don't know if it's usable, I haven't looked at it, but I found some code for like, from a tutorial about indexing.
+[1040.63 - 1041.13] S03   Oh, right.
+[1041.15 - 1044.51] S03   Cool, cool. So even if it doesn't work, you can jiggery-pockery it around and make it work.
+[1044.53 - 1045.27] S02   Yeah, yeah.
+[1045.29 - 1047.11] S01   We'll probably still have to do some other file management.
+[1048.23 - 1052.33] S03   Yeah, yeah, all sorts of nonsense, but yeah, the basics is it, okay, that's a good one.
+[1053.04 - 1053.91] S04   Yeah, that's handy.
+[1054.03 - 1054.34] S03   Yeah.
+[1054.35 - 1055.00] S02   Um.
+[1055.03 - 1055.54] S03   Um.
+[1055.72 - 1056.47] S02   Yeah, I guess that's.
+[1056.43 - 1057.92] S04   So you think it shouldn't be too difficult?
+[1059.83 - 1069.00] S02   I don't know, I I'm I was a bit worried about when, well, when he talked about this with the file, messing around with files, I mean.
+[1069.43 - 1077.64] S02   How much do we actually need to do, like extracting things from the X M L files and stuff to be able to do the indexing?
+[1076.00 - 1076.30] S03   Hmm.
+[1077.90 - 1079.64] S04   Oh, I see, yeah.
+[1079.58 - 1080.00] S03   Yeah.
+[1079.81 - 1082.57] S04   You'll have to convert it to some sort of format, I suppose.
+[1082.60 - 1082.87] S03   Yeah.
+[1083.37 - 1088.40] S03   I've been trying to write something to read the X M L and get rid of it.
+[1089.01 - 1093.40] S03   And I can get rid of it, but I'm having trouble pointing it anywhere else. So it'll come up on the screen.
+[1095.50 - 1096.01] S02   Okay.
+[1096.36 - 1100.70] S03   For the moment, I haven't managed to put it into a vector or whatever in Java to play with it, but.
+[1099.55 - 1099.90] S02   Okay.
+[1101.11 - 1103.80] S02   What, are you writing in Java or, yeah, okay.
+[1101.14 - 1102.27] S03   I guess it's not very difficult.
+[1102.63 - 1103.50] S03   Yeah, in Java, yeah.
+[1103.83 - 1105.04] S03   Right, yeah.
+[1106.13 - 1108.30] S02   So maybe you know a bunch about file things.
+[1106.67 - 1114.20] S04   I mean, you should look at, look, have a look at the the browser code then, because um, you know, they're already extracted, for example, transcripts.
+[1114.34 - 1117.00] S03   Yeah, yeah, I'm sure they do, yeah.
+[1115.10 - 1116.30] S04   Put it into the window at least.
+[1118.33 - 1119.04] S03   That's a good idea.
+[1119.31 - 1119.77] S03   Yeah.
+[1121.70 - 1122.77] S03   Oh yeah, I will.
+[1124.03 - 1128.00] S03   I'm sure it's not very difficult, I'm sure I'm making a main of it at the moment, actually.
+[1133.90 - 1143.42] S02   Um, yeah, I guess, I mean, it was a good point you had, that like collaborating with the file things.
+[1142.20 - 1142.54] S01   Yeah.
+[1143.42 - 1145.64] S02   I mean, if you already started on on.
+[1145.67 - 1147.50] S03   Yeah, yeah, absolutely, yeah.
+[1145.70 - 1148.36] S02   Do you have stuff, I guess, we can.
+[1148.87 - 1150.20] S03   Should share as much as possible.
+[1150.20 - 1150.70] S02   Yeah.
+[1150.73 - 1151.96] S01   Mm-hmm, libraries.
+[1152.70 - 1153.14] S03   Yeah.
+[1153.33 - 1153.74] S02   Yeah.
+[1155.13 - 1156.36] S02   Should we, I don't know.
+[1158.23 - 1164.14] S02   Meet up and see what we could do, I mean, I don't know, see what you've done and see what we need.
+[1164.60 - 1164.94] S03   Yeah.
+[1164.80 - 1166.96] S02   When we know more, what we need maybe.
+[1167.27 - 1168.24] S03   Next week sometime.
+[1168.37 - 1168.74] S02   Yeah.
+[1169.37 - 1170.94] S01   Exactly, so you're still.
+[1170.77 - 1173.84] S03   I actually haven't done anything this week, because this week's been manic, but.
+[1173.57 - 1174.44] S01   Yes, exactly.
+[1173.90 - 1174.24] S02   Yeah.
+[1174.60 - 1174.94] S02   Yeah.
+[1175.24 - 1177.37] S02   What do you mean, this week's only two days old.
+[1177.47 - 1179.10] S03   Well, whatever it was last week.
+[1178.64 - 1179.74] S02   Oh, last week.
+[1180.20 - 1186.27] S03   The the the week as as is rather than the proper week, you know, it's been all a bit manic the last last.
+[1186.37 - 1188.14] S01   Well, you're an SP and LP and SP two, right?
+[1188.14 - 1188.90] S03   That's right, yeah.
+[1188.57 - 1188.94] S02   Yeah.
+[1189.00 - 1189.74] S01   Yeah, that's where I'm at.
+[1189.64 - 1196.04] S03   And then we had to do an IRP, whatever it was last week as well, which is only a page long, but it's quite difficult to write a page.
+[1196.44 - 1196.80] S01   Yeah.
+[1196.87 - 1197.37] S02   Yeah.
+[1197.10 - 1197.70] S01   Yeah, oh yeah.
+[1197.73 - 1198.25] S03   It was.
+[1197.83 - 1198.91] S04   That was complete rubbish.
+[1199.23 - 1205.29] S03   It was, it wasn't part, but it was. I had to sit there and think about it for a bit, which was a bit irritating. Yeah, but SPN LP.
+[1200.84 - 1201.81] S04   It's so stupid.
+[1205.81 - 1206.75] S01   Yeah, that's fun.
+[1211.82 - 1212.31] S04   Um.
+[1212.28 - 1214.08] S01   So, yeah, I was thinking the weekend probably.
+[1214.14 - 1215.35] S04   Yeah, we're gonna meet up.
+[1214.54 - 1222.67] S01   So I start attacking this seriously and just, um, you know, hopefully have something by next week that we can sort of try integrating into the GUI.
+[1223.04 - 1224.14] S04   Mm-hmm, yeah.
+[1225.04 - 1231.64] S04   Well, the browsers, I use it now, or as, uh, you know, it was there when I took it.
+[1232.61 - 1239.28] S04   Um, it uses the, um, the NXT search to get the data out of the, out of the files.
+[1240.14 - 1243.74] S04   Which I think is odd, but I'm not quite sure how it works yet. I don't quite understand it.
+[1244.74 - 1246.34] S03   So when it, when it.
+[1247.31 - 1255.74] S04   To get the data, for example, to get the summarization data, you have to search for, I think the IDs or something. Yeah.
+[1256.44 - 1257.54] S03   That's pretty bizarre, isn't it?
+[1257.54 - 1258.04] S04   Yeah.
+[1257.64 - 1259.54] S03   I guess it's like, well, it's got the.
+[1261.61 - 1262.44] S03   That is pretty bizarre.
+[1263.71 - 1269.04] S04   So they don't, you know, they don't say, look in that and that folder, but they say, search everything.
+[1267.14 - 1267.74] S03   Yeah, yeah.
+[1270.44 - 1271.64] S03   That is pretty bizarre, right?
+[1272.74 - 1275.44] S01   Hmm. Well, they did say it wasn't the most efficient.
+[1277.54 - 1281.71] S04   It does load up quite quickly, so it's not too bad. But, you know.
+[1280.41 - 1280.91] S02   Okay.
+[1281.71 - 1285.34] S02   But what, what, is it like a window where you have to, uh, write a?
+[1285.45 - 1288.91] S02   Search query, or is it just what's behind it too, or?
+[1289.14 - 1295.12] S04   No, this is not the actual search. This is just when you open, you know, to load the transcript, for example.
+[1295.14 - 1295.51] S02   Yeah.
+[1295.66 - 1306.78] S04   To find the transcript for a certain meeting. It does does an NXT search for the string, I don't know, transcript or text or whatever.
+[1306.02 - 1306.41] S02   Okay.
+[1306.92 - 1313.67] S03   For, and it like it just has an open variable transcript, this, whatever, find everything that's got that and then like.
+[1310.65 - 1311.02] S04   Yeah.
+[1313.71 - 1319.44] S04   So, I don't know if you've looked at the search query language, but it's like a dollar A.
+[1319.46 - 1319.81] S03   Yeah.
+[1319.96 - 1320.71] S04   Text, say.
+[1320.81 - 1323.94] S03   Yeah, yeah, because that's the guy declares a variable, doesn't it?
+[1323.87 - 1324.22] S04   Yeah.
+[1325.14 - 1336.58] S04   And then, yeah, because every, every year, all of these, um, these files have got, um, the, an ID and all the transcript files have got the string.
+[1336.94 - 1341.58] S04   I don't know what it is, words or text or something in it. So it just searches for those files.
+[1342.33 - 1342.74] S02   Okay.
+[1342.85 - 1343.26] S03   Right.
+[1345.55 - 1356.88] S02   When you, like, is there a open thingy or what do, like, but what did you do to, like, how did you figure out that this uses NXT search, like?
+[1357.44 - 1357.81] S04   Um.
+[1357.74 - 1358.24] S02   Is it?
+[1358.81 - 1366.18] S04   Um, well, it's in the code, just that it, you know, it, you know, you define a search object and then you search that string.
+[1361.18 - 1361.61] S02   Okay.
+[1364.91 - 1365.26] S02   Okay.
+[1366.44 - 1370.41] S04   I had to figure out how to, how to do the same thing for the summary, that's how I.
+[1371.96 - 1376.55] S04   I had to, I had to understand how to do the transcript, how they did the transcript to do the summary myself.
+[1376.57 - 1379.27] S03   So did you have to write it in the way that they wrote it, is that what you did?
+[1379.31 - 1383.02] S04   Yeah, just search for a specific string.
+[1383.34 - 1383.81] S03   Alright.
+[1385.21 - 1391.12] S04   So, you could just, you know, you could use that when you, if you wanna um take the data out.
+[1391.21 - 1393.07] S03   Fish the data out, I was just thinking that, yeah.
+[1393.08 - 1393.51] S05   Yeah.
+[1396.63 - 1405.58] S04   If you have a, a question about what the, the code means or where to find the code that you wanna, you know, whatever you wanna do, then just send me an email.
+[1405.68 - 1406.01] S03   Hmm.
+[1406.78 - 1408.58] S04   I can explain it, yeah.
+[1408.81 - 1410.02] S03   Have you annotated your code?
+[1410.68 - 1411.11] S04   Oh yeah.
+[1412.18 - 1419.48] S04   Actually, in the moment, it's got a load of rubbish because the, the, the browsers that I used from this, from, you know, that they gave us.
+[1419.88 - 1424.24] S04   Had a lot of extra stuff in and I haven't dared to throw out, to throw out all the functions I have.
+[1424.68 - 1425.58] S03   Just in case.
+[1425.61 - 1426.58] S04   Yeah, just in case.
+[1426.61 - 1427.38] S03   Mission critical.
+[1427.68 - 1436.02] S04   Yes, so they're all in there, yeah, still, a lot of rubbish, but it will be get, will be chucked out right at the end, I think.
+[1436.91 - 1439.78] S03   Comment, commenting it out one bit at a time and running it, does it work?
+[1439.81 - 1440.68] S04   Yeah, exactly.
+[1440.71 - 1441.78] S03   Okay, get rid of that next.
+[1442.31 - 1443.18] S04   Precise.
+[1446.18 - 1447.11] S03   Good for me.
+[1448.58 - 1449.11] S05   Well.
+[1452.01 - 1454.04] S03   So basically we go and do some work really.
+[1454.11 - 1454.42] S01   Yeah.
+[1455.08 - 1456.81] S03   To answer to that.
+[1457.95 - 1460.21] S04   Weekend, the weekend's still four days off.
+[1461.14 - 1461.75] S03   Yeah.
+[1463.34 - 1464.62] S03   Still at the bottom of the mountain.
+[1466.06 - 1467.12] S01   How many hours is this?
+[1467.45 - 1469.46] S04   I don't actually have that much to do at the moment.
+[1469.88 - 1472.31] S03   Well, should you finally want to explore any other?
+[1474.14 - 1475.16] S04   Oh dear.
+[1475.41 - 1479.42] S03   How's your, how's your, um, uh, quantifier raising?
+[1480.83 - 1481.22] S01   Yeah.
+[1483.05 - 1487.52] S04   I can't remember what I'm supposed to do, by the way. Am I supposed to do the summarisation thing you're bothered?
+[1493.94 - 1494.33] S04   No.
+[1495.44 - 1496.13] S01   Who was doing that?
+[1499.25 - 1499.64] S04   You do.
+[1499.67 - 1500.03] S01   Oh, really?
+[1502.07 - 1502.85] S04   Well, I'll do that then.
+[1502.87 - 1503.51] S01   These can be changed.
+[1504.38 - 1505.31] S04   Shall I do that then?
+[1505.34 - 1506.99] S01   Um, I don't know, it doesn't matter.
+[1507.01 - 1507.65] S04   Well, you know.
+[1507.67 - 1512.21] S01   If you want to, I mean, it's just, you know, play around with some extra stuff if you have some time, why not?
+[1512.30 - 1513.53] S04   It shouldn't be too difficult.
+[1516.83 - 1518.93] S03   So what courses should I have picked if we're not doing any work?
+[1521.08 - 1527.18] S04   Well, I'm doing communications, which we had one exercise and I've done that like two weeks ago.
+[1527.99 - 1529.73] S04   And that's in two weeks.
+[1530.15 - 1531.86] S01   Was that in informatics?
+[1532.02 - 1532.55] S01   Of course.
+[1532.88 - 1533.92] S04   Yeah, it's a.
+[1533.12 - 1533.55] S01   Yeah.
+[1534.23 - 1535.55] S01   Oh, it's like digital.
+[1534.78 - 1537.71] S04   Nine, nine courses, a little ten or something, yeah.
+[1536.22 - 1536.64] S01   Okay.
+[1537.38 - 1537.78] S01   Okay.
+[1537.76 - 1538.95] S03   Oh, I suppose, yeah.
+[1538.96 - 1543.81] S04   And then the I'm doing PALO programming languages and systems.
+[1544.16 - 1544.51] S03   Hmm.
+[1544.89 - 1547.83] S04   Which we had one exercise as well, and that's in like Friday.
+[1551.48 - 1553.61] S04   Well, I'm not doing any background readings, so you know.
+[1557.01 - 1557.68] S04   Sorry.
+[1558.02 - 1559.35] S04   Just being, yeah.
+[1559.51 - 1559.92] S01   Hmm.
+[1560.46 - 1560.87] S03   Hmm.
+[1562.41 - 1563.71] S01   I'll be happy when this week is over.
+[1564.24 - 1565.04] S03   Yeah, me too.
+[1565.28 - 1566.91] S04   I'll be happy when this course is over.
+[1567.04 - 1567.51] S01   Yeah.
+[1567.65 - 1568.02] S04   Yeah.
+[1570.45 - 1571.78] S01   I don't know, is that about it then, or?
+[1571.82 - 1572.11] S04   No.
+[1572.52 - 1574.61] S01   Anything else we need to discuss?
+[1574.28 - 1574.75] S04   I don't know.
+[1576.46 - 1580.55] S01   Did we wanna meet before we talk to Steve next week?
+[1582.92 - 1586.78] S01   Well, I don't know, we'll probably get some work done over the weekend, so I don't know if.
+[1586.68 - 1587.11] S04   Yeah.
+[1587.33 - 1591.01] S01   After D and L G or something, maybe just have a little, quick little update and just.
+[1592.28 - 1593.08] S04   Yeah, if you like.
+[1593.42 - 1593.78] S03   Yeah.
+[1593.81 - 1594.81] S01   Yeah, well, we can decide.
+[1594.01 - 1595.78] S04   We can always decide then, I mean, you know.
+[1595.04 - 1596.28] S01   Yeah, exactly, sure, yeah.
+[1595.65 - 1596.01] S03   Yeah.
+[1596.63 - 1599.94] S04   Yeah, um, so what what are you planning to do over the weekend then?
+[1600.31 - 1600.79] S01   Search.
+[1601.40 - 1603.11] S04   You're gonna do the search?
+[1603.29 - 1604.79] S04   You're gonna implement the search.
+[1604.92 - 1605.39] S02   Yeah.
+[1606.02 - 1606.72] S01   Couldn't be that hard.
+[1607.56 - 1607.91] S04   Yeah.
+[1607.76 - 1616.13] S01   Well, it'll be, you know, still a limited version of, you know, the next query search, but um, won't be the whole thing, but.
+[1616.36 - 1616.69] S04   Yeah.
+[1616.66 - 1624.09] S01   Um, like, we can just decide sort of the things that we do wanna do, you know. Well, actually, more so just dialogue acts and what else was there?
+[1630.94 - 1633.31] S01   A summary, topics, trends.
+[1633.27 - 1633.96] S02   Hmm.
+[1638.20 - 1638.59] S01   Yeah.
+[1638.84 - 1645.31] S04   It's just that I think we need to set ourselves some milestones, because otherwise, you know.
+[1641.93 - 1642.22] S01   Yeah.
+[1647.28 - 1655.83] S01   Yeah, it'll get behind schedule, you know, pretty quick, like you're saying, you know. Well, actually, do we wanna set a date for interim prototype?
+[1647.83 - 1648.79] S02   Weeks will go by.
+[1656.97 - 1658.16] S01   Specifically, a date?
+[1660.76 - 1661.42] S02   When was?
+[1661.42 - 1664.33] S04   Well, you decide, I'm not doing much for that project, I'm just.
+[1667.74 - 1672.99] S02   The progress report is June twenty third, February.
+[1672.93 - 1673.39] S04   Of.
+[1673.80 - 1674.29] S02   February.
+[1675.30 - 1677.43] S03   So, so what's that, two weeks, basically?
+[1677.26 - 1678.84] S02   Um, yeah.
+[1678.90 - 1681.83] S04   Well, how about we get it done by then, I mean?
+[1682.73 - 1683.50] S05   Ish, yeah.
+[1684.40 - 1687.39] S04   Then we can write about it in the, in the interim report.
+[1687.76 - 1688.23] S02   Yeah.
+[1687.85 - 1688.27] S05   Yeah.
+[1688.26 - 1689.69] S04   You know, then we've got something to show.
+[1688.96 - 1690.19] S05   Okay, so.
+[1696.96 - 1697.41] S02   Yeah.
+[1699.19 - 1700.83] S02   Just looking at my own deadlines.
+[1705.32 - 1708.19] S04   Um, oh, and the, the search interface.
+[1710.79 - 1716.86] S04   Maybe you should decide pretty, pretty early what kind of things you wanna be able to search for.
+[1717.14 - 1717.41] S05   Yeah.
+[1718.11 - 1723.96] S04   And then if you want, you can give that to me and I'll, I'll build you a nice, you know, a few tick boxes and dropdown menus.
+[1724.89 - 1729.89] S02   Wasn't like what you had now, wasn't that pretty much what we agreed on, or was it?
+[1728.46 - 1729.03] S04   No.
+[1730.26 - 1732.89] S04   Oh, that's, that's, that doesn't exist.
+[1731.19 - 1731.83] S02   Like that one.
+[1734.16 - 1735.79] S04   That's completely cut and pasted.
+[1736.09 - 1737.19] S02   Oh, okay.
+[1737.66 - 1740.29] S04   That does not exist. Nicely done though, isn't it?
+[1740.39 - 1742.39] S05   Yeah, that's quite impressive.
+[1743.26 - 1750.29] S04   It's actually all these, all these um, things are, are nicked from um, you know, all these dropdown menus and tick boxes are nicked from Google online.
+[1753.69 - 1754.89] S04   A screenshot of Google.
+[1755.03 - 1755.46] S02   Oh.
+[1756.69 - 1757.49] S04   That's done.
+[1759.59 - 1761.53] S02   Maybe you should make it exist then.
+[1763.59 - 1767.26] S04   It's gonna be a little difficult, more difficult. Yeah, I mean, I was going to, but.
+[1767.60 - 1776.52] S04   You know, the whole dropdown menus and stuff, what we wanna search for is not quite agreed on, we never agreed on what we wanna be able to search for.
+[1776.55 - 1777.69] S03   No, it's not, is it, yeah.
+[1777.76 - 1778.23] S04   So.
+[1778.19 - 1779.61] S01   Decide on that on, over the weekend.
+[1779.74 - 1784.76] S04   Yeah, do you wanna, you know, just get together and think about the different types of search we could possibly do and then.
+[1785.04 - 1785.43] S02   Hmm.
+[1785.45 - 1789.33] S04   And then we could discuss at next meeting which options we really wanna include.
+[1791.10 - 1791.33] S01   Yeah.
+[1791.34 - 1796.07] S04   That would probably involve researching the query language a bit as well to see what that can do.
+[1796.41 - 1796.76] S02   Yeah.
+[1798.66 - 1808.10] S02   It would be nice to, I don't know, meet up and you can sort of show us a bit what you know already, so we don't sort of have to do all the work again.
+[1808.13 - 1809.86] S02   Of just like figuring out stuff.
+[1810.22 - 1811.93] S01   Oh, just like the basics of like.
+[1810.59 - 1810.94] S04   No.
+[1812.06 - 1813.02] S04   Know already, what?
+[1813.50 - 1813.79] S01   Sure.
+[1813.86 - 1816.27] S02   Just like accessing the corpus and stuff.
+[1816.26 - 1816.63] S04   Oh.
+[1817.40 - 1822.82] S01   Just like all the, and seeing the code and just sort of how, just to see the basics of what you've done, like just get a, a quick look over and just.
+[1823.02 - 1824.89] S03   Can take it for a tutorial sometimes.
+[1824.62 - 1824.95] S04   Yeah.
+[1825.90 - 1833.27] S01   You know, the class paths, all that sort of thing, like just, just say, okay, well, here's, you know, everything's basic and set up and then just, you know, just jump right in.
+[1829.64 - 1829.95] S04   Yeah.
+[1830.50 - 1831.76] S04   Yeah, can do that, yeah.
+[1832.46 - 1834.33] S04   Show you what bits the code.
+[1834.39 - 1834.66] S01   Yeah.
+[1835.90 - 1836.86] S03   Next week sometime.
+[1836.37 - 1836.89] S01   That's cool.
+[1839.69 - 1840.29] S01   In the morning.
+[1843.86 - 1845.26] S04   Well, this time I am being taken.
+[1848.50 - 1852.19] S01   The thing is, you know, you know, something like that could happen anytime, cause uh.
+[1852.70 - 1856.14] S01   Yeah, like my schedule is like a class, break, class, break, class.
+[1856.26 - 1858.52] S04   Yeah, it's not gonna take an hour to spend, you know.
+[1857.69 - 1862.69] S01   Yeah, I know, exactly, exactly. That's what I'm thinking. So something like that, and then if I have a class, I can run off and do whatever.
+[1858.50 - 1859.30] S02   Yeah, yeah, yeah.
+[1860.82 - 1861.32] S04   I mean.
+[1862.52 - 1862.82] S02   Yeah.
+[1862.72 - 1863.44] S04   Pick your time.
+[1863.56 - 1864.90] S01   Yeah, okay.
+[1864.36 - 1864.90] S04   Ah.
+[1865.09 - 1866.24] S02   Um, yeah.
+[1866.12 - 1867.02] S04   Let me know whenever.
+[1866.19 - 1868.16] S01   It's Monday, Monday might be good, um.
+[1868.09 - 1868.46] S02   Yeah.
+[1868.59 - 1869.34] S04   What, Monday?
+[1870.22 - 1870.80] S02   What did you say?
+[1870.52 - 1872.16] S02   Next, yeah, this Monday, just.
+[1872.32 - 1876.32] S01   Anytime, um, not at, not at noon or two or four.
+[1873.06 - 1874.80] S03   Um, Monday afternoon.
+[1877.56 - 1880.56] S01   No, in between those, yeah, like one or three or.
+[1880.89 - 1881.60] S04   Three o'clock?
+[1882.26 - 1883.20] S04   Actually, yeah.
+[1884.22 - 1884.80] S01   Possibly.
+[1885.32 - 1888.16] S03   Three's alright, it was, when times D N L G four, isn't it?
+[1888.26 - 1888.92] S02   It's four, yeah.
+[1888.82 - 1891.16] S04   Unless you wanna do it after, um, after.
+[1891.50 - 1893.16] S01   Yeah, that's an option too, yeah.
+[1891.82 - 1892.22] S04   D.
+[1893.22 - 1893.80] S04   D N L G.
+[1895.22 - 1895.56] S01   Sure.
+[1895.82 - 1900.00] S03   Three's good though, but we have, whatever, what's your, what was your fare?
+[1900.09 - 1900.80] S01   Or three thirty.
+[1901.89 - 1903.00] S01   I just, yeah.
+[1903.36 - 1904.72] S02   Well, doesn't matter to me, I mean.
+[1903.72 - 1905.16] S01   Necessarily, necessarily.
+[1905.02 - 1908.32] S03   Three thirty in the, in the computer room in here, and then we can just go straight.
+[1907.22 - 1908.76] S01   Actually, we can get in there though.
+[1909.33 - 1913.69] S03   Have you, can you get in the front door? Oh, you haven't got a key, do you? Can none of you get in there?
+[1913.57 - 1915.71] S01   We, well, we can get in through the, through the.
+[1915.82 - 1918.87] S03   There, there's, there's computer rooms in here, the MSC computer lab.
+[1918.60 - 1919.57] S04   I've not found that yet.
+[1919.68 - 1923.97] S03   Right, it's in here. Well, if you find me, I'll show you where, I'll, I'll let us all in there.
+[1923.34 - 1926.87] S04   We can, we can look now afterwards.
+[1926.88 - 1930.79] S03   Yeah, yeah. You do need to have a key for it though, that's the thing, it's got a locked door, but.
+[1930.84 - 1931.81] S01   Just bang on it.
+[1932.17 - 1932.88] S03   Yeah, somebody else.
+[1932.74 - 1937.61] S01   Actually, I was asking Steve about that, whether we can get in there, whether he was gonna get us access into that.
+[1938.00 - 1938.69] S02   Into what?
+[1938.64 - 1939.27] S01   The computer room.
+[1939.37 - 1939.77] S02   Okay.
+[1940.31 - 1947.78] S03   Yeah, it's only got, it's crap, it's only got about four or five computers in, but it would do quite good for our job because it can all sit around, it's not very, not many people in it very often.
+[1948.65 - 1949.64] S01   Is there a printer in there too?
+[1949.72 - 1953.77] S03   Yeah, there's a printer in there. And there's a photocopier with the code on it, yeah, yeah.
+[1954.68 - 1955.21] S04   Really?
+[1957.68 - 1958.41] S04   Well, I've just.
+[1957.91 - 1959.77] S02   I've got a photocopy, I've heard of it.
+[1959.68 - 1961.87] S01   Assignment, if we want to.
+[1962.57 - 1963.64] S04   I've got it on my computer.
+[1964.00 - 1965.47] S01   Yeah, one of his comments, I'm thinking.
+[1965.84 - 1967.67] S02   So, what time do we say?
+[1968.00 - 1970.87] S04   I just think it's better to do it afterwards, then we have all the time we need.
+[1970.57 - 1971.14] S01   Yeah, that's true.
+[1970.97 - 1971.34] S03   Alright.
+[1971.27 - 1971.57] S04   Yeah.
+[1971.34 - 1974.07] S04   Other than have half an hour and then we'll, we'll surely run out.
+[1973.11 - 1973.64] S03   Yeah, yeah.
+[1974.04 - 1974.37] S02   Yeah.
+[1975.27 - 1975.57] S02   Yeah.
+[1977.00 - 1977.94] S02   Okay.
+[1978.67 - 1980.34] S01   As long as D N L G doesn't go late.
+[1980.69 - 1983.48] S03   Hopefully it's not that man's, so it won't matter.
+[1986.18 - 1987.88] S04   Actually, it's not even confirmed yet.
+[1988.55 - 1988.98] S02   What?
+[1988.96 - 1989.35] S01   Oh.
+[1989.48 - 1991.08] S04   She doesn't even know what she's talking about yet.
+[1992.70 - 1994.09] S04   Maybe it doesn't happen at all.
+[1994.66 - 1998.22] S02   Yeah, I never know. It's reading week next week. It should be, it should be in a.
+[1997.56 - 1998.22] S04   Is it really?
+[1999.02 - 2000.28] S02   Well, it's supposed to be.
+[1999.05 - 1999.58] S01   Next week?
+[1999.88 - 2000.38] S01   Or the weekend?
+[2001.15 - 2003.12] S02   Next week. It's week six next week.
+[2002.28 - 2002.88] S04   Really?
+[2003.75 - 2004.12] S01   Oh.
+[2004.05 - 2005.48] S04   I don't think we have a reading week though.
+[2005.46 - 2012.78] S02   I don't know. We have one class at least when we like speech perception, we don't have any lectures, but I think we have in like all other classes, so.
+[2009.68 - 2010.35] S01   Oh, really?
+[2012.76 - 2013.68] S04   Yeah, I don't think there is.
+[2013.48 - 2014.78] S02   There's not much point in.
+[2014.75 - 2018.68] S04   I don't think there was an official one last semester. I think it was just a bank holiday, wasn't it?
+[2018.95 - 2021.48] S01   Um, something like that. I think one or a couple of classes.
+[2020.08 - 2020.68] S02   Oh, I think.
+[2021.15 - 2023.28] S03   Some classes did and some classes didn't.
+[2023.22 - 2023.48] S01   Yeah.
+[2023.42 - 2025.58] S02   Yeah, we were a bit crap. Yeah.
+[2023.98 - 2026.48] S03   It was bizarre, really. They didn't really know what was gonna happen.
+[2026.12 - 2027.48] S02   I think the undergraduates had.
+[2028.05 - 2028.38] S01   Yeah.
+[2028.38 - 2029.88] S02   Uh, were off totally.
+[2029.62 - 2033.98] S01   I think it was up to the professor whether they did it or not. Well, I don't feel like T E, yeah, okay.
+[2034.28 - 2035.28] S03   Nah, make them work.
+[2035.53 - 2039.93] S01   Yeah, I think D I L will probably have one to make up for missing classes.
+[2040.53 - 2040.84] S02   What?
+[2040.90 - 2042.16] S01   D I L will probably.
+[2042.21 - 2044.32] S02   Yeah, we will probably have, yeah, yeah.
+[2042.82 - 2043.52] S01   Have classes.
+[2044.02 - 2044.37] S01   Yeah.
+[2044.56 - 2046.46] S02   Just put in a last week.
+[2047.16 - 2047.59] S04   Okay.
+[2048.02 - 2048.29] S01   Yep.
+[2048.46 - 2048.89] S02   Yeah.
+[2048.53 - 2049.24] S04   Let's meet Monday.
+[2050.32 - 2050.59] S01   Done?
+[2050.49 - 2050.90] S02   Yeah.
+[2051.86 - 2060.42] S02   Um, I guess, hm, that's it. Was there anything else? Do anyone know you wanna like take care of this, or should I take care of it?
+[2060.76 - 2061.03] S03   Okay.
+[2060.96 - 2061.79] S03   Oh, we trust you.
+[2061.96 - 2062.23] S01   Yeah.
+[2062.25 - 2062.52] S02   Yeah.
+[2063.69 - 2067.30] S02   I don't know if there was something. Oh, I think he basically said.
+[2069.53 - 2074.90] S02   Um, the same things as in the comments, if I could read it.
+[2078.03 - 2078.70] S02   Can you read that?
+[2078.16 - 2078.43] S01   Hmm.
+[2078.93 - 2080.10] S01   First one, the top one?
+[2080.29 - 2080.56] S01   Right.
+[2081.36 - 2081.93] S01   Um.
+[2084.26 - 2087.10] S01   Do you really want multiple windows from a single app?
+[2088.79 - 2089.59] S02   From a single app?
+[2089.56 - 2092.42] S01   But most will probably want to go with defaults.
+[2094.33 - 2094.70] S02   Yeah.
+[2094.63 - 2094.90] S01   Yeah.
+[2094.83 - 2096.42] S02   Well, that was what he said.
+[2096.42 - 2098.66] S03   Yeah, I think your comments are basically the same as what you said.
+[2098.69 - 2104.96] S01   Yeah, exactly, and just the other comment about whether you wanna do both speaker characterization and topic segmentation.
+[2098.86 - 2099.13] S02   Oh.
+[2105.49 - 2105.90] S02   Hmm.
+[2106.15 - 2106.92] S03   So, yeah, let's play.
+[2107.75 - 2108.21] S02   Oh yeah.
+[2108.61 - 2108.92] S02   Yeah.
+[2109.84 - 2113.54] S02   And now we have seven percent of the course already done.
+[2114.68 - 2115.01] S05   Yeah.
+[2115.28 - 2115.76] S02   Let's pick it.
+[2116.74 - 2118.96] S02   Right, I think we need to tick the okay box, right?
+[2119.11 - 2121.11] S02   If you're okay with having.
+[2121.14 - 2121.52] S05   Ooh.
+[2121.71 - 2122.16] S02   Hi team.
+[2122.18 - 2122.64] S05   Buzzes.
+[2125.88 - 2126.88] S03   Signing off, innit?
+[2127.01 - 2127.32] S02   Yeah.
+[2129.28 - 2129.92] S02   Hmm.
+[2131.45 - 2132.68] S04   Shall we turn these off then, or what?
+[2133.86 - 2134.84] S02   We're done now.
+[2136.58 - 2137.04] S02   Oh yeah.
+[2139.24 - 2140.24] S02   Is she still here?
+[2140.78 - 2142.68] S02   Yes, you are. Yeah.

@@ -1,0 +1,1 @@
+{"set": "ami", "meeting": "EN2002a", "system": "moss-td-edge+resume", "minutes": 35.7, "ref_speakers": 4, "hyp_speakers": 5, "DER": 28.23, "missed": 26.83, "false_alarm": 0.36, "confusion": 1.04, "cpWER": 25.76, "WER_no_speakers": 26.77, "ref_units": 7839}
