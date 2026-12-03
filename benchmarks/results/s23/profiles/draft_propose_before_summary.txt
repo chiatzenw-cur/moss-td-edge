@@ -1,0 +1,42 @@
+# DFlash2 draft, first export (2026-12-01), S23+, benchmark_model --enable_op_profiling, signature propose, 4 threads
+# Inference (avg) 212.7 ms. Raw log was overwritten by the later run; this is the summary printed by
+# benchmarks/phone_prof_summary.sh at the time (copied from the session log).
+
+============================== Top by Computation Time ==============================
+	                             [node type]	  [first]	 [avg ms]	     [%]	  [cdf%]	  [mem KB]	[times called]	[Name]
+	    Batch Matrix Multiply (NC, F32) GEMM	    3.008	    4.272	  8.077%	  8.077%	     0.000	        4	Delegate/Batch Matrix Multiply (NC, F32) GEMM:3
+	           Transpose (ND, X32) Transpose	    3.107	    3.915	  7.403%	 15.480%	     0.000	        4	Delegate/Transpose (ND, X32) Transpose:2
+	           Transpose (ND, X32) Transpose	    2.700	    3.855	  1.822%	 17.302%	     0.000	        1	Delegate/Transpose (ND, X32) Transpose:1
+	    Batch Matrix Multiply (NC, F32) GEMM	    2.231	    3.671	  1.735%	 19.037%	     0.000	        1	Delegate/Batch Matrix Multiply (NC, F32) GEMM:2
+	           Transpose (ND, X32) Transpose	    2.742	    2.969	  1.403%	 20.441%	     0.000	        1	Delegate/Transpose (ND, X32) Transpose:28
+	           Transpose (ND, X32) Transpose	    0.008	    2.828	  6.685%	 27.125%	     0.000	        5	Delegate/Transpose (ND, X32) Transpose:7
+	    Batch Matrix Multiply (NC, F32) GEMM	    2.260	    2.273	  4.298%	 31.423%	     0.000	        4	Delegate/Batch Matrix Multiply (NC, F32) GEMM:8
+	                            BROADCAST_TO	    1.150	    2.107	  0.996%	 32.419%	     0.000	        1	[Unknown]:503
+	                            BROADCAST_TO	    1.131	    2.076	  0.981%	 33.400%	     0.000	        1	[Unknown]:801
+	                            BROADCAST_TO	    1.055	    1.983	  0.937%	 34.338%	     0.000	        1	[Unknown]:204
+
+Number of nodes executed: 424
+============================== Summary by node type ==============================
+============================== Summary by node type ==============================
+	                             [Node type]	  [count]	  [avg ms]	    [avg %]	    [cdf %]	  [mem KB]	[times called]
+	                          Copy (NC, X32)	      101	    50.824	    24.043%	    24.043%	     0.000	      258
+	           Transpose (ND, X32) Transpose	        8	    38.700	    18.308%	    42.351%	     0.000	       20
+	    Batch Matrix Multiply (NC, F32) GEMM	        4	    31.576	    14.938%	    57.289%	     0.000	       10
+	                 Binary Elementwise (ND)	      126	    31.021	    14.675%	    71.964%	     0.000	      347
+	                            BROADCAST_TO	       11	    18.342	     8.677%	    80.641%	     0.000	       11
+	Fully Connected (NC, QP8, F32, QC8W) GEMM	       32	    13.035	     6.167%	    86.808%	     0.000	       57
+	                    DYNAMIC_UPDATE_SLICE	       10	     8.391	     3.970%	    90.777%	     0.000	       10
+	                  Convert (NC, F32, QP8)	       32	     7.494	     3.545%	    94.323%	     0.000	       57
+	                         Slice (ND, X32)	       53	     5.990	     2.834%	    97.156%	     0.000	      111
+	                       Softmax (NC, F32)	        2	     2.831	     1.339%	    98.496%	     0.000	        5
+	                           Sum (ND) Mean	       17	     2.584	     1.222%	    99.718%	     0.000	       27
+	                  Unary Elementwise (NC)	       19	     0.516	     0.244%	    99.962%	     0.000	       32
+	                                     COS	        2	     0.038	     0.018%	    99.980%	     0.000	        2
+	                                     SIN	        2	     0.030	     0.014%	    99.994%	     0.000	        2
+	                                   SLICE	        1	     0.004	     0.002%	    99.996%	     0.000	        1
+	                                    CAST	        2	     0.004	     0.002%	    99.998%	     0.000	        2
+	                                    PACK	        1	     0.003	     0.001%	   100.000%	     0.000	        1
+	                                 RESHAPE	        1	     0.001	     0.000%	   100.000%	     0.000	        1
+
+Subgraph (index: 2, name: propose) Timings (microseconds): count=20 first=106611 curr=155308 min=106611 max=406692 avg=211566 std=94493
+Memory (bytes): count=0

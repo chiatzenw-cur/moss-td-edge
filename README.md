@@ -84,6 +84,49 @@ What did not work, and the limits, are written up too: a speaker-linking retune 
 take large-room confusion from 10% to 2.6%, so the embedding is the next lever), and why the GPU and NPU were not used.
 See section 4 of the [report](docs/report/MOSS-TD-Edge_report.pdf).
 
+### How the slow parts were found
+
+Each fix started from a measurement on the phone: a stage-by-stage timing of the pipeline, TFLite's op-level profiler
+(`benchmark_model --enable_op_profiling`), and peak memory (RSS) per run. Raw profiles and the commands are in
+[benchmarks/results/s23/profiles/](benchmarks/results/s23/profiles/README.md).
+
+**1. Decoding was 70% of the time, and each step paid a fixed cost.** A stage timing of the 90 s clip showed the
+decoder, not the audio encoder, was the problem. Prefilling 128 tokens cost the same as 5.8 single decode steps, so
+pushing more tokens through one pass is almost free. That pointed to speculative decoding: a small draft model proposes
+7 tokens and the full model checks all 8 in one pass.
+
+<p align="center"><img src="docs/media/diag_time_budget.svg" width="600" alt="90 s clip: encoder 9.9 s, prefill 7 s, decode 38.9 s"></p>
+<p align="center"><img src="docs/media/diag_spec_round.svg" width="520" alt="One speculative round 218 ms vs 506 ms for the same 4.05 tokens greedy"></p>
+
+**2. The first drafter port made decoding slower (77.7 s vs 42 s without it).** The op profile of one draft call
+(213 ms) showed half the time in Copy, Transpose and BROADCAST_TO: ops that move memory and do no math. The draft's
+attention was repeating the whole 2,048-slot context cache from 8 to 16 heads and concatenating it, in every layer, on
+every call. Rewriting the attention around a head-major cache, with the two query heads that share a KV head folded
+into rows, cut the call to 23.6 ms. Transpose went from 38.7 ms to 0.06 ms.
+
+<p align="center"><img src="docs/media/diag_draft_ops.svg" width="560" alt="Draft op profile before and after: Copy 50.8 to 4.5 ms, Transpose 38.7 to 0.06 ms"></p>
+
+**3. Memory, not compute, was the wall.** With normal apps open the S23+ has about 2.3-2.7 GB free. The engine peaked
+at 2.6 GB, so Android swapped to compressed RAM (load average 25-36, apps killed, USB dropping) and one run took
+272.8 s. The weights were being repacked into anonymous memory at load. Pointing XNNPACK's packed-weight cache at a
+file (memory-mapped) brought the peak to 1.37 GB at the same speed.
+
+<p align="center"><img src="docs/media/diag_memory.svg" width="600" alt="Peak memory 2.59 GB vs 1.36 GB with the weight cache, against 2.3-2.7 GB free"></p>
+
+**4. In Google's runtime, the int8 encoder was running as float.** The `.litertlm` encoder took 10.9 s per 30 s
+window. The op profile showed 66% of the time in `Fully Connected (NC, F32) GEMM`: the weight-only int8 weights were
+unpacked to float32 at load (2.94 GB). It also found 26 EXP and 26 SIGN ops (from the erf GELU) on TFLite's slow
+reference kernels, splitting the graph into 61 pieces. Rebuilding GELU fixed the split but saved only about 1 s. The
+real fix was the int8 GEMM path, which had been rejected because it hurt accuracy. The cause turned out to be the
+converter folding `n * 0.0`, which had quantized the FFT and mel front end to int8. With the front end kept in float,
+accuracy matched and the encoder dropped to 4.0 s (and 0.81 GB at load).
+
+<p align="center"><img src="docs/media/diag_encoder_ops.svg" width="640" alt="Encoder op profile: v1 12.2 s mostly float32 GEMM, v2 4.6 s with int8 GEMM"></p>
+
+**5. The benchmark found a silent failure.** On fast back-and-forth speech a window's output hit the 2,048-token
+context and the rest of the window was dropped without an error (117 s of EN2002a untranscribed). The engine now
+resumes the window from its last closed timestamp.
+
 ## How it works
 
 ```

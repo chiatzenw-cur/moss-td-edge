@@ -104,7 +104,7 @@ Numbers link back to `docs/phase0_results.md`, `docs/s23_benchmark.md`, `docs/co
   runs detached with nohup so USB drops don't kill them.
 
 ### D12. Draft attention must not touch the whole cache per layer (2026-12-02)
-- **Found (op profile):** first draft export spent ~180 of 213 ms in Copy/Transpose/Broadcast — attention
+- **Found (op profile):** first draft export spent 108 of 213 ms (51%) in Copy/Transpose/Broadcast, which move data and do no math — attention
   repeat_interleaved the 2048-slot cache to 16 heads and concatenated it with the block, in every layer.
 - **Fix:** head-major (transposed) cache layout, fold the 2 query heads per KV head into rows, score context and block
   separately, concatenate only scores. propose 213 -> 23.6 ms; spec decode 77.7 -> 19.8 s on the 90 s clip.

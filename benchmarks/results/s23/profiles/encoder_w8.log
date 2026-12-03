@@ -1,0 +1,319 @@
+INFO: STARTING!
+INFO: Log parameter values verbosely: [0]
+INFO: Min num runs: [3]
+INFO: Num threads: [4]
+INFO: Min warmup runs: [1]
+INFO: Graph: [moss_td_lm_audio_encoder_w8.tflite]
+INFO: Signature to run: [encode]
+INFO: Enable op profiling: [1]
+INFO: #threads used for CPU inference: [4]
+INFO: Loaded model moss_td_lm_audio_encoder_w8.tflite
+INFO: Initialized TensorFlow Lite runtime.
+INFO: Using signature: encode
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+VERBOSE: Replacing 2036 out of 2122 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 61 partitions for subgraph 0.
+INFO: The input model file size (MB): 323.77
+INFO: Initialized session in 5316.55ms.
+INFO: Running benchmark for at least 1 iterations and at least 0.5 seconds but terminate if exceeding 150 seconds.
+INFO: count=1 curr=9615627 p5=9615627 median=9615627 p95=9615627
+
+INFO: Running benchmark for at least 3 iterations and at least 1 seconds but terminate if exceeding 150 seconds.
+INFO: count=3 first=10653219 curr=12908749 min=10653219 max=13020450 avg=1.21941e+07 std=1090549 p5=10653219 median=12908749 p95=13020450
+
+INFO: Inference timings in us: Init: 5316545, First inference: 9615627, Warmup (avg): 9.61563e+06, Inference (avg): 1.21941e+07
+INFO: Note: as the benchmark tool itself affects memory footprint, the following is only APPROXIMATE to the actual memory footprint of the model at runtime. Take the information at your discretion.
+INFO: Memory footprint delta from the start of the tool (MB): init=2937.11 overall=2977.45
+INFO: Profiling Info for Benchmark Initialization:
+============================== Run Order ==============================
+	                             [node type]	  [first]	 [avg ms]	     [%]	  [cdf%]	  [mem KB]	[times called]	[Name]
+	                 ModifyGraphWithDelegate	 4643.545	 4643.545	 87.956%	 87.956%	2712064.000	        1	ModifyGraphWithDelegate/0
+	                         AllocateTensors	  635.858	  635.858	 12.044%	100.000%	286076.000	        1	AllocateTensors/0
+
+============================== Top by Computation Time ==============================
+	                             [node type]	  [first]	 [avg ms]	     [%]	  [cdf%]	  [mem KB]	[times called]	[Name]
+	                 ModifyGraphWithDelegate	 4643.545	 4643.545	 87.956%	 87.956%	2712064.000	        1	ModifyGraphWithDelegate/0
+	                         AllocateTensors	  635.858	  635.858	 12.044%	100.000%	286076.000	        1	AllocateTensors/0
+
+Number of nodes executed: 2
+============================== Summary by node type ==============================
+	                             [Node type]	  [count]	  [avg ms]	    [avg %]	    [cdf %]	  [mem KB]	[times called]
+	                 ModifyGraphWithDelegate	        1	  4643.545	    87.956%	    87.956%	2712064.000	        1
+	                         AllocateTensors	        1	   635.858	    12.044%	   100.000%	286076.000	        1
+
+Timings (microseconds): count=1 curr=5279403
+Memory (bytes): count=0
+2 nodes observed
+
+
+
+INFO: Operator-wise Profiling Info for Regular Benchmark Runs:
+============================== Run Order ==============================
+	                             [node type]	  [first]	 [avg ms]	     [%]	  [cdf%]	  [mem KB]	[times called]	[Name]
+	                               SELECT_V2	    0.289	    0.858	  0.007%	  0.007%	     0.000	        1	[__main__.LMAudioEncoder;96]:2113
+	                               GATHER_ND	    0.061	    0.944	  0.008%	  0.015%	     0.000	        1	[__main__.LMAudioEncoder;94]:2111
+	                          Copy (NC, X32)	    0.115	    4.526	  0.037%	  0.052%	     0.000	        1	Delegate/Copy (NC, X32):41
+	                 Binary Elementwise (ND)	    0.026	    0.091	  0.001%	  0.053%	     0.000	        1	Delegate/Binary Elementwise (ND):39
+	                 Binary Elementwise (ND)	    0.024	    0.282	  0.002%	  0.055%	     0.000	        1	Delegate/Binary Elementwise (ND):38
+	                 Binary Elementwise (ND)	    0.029	    0.285	  0.002%	  0.057%	     0.000	        1	Delegate/Binary Elementwise (ND):37
+	                 Binary Elementwise (ND)	    0.022	    0.293	  0.002%	  0.060%	     0.000	        1	Delegate/Binary Elementwise (ND):35
+	                          Copy (NC, X32)	    0.000	    0.004	  0.000%	  0.060%	     0.000	        1	Delegate/Copy (NC, X32):34
+	                 Binary Elementwise (ND)	    0.001	    0.249	  0.002%	  0.062%	     0.000	        1	Delegate/Binary Elementwise (ND):33
+	                 Binary Elementwise (ND)	    0.001	    0.258	  0.002%	  0.064%	     0.000	        1	Delegate/Binary Elementwise (ND):32
+	                  Unary Elementwise (NC)	    0.001	    0.004	  0.000%	  0.064%	     0.000	        1	Delegate/Unary Elementwise (NC):31
+	                 Binary Elementwise (ND)	    0.001	    0.166	  0.001%	  0.065%	     0.000	        1	Delegate/Binary Elementwise (ND):30
+	                          Mean (ND) Mean	    0.017	    0.146	  0.001%	  0.067%	     0.000	        1	Delegate/Mean (ND) Mean:29
+	                 Binary Elementwise (ND)	    0.038	    0.193	  0.002%	  0.068%	     0.000	        1	Delegate/Binary Elementwise (ND):28
+	                          Mean (ND) Mean	    0.055	    0.220	  0.002%	  0.070%	     0.000	        1	Delegate/Mean (ND) Mean:26
+	          Fully Connected (NC, F32) GEMM	    8.956	   10.182	  0.084%	  0.153%	     0.000	        1	Delegate/Fully Connected (NC, F32) GEMM:25
+	                  Unary Elementwise (NC)	    0.299	    0.451	  0.004%	  0.157%	     0.000	        1	Delegate/Unary Elementwise (NC):23
+	          Fully Connected (NC, F32) GEMM	   29.288	   35.740	  0.293%	  0.450%	     0.000	        1	Delegate/Fully Connected (NC, F32) GEMM:22
+	                          Copy (NC, X32)	    0.000	    0.004	  0.000%	  0.450%	     0.000	        1	Delegate/Copy (NC, X32):21
+	                                     EXP	   19.099	   19.317	  0.158%	  0.609%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_23/transformers.activations.GELUActivation_activation_fn;7]:2037
+	                                    SIGN	    1.667	    1.776	  0.015%	  0.623%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_23/transformers.activations.GELUActivation_activation_fn;5]:2034
+	                                     EXP	   18.896	   18.747	  0.154%	  0.777%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_22/transformers.activations.GELUActivation_activation_fn;7]:1956
+	                                    SIGN	    1.803	    1.868	  0.015%	  0.793%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_22/transformers.activations.GELUActivation_activation_fn;5]:1953
+	                                     EXP	   19.097	   18.909	  0.155%	  0.948%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_21/transformers.activations.GELUActivation_activation_fn;7]:1875
+	                                    SIGN	    1.834	    2.250	  0.018%	  0.966%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_21/transformers.activations.GELUActivation_activation_fn;5]:1872
+	                                     EXP	   18.782	   18.984	  0.156%	  1.122%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_20/transformers.activations.GELUActivation_activation_fn;7]:1794
+	                                    SIGN	    3.017	    2.718	  0.022%	  1.144%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_20/transformers.activations.GELUActivation_activation_fn;5]:1791
+	                                     EXP	   19.457	   19.211	  0.158%	  1.302%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_19/transformers.activations.GELUActivation_activation_fn;7]:1713
+	                                    SIGN	    1.855	    1.925	  0.016%	  1.318%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_19/transformers.activations.GELUActivation_activation_fn;5]:1710
+	                                     EXP	   23.969	   21.057	  0.173%	  1.490%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_18/transformers.activations.GELUActivation_activation_fn;7]:1632
+	                                    SIGN	    3.217	    2.336	  0.019%	  1.510%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_18/transformers.activations.GELUActivation_activation_fn;5]:1629
+	                                     EXP	   25.383	   21.032	  0.173%	  1.682%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_17/transformers.activations.GELUActivation_activation_fn;7]:1551
+	                                    SIGN	    3.215	    2.191	  0.018%	  1.700%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_17/transformers.activations.GELUActivation_activation_fn;5]:1548
+	                                     EXP	   20.512	   19.605	  0.161%	  1.861%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_16/transformers.activations.GELUActivation_activation_fn;7]:1470
+	                                    SIGN	    2.227	    2.459	  0.020%	  1.881%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_16/transformers.activations.GELUActivation_activation_fn;5]:1467
+	                                     EXP	   18.796	   18.945	  0.155%	  2.036%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_15/transformers.activations.GELUActivation_activation_fn;7]:1389
+	                                    SIGN	    1.936	    1.774	  0.015%	  2.051%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_15/transformers.activations.GELUActivation_activation_fn;5]:1386
+	                                     EXP	   18.812	   19.115	  0.157%	  2.208%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_14/transformers.activations.GELUActivation_activation_fn;7]:1308
+	                                    SIGN	    1.795	    1.759	  0.014%	  2.222%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_14/transformers.activations.GELUActivation_activation_fn;5]:1305
+	                                     EXP	   38.614	   25.608	  0.210%	  2.432%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_13/transformers.activations.GELUActivation_activation_fn;7]:1227
+	                                    SIGN	   14.420	    6.493	  0.053%	  2.486%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_13/transformers.activations.GELUActivation_activation_fn;5]:1224
+	                                     EXP	   22.981	   20.478	  0.168%	  2.654%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_12/transformers.activations.GELUActivation_activation_fn;7]:1146
+	                                    SIGN	    4.330	    2.577	  0.021%	  2.675%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_12/transformers.activations.GELUActivation_activation_fn;5]:1143
+	                                     EXP	   19.343	   22.543	  0.185%	  2.860%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_11/transformers.activations.GELUActivation_activation_fn;7]:1065
+	                                    SIGN	    2.698	    2.381	  0.020%	  2.879%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_11/transformers.activations.GELUActivation_activation_fn;5]:1062
+	                                     EXP	   16.773	   20.716	  0.170%	  3.049%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_10/transformers.activations.GELUActivation_activation_fn;7]:984
+	                                    SIGN	    1.628	    2.068	  0.017%	  3.066%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_10/transformers.activations.GELUActivation_activation_fn;5]:981
+	                                     EXP	   17.035	   19.218	  0.158%	  3.224%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_9/transformers.activations.GELUActivation_activation_fn;7]:903
+	                                    SIGN	    1.601	    2.001	  0.016%	  3.240%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_9/transformers.activations.GELUActivation_activation_fn;5]:900
+	                                     EXP	   16.967	   21.263	  0.174%	  3.415%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_8/transformers.activations.GELUActivation_activation_fn;7]:822
+	                                    SIGN	    1.575	    2.142	  0.018%	  3.432%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_8/transformers.activations.GELUActivation_activation_fn;5]:819
+	                                     EXP	   17.485	   25.933	  0.213%	  3.645%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_7/transformers.activations.GELUActivation_activation_fn;7]:741
+	                                    SIGN	    1.638	    3.212	  0.026%	  3.671%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_7/transformers.activations.GELUActivation_activation_fn;5]:738
+	                                     EXP	   16.667	   19.204	  0.158%	  3.829%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_6/transformers.activations.GELUActivation_activation_fn;7]:660
+	                                    SIGN	    1.610	    1.938	  0.016%	  3.845%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_6/transformers.activations.GELUActivation_activation_fn;5]:657
+	                                     EXP	   16.997	   20.589	  0.169%	  4.014%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_5/transformers.activations.GELUActivation_activation_fn;7]:579
+	                                    SIGN	    1.566	    2.191	  0.018%	  4.032%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_5/transformers.activations.GELUActivation_activation_fn;5]:576
+	                                     EXP	   16.880	   19.524	  0.160%	  4.192%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_4/transformers.activations.GELUActivation_activation_fn;7]:498
+	                                    SIGN	    1.570	    2.221	  0.018%	  4.210%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_4/transformers.activations.GELUActivation_activation_fn;5]:495
+	                                     EXP	   16.436	   18.983	  0.156%	  4.366%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_3/transformers.activations.GELUActivation_activation_fn;7]:417
+	                                    SIGN	    1.534	    2.669	  0.022%	  4.388%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_3/transformers.activations.GELUActivation_activation_fn;5]:414
+	                                     EXP	   16.357	   21.083	  0.173%	  4.561%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_2/transformers.activations.GELUActivation_activation_fn;7]:336
+	                                    SIGN	    1.593	    2.651	  0.022%	  4.583%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_2/transformers.activations.GELUActivation_activation_fn;5]:333
+	                          Copy (NC, X32)	    0.066	    0.167	  0.003%	  4.585%	     0.000	        2	Delegate/Copy (NC, X32):0
+	                         Slice (ND, X32)	    0.057	    0.252	  0.004%	  4.589%	     0.000	        2	Delegate/Slice (ND, X32):1
+	                          Copy (NC, X32)	    0.060	    0.371	  0.006%	  4.595%	     0.000	        2	Delegate/Copy (NC, X32):2
+	                                    CAST	    0.002	    0.075	  0.001%	  4.596%	     0.000	        1	[__main__.LMAudioEncoder;35]:2
+	                                     ABS	    2.642	    3.837	  0.031%	  4.628%	     0.000	        1	[__main__.LMAudioEncoder;37]:4
+	                                     SUB	    0.097	    0.282	  0.002%	  4.630%	     0.000	        1	[__main__.LMAudioEncoder;38]:5
+	                                     ABS	    2.793	    3.566	  0.029%	  4.659%	     0.000	        1	[__main__.LMAudioEncoder;39]:6
+	                                     SUB	    0.096	    0.102	  0.001%	  4.660%	     0.000	        1	[__main__.LMAudioEncoder;40]:7
+	                                    LESS	    1.725	    2.089	  0.017%	  4.677%	     0.000	        1	[__main__.LMAudioEncoder;41]:8
+	                                     ADD	    0.086	    0.313	  0.003%	  4.680%	     0.000	        1	[__main__.LMAudioEncoder;42]:9
+	                                  SELECT	    0.292	    0.902	  0.007%	  4.687%	     0.000	        1	[__main__.LMAudioEncoder;43]:10
+	                                 RESHAPE	    0.000	    0.299	  0.002%	  4.690%	     0.000	        1	[__main__.LMAudioEncoder;44]:11
+	                               GATHER_ND	    2.562	    2.628	  0.022%	  4.711%	     0.000	        1	[__main__.LMAudioEncoder;46]:13
+	                           Sum (ND) Mean	    0.002	    0.020	  0.000%	  4.711%	     0.000	        1	Delegate/Sum (ND) Mean:0
+	                          Copy (NC, X32)	    0.338	    0.185	  0.002%	  4.713%	     0.000	        1	Delegate/Copy (NC, X32):1
+	           Convolution (NHWC, F32) IGEMM	   14.924	   23.709	  0.195%	  4.907%	     0.000	        1	Delegate/Convolution (NHWC, F32) IGEMM:2
+	                          Copy (NC, X32)	    0.000	    0.004	  0.000%	  4.907%	     0.000	        1	Delegate/Copy (NC, X32):3
+	           Transpose (ND, X32) Transpose	    0.378	    0.683	  0.006%	  4.913%	     0.000	        1	Delegate/Transpose (ND, X32) Transpose:4
+	                         Slice (ND, X32)	    0.084	    0.126	  0.001%	  4.914%	     0.000	        1	Delegate/Slice (ND, X32):5
+	                         Slice (ND, X32)	    0.084	    0.170	  0.001%	  4.915%	     0.000	        1	Delegate/Slice (ND, X32):6
+	                 Binary Elementwise (ND)	    0.073	    0.372	  0.006%	  4.921%	     0.000	        2	Delegate/Binary Elementwise (ND):7
+	                 Binary Elementwise (ND)	    0.056	    0.631	  0.016%	  4.937%	     0.000	        3	Delegate/Binary Elementwise (ND):8
+	                 Binary Elementwise (ND)	    0.063	    0.264	  0.058%	  4.995%	     0.000	       27	Delegate/Binary Elementwise (ND):9
+	           Transpose (ND, X32) Transpose	    0.134	    0.686	  0.011%	  5.007%	     0.000	        2	Delegate/Transpose (ND, X32) Transpose:10
+	          Fully Connected (NC, F32) GEMM	    0.583	    2.944	  0.024%	  5.031%	     0.000	        1	Delegate/Fully Connected (NC, F32) GEMM:11
+	                 Binary Elementwise (ND)	    0.015	    0.154	  0.004%	  5.035%	     0.000	        3	Delegate/Binary Elementwise (ND):12
+	           Transpose (ND, X32) Transpose	    0.057	    2.533	  0.021%	  5.055%	     0.000	        1	Delegate/Transpose (ND, X32) Transpose:13
+	                 Binary Elementwise (ND)	    0.000	    0.048	  0.011%	  5.066%	     0.000	       28	Delegate/Binary Elementwise (ND):14
+	                 Binary Elementwise (ND)	    0.000	    0.236	  0.008%	  5.074%	     0.000	        4	Delegate/Binary Elementwise (ND):15
+	                 Binary Elementwise (ND)	    0.000	    0.252	  0.058%	  5.132%	     0.000	       28	Delegate/Binary Elementwise (ND):16
+	                                     LOG	    0.781	    1.313	  0.011%	  5.143%	     0.000	        1	[__main__.LMAudioEncoder;58]:29
+	                                 GREATER	    0.002	    0.078	  0.001%	  5.143%	     0.000	        1	[__main__.LMAudioEncoder;68]:2084
+	                                    LESS	    0.001	    0.005	  0.000%	  5.143%	     0.000	        1	[__main__.LMAudioEncoder;69]:2085
+	                             LOGICAL_AND	    0.001	    0.086	  0.001%	  5.144%	     0.000	        1	[__main__.LMAudioEncoder;70]:2086
+	                                    CAST	    0.001	    0.001	  0.000%	  5.144%	     0.000	        1	[__main__.LMAudioEncoder;71]:2087
+	                                    LESS	    0.010	    0.307	  0.003%	  5.147%	     0.000	        1	[__main__.LMAudioEncoder;76]:2092
+	                                    CAST	    0.000	    0.005	  0.000%	  5.147%	     0.000	        1	[__main__.LMAudioEncoder;77]:2093
+	                           GREATER_EQUAL	    0.000	    0.001	  0.000%	  5.147%	     0.000	        1	[__main__.LMAudioEncoder;97]:2115
+	                                    CAST	    0.001	    0.001	  0.000%	  5.147%	     0.000	        1	[__main__.LMAudioEncoder;98]:2116
+	                 Binary Elementwise (ND)	    0.042	    2.080	  0.478%	  5.625%	     0.000	       28	Delegate/Binary Elementwise (ND):0
+	                 Binary Elementwise (ND)	    0.002	    1.122	  0.258%	  5.882%	     0.000	       28	Delegate/Binary Elementwise (ND):3
+	                 Binary Elementwise (ND)	    0.002	    1.935	  0.429%	  6.311%	     0.000	       27	Delegate/Binary Elementwise (ND):4
+	                           Sum (ND) Mean	    0.001	    0.093	  0.001%	  6.312%	     0.000	        1	Delegate/Sum (ND) Mean:5
+	                 Binary Elementwise (ND)	    0.001	    0.601	  0.128%	  6.440%	     0.000	       26	Delegate/Binary Elementwise (ND):6
+	                           Sum (ND) Mean	    0.000	    0.004	  0.000%	  6.440%	     0.000	        1	Delegate/Sum (ND) Mean:9
+	                 Binary Elementwise (ND)	    0.001	    0.575	  0.009%	  6.449%	     0.000	        2	Delegate/Binary Elementwise (ND):10
+	                  Unary Elementwise (NC)	    0.000	    0.000	  0.000%	  6.449%	     0.000	        1	Delegate/Unary Elementwise (NC):11
+	                 Binary Elementwise (ND)	    0.000	    0.053	  0.012%	  6.461%	     0.000	       27	Delegate/Binary Elementwise (ND):13
+	                           Sum (ND) Mean	    0.000	    0.003	  0.000%	  6.461%	     0.000	        1	Delegate/Sum (ND) Mean:14
+	                              REDUCE_MAX	    0.434	    0.561	  0.005%	  6.466%	     0.000	        1	[__main__.LMAudioEncoder;61]:32
+	                                    CAST	    0.002	    0.032	  0.000%	  6.466%	     0.000	        1	[__main__.LMAudioEncoder;85]:2102
+	                                    LESS	    0.003	    0.004	  0.000%	  6.466%	     0.000	        1	[__main__.LMAudioEncoder;86]:2103
+	                                     ADD	    0.002	    0.002	  0.000%	  6.466%	     0.000	        1	[__main__.LMAudioEncoder;87]:2104
+	                                  SELECT	    0.001	    0.010	  0.000%	  6.466%	     0.000	        1	[__main__.LMAudioEncoder;88]:2105
+	                                 RESHAPE	    0.001	    0.001	  0.000%	  6.466%	     0.000	        1	[__main__.LMAudioEncoder;89]:2106
+	                           GREATER_EQUAL	    0.002	    0.003	  0.000%	  6.466%	     0.000	        1	[__main__.LMAudioEncoder;90]:2107
+	                              LESS_EQUAL	    0.002	    0.002	  0.000%	  6.466%	     0.000	        1	[__main__.LMAudioEncoder;91]:2108
+	                             LOGICAL_AND	    0.000	    0.001	  0.000%	  6.466%	     0.000	        1	[__main__.LMAudioEncoder;92]:2109
+	                              REDUCE_ALL	    0.001	    0.007	  0.000%	  6.466%	     0.000	        1	[__main__.LMAudioEncoder;93]:2110
+	                                 RESHAPE	    0.000	    0.000	  0.000%	  6.466%	     0.000	        1	[__main__.LMAudioEncoder;95]:2112
+	                                    LESS	    0.002	    0.003	  0.000%	  6.466%	     0.000	        1	[__main__.LMAudioEncoder;102]:2120
+	                                 RESHAPE	    0.001	    0.001	  0.000%	  6.466%	     0.000	        1	[encode_mask_out_output]:2121
+	                 Binary Elementwise (ND)	    0.028	    1.138	  0.252%	  6.718%	     0.000	       27	Delegate/Binary Elementwise (ND):1
+	                 Binary Elementwise (ND)	    0.010	    2.043	  0.453%	  7.171%	     0.000	       27	Delegate/Binary Elementwise (ND):2
+	                          Copy (NC, X32)	    0.000	    0.008	  0.000%	  7.171%	     0.000	        1	Delegate/Copy (NC, X32):4
+	           Transpose (ND, X32) Transpose	    0.060	    0.281	  0.005%	  7.175%	     0.000	        2	Delegate/Transpose (ND, X32) Transpose:5
+	           Convolution (NHWC, F32) IGEMM	   10.076	   13.860	  0.114%	  7.289%	     0.000	        1	Delegate/Convolution (NHWC, F32) IGEMM:6
+	                          Copy (NC, X32)	    0.000	    0.008	  0.000%	  7.289%	     0.000	        1	Delegate/Copy (NC, X32):7
+	           Transpose (ND, X32) Transpose	    1.482	    2.942	  0.024%	  7.313%	     0.000	        1	Delegate/Transpose (ND, X32) Transpose:9
+	                 Binary Elementwise (ND)	    0.542	    0.066	  0.015%	  7.328%	     0.000	       27	Delegate/Binary Elementwise (ND):11
+	                  Unary Elementwise (NC)	    0.574	    0.055	  0.012%	  7.340%	     0.000	       26	Delegate/Unary Elementwise (NC):12
+	                 Binary Elementwise (ND)	    0.449	    0.375	  0.006%	  7.346%	     0.000	        2	Delegate/Binary Elementwise (ND):17
+	                 Binary Elementwise (ND)	    0.861	    0.295	  0.065%	  7.411%	     0.000	       27	Delegate/Binary Elementwise (ND):18
+	                 Binary Elementwise (ND)	    0.293	    0.292	  0.065%	  7.476%	     0.000	       27	Delegate/Binary Elementwise (ND):19
+	                 Binary Elementwise (ND)	    0.738	    0.248	  0.055%	  7.531%	     0.000	       27	Delegate/Binary Elementwise (ND):20
+	                 Binary Elementwise (ND)	    0.280	    0.346	  0.006%	  7.536%	     0.000	        2	Delegate/Binary Elementwise (ND):21
+	                 Binary Elementwise (ND)	    0.725	    0.481	  0.008%	  7.544%	     0.000	        2	Delegate/Binary Elementwise (ND):22
+	                 Binary Elementwise (ND)	    0.308	    0.270	  0.004%	  7.549%	     0.000	        2	Delegate/Binary Elementwise (ND):23
+	                 Binary Elementwise (ND)	    0.902	    0.396	  0.010%	  7.558%	     0.000	        3	Delegate/Binary Elementwise (ND):24
+	                 Binary Elementwise (ND)	    0.582	    0.478	  0.008%	  7.566%	     0.000	        2	Delegate/Binary Elementwise (ND):25
+	                 Binary Elementwise (ND)	    0.827	    0.624	  0.010%	  7.577%	     0.000	        2	Delegate/Binary Elementwise (ND):26
+	                                    SIGN	    0.799	    0.915	  0.008%	  7.584%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder;14]:59
+	                                     EXP	    8.453	    9.443	  0.077%	  7.662%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder;17]:62
+	                          Copy (NC, X32)	    0.000	    0.003	  0.000%	  7.662%	     0.000	        1	Delegate/Copy (NC, X32):5
+	           Transpose (ND, X32) Transpose	    1.059	    1.136	  0.009%	  7.671%	     0.000	        1	Delegate/Transpose (ND, X32) Transpose:6
+	           Convolution (NHWC, F32) IGEMM	   66.637	  131.248	  1.077%	  8.748%	     0.000	        1	Delegate/Convolution (NHWC, F32) IGEMM:7
+	                          Copy (NC, X32)	    0.000	    0.040	  0.009%	  8.756%	     0.000	       26	Delegate/Copy (NC, X32):8
+	                  Unary Elementwise (NC)	    0.349	    0.315	  0.003%	  8.759%	     0.000	        1	Delegate/Unary Elementwise (NC):13
+	                                     EXP	   15.827	   18.207	  0.149%	  8.908%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_1/transformers.activations.GELUActivation_activation_fn;7]:255
+	                                    SIGN	    1.576	    2.567	  0.021%	  8.929%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_1/transformers.activations.GELUActivation_activation_fn;5]:252
+	                 Binary Elementwise (ND)	    0.582	    0.510	  0.004%	  8.933%	     0.000	        1	Delegate/Binary Elementwise (ND):27
+	                                    SIGN	    0.755	    0.893	  0.007%	  8.941%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder;35]:91
+	                                     EXP	    6.272	    6.564	  0.054%	  8.995%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder;38]:94
+	                          Mean (ND) Mean	    0.137	    0.279	  0.057%	  9.052%	     0.000	       25	Delegate/Mean (ND) Mean:7
+	                          Mean (ND) Mean	    0.120	    0.167	  0.034%	  9.086%	     0.000	       25	Delegate/Mean (ND) Mean:10
+	                          Copy (NC, X32)	    0.001	    0.041	  0.008%	  9.094%	     0.000	       25	Delegate/Copy (NC, X32):15
+	                          Copy (NC, X32)	    0.000	    0.008	  0.002%	  9.096%	     0.000	       25	Delegate/Copy (NC, X32):17
+	          Fully Connected (NC, F32) GEMM	   19.606	   27.010	  5.318%	 14.414%	     0.000	       24	Delegate/Fully Connected (NC, F32) GEMM:21
+	                          Copy (NC, X32)	    0.000	    0.017	  0.003%	 14.418%	     0.000	       24	Delegate/Copy (NC, X32):22
+	           Transpose (ND, X32) Transpose	    0.276	    0.455	  0.089%	 14.507%	     0.000	       24	Delegate/Transpose (ND, X32) Transpose:23
+	          Fully Connected (NC, F32) GEMM	   21.114	   26.801	  5.277%	 19.784%	     0.000	       24	Delegate/Fully Connected (NC, F32) GEMM:24
+	                          Copy (NC, X32)	    0.000	    0.015	  0.003%	 19.787%	     0.000	       24	Delegate/Copy (NC, X32):25
+	          Fully Connected (NC, F32) GEMM	   21.140	   27.988	  5.511%	 25.298%	     0.000	       24	Delegate/Fully Connected (NC, F32) GEMM:26
+	                          Copy (NC, X32)	    0.000	    0.014	  0.003%	 25.301%	     0.000	       25	Delegate/Copy (NC, X32):27
+	           Transpose (ND, X32) Transpose	    0.261	    0.466	  0.092%	 25.393%	     0.000	       24	Delegate/Transpose (ND, X32) Transpose:28
+	           Transpose (ND, X32) Transpose	    0.958	    1.148	  0.226%	 25.619%	     0.000	       24	Delegate/Transpose (ND, X32) Transpose:29
+	                          Copy (NC, X32)	    0.000	    0.017	  0.003%	 25.622%	     0.000	       24	Delegate/Copy (NC, X32):30
+	                          Copy (NC, X32)	    0.000	    0.009	  0.002%	 25.624%	     0.000	       24	Delegate/Copy (NC, X32):31
+	    Batch Matrix Multiply (NC, F32) GEMM	   33.504	   38.642	  7.609%	 33.232%	     0.000	       24	Delegate/Batch Matrix Multiply (NC, F32) GEMM:32
+	                          Copy (NC, X32)	    0.000	    0.023	  0.004%	 33.237%	     0.000	       24	Delegate/Copy (NC, X32):33
+	                       Softmax (NC, F32)	   13.185	   15.494	  3.051%	 36.287%	     0.000	       24	Delegate/Softmax (NC, F32):34
+	                          Copy (NC, X32)	    0.000	    0.652	  0.128%	 36.416%	     0.000	       24	Delegate/Copy (NC, X32):35
+	                          Copy (NC, X32)	    0.000	    0.186	  0.038%	 36.454%	     0.000	       25	Delegate/Copy (NC, X32):36
+	    Batch Matrix Multiply (NC, F32) GEMM	   31.630	   37.949	  7.472%	 43.926%	     0.000	       24	Delegate/Batch Matrix Multiply (NC, F32) GEMM:37
+	                          Copy (NC, X32)	    0.000	    0.022	  0.004%	 43.931%	     0.000	       24	Delegate/Copy (NC, X32):38
+	           Transpose (ND, X32) Transpose	    0.264	    0.360	  0.071%	 44.002%	     0.000	       24	Delegate/Transpose (ND, X32) Transpose:39
+	                          Copy (NC, X32)	    0.000	    0.013	  0.003%	 44.004%	     0.000	       25	Delegate/Copy (NC, X32):40
+	          Fully Connected (NC, F32) GEMM	   21.970	   26.269	  5.172%	 49.177%	     0.000	       24	Delegate/Fully Connected (NC, F32) GEMM:41
+	                 Binary Elementwise (ND)	    0.500	    1.309	  0.258%	 49.434%	     0.000	       24	Delegate/Binary Elementwise (ND):42
+	                          Mean (ND) Mean	    0.161	    0.225	  0.044%	 49.479%	     0.000	       24	Delegate/Mean (ND) Mean:43
+	                          Copy (NC, X32)	    0.001	    0.040	  0.008%	 49.487%	     0.000	       24	Delegate/Copy (NC, X32):44
+	                 Binary Elementwise (ND)	    0.144	    0.228	  0.045%	 49.531%	     0.000	       24	Delegate/Binary Elementwise (ND):45
+	                          Mean (ND) Mean	    0.110	    0.189	  0.037%	 49.569%	     0.000	       24	Delegate/Mean (ND) Mean:46
+	                 Binary Elementwise (ND)	    0.005	    0.067	  0.013%	 49.582%	     0.000	       24	Delegate/Binary Elementwise (ND):47
+	                  Unary Elementwise (NC)	    0.002	    0.029	  0.006%	 49.587%	     0.000	       24	Delegate/Unary Elementwise (NC):48
+	                 Binary Elementwise (ND)	    0.001	    0.032	  0.006%	 49.594%	     0.000	       24	Delegate/Binary Elementwise (ND):49
+	                 Binary Elementwise (ND)	    0.002	    0.022	  0.004%	 49.598%	     0.000	       24	Delegate/Binary Elementwise (ND):50
+	                          Copy (NC, X32)	    0.001	    0.044	  0.009%	 49.607%	     0.000	       24	Delegate/Copy (NC, X32):51
+	                 Binary Elementwise (ND)	    0.207	    0.302	  0.059%	 49.666%	     0.000	       24	Delegate/Binary Elementwise (ND):52
+	                          Copy (NC, X32)	    0.000	    0.010	  0.002%	 49.668%	     0.000	       24	Delegate/Copy (NC, X32):53
+	                 Binary Elementwise (ND)	    0.138	    0.175	  0.034%	 49.703%	     0.000	       24	Delegate/Binary Elementwise (ND):54
+	          Fully Connected (NC, F32) GEMM	   84.744	  108.409	 21.346%	 71.048%	     0.000	       24	Delegate/Fully Connected (NC, F32) GEMM:55
+	                 Binary Elementwise (ND)	    2.009	    1.694	  0.334%	 71.382%	     0.000	       24	Delegate/Binary Elementwise (ND):56
+	                 Binary Elementwise (ND)	    1.666	    1.707	  0.336%	 71.718%	     0.000	       24	Delegate/Binary Elementwise (ND):57
+	                  Unary Elementwise (NC)	    1.149	    1.696	  0.334%	 72.052%	     0.000	       24	Delegate/Unary Elementwise (NC):58
+	                 Binary Elementwise (ND)	    1.208	    1.546	  0.304%	 72.356%	     0.000	       24	Delegate/Binary Elementwise (ND):59
+	                 Binary Elementwise (ND)	    1.016	    1.334	  0.263%	 72.619%	     0.000	       24	Delegate/Binary Elementwise (ND):60
+	                 Binary Elementwise (ND)	    1.716	    2.044	  0.403%	 73.021%	     0.000	       24	Delegate/Binary Elementwise (ND):61
+	                 Binary Elementwise (ND)	    1.116	    1.369	  0.270%	 73.291%	     0.000	       24	Delegate/Binary Elementwise (ND):62
+	                 Binary Elementwise (ND)	    1.007	    1.246	  0.245%	 73.536%	     0.000	       24	Delegate/Binary Elementwise (ND):63
+	                 Binary Elementwise (ND)	    1.993	    2.179	  0.429%	 73.965%	     0.000	       24	Delegate/Binary Elementwise (ND):64
+	                 Binary Elementwise (ND)	    1.130	    1.341	  0.264%	 74.229%	     0.000	       24	Delegate/Binary Elementwise (ND):65
+	                 Binary Elementwise (ND)	    1.991	    2.171	  0.427%	 74.657%	     0.000	       24	Delegate/Binary Elementwise (ND):66
+	                 Binary Elementwise (ND)	    1.119	    1.335	  0.263%	 74.919%	     0.000	       24	Delegate/Binary Elementwise (ND):67
+	                 Binary Elementwise (ND)	    1.999	    2.252	  0.443%	 75.363%	     0.000	       24	Delegate/Binary Elementwise (ND):68
+	                 Binary Elementwise (ND)	    1.134	    1.386	  0.273%	 75.636%	     0.000	       24	Delegate/Binary Elementwise (ND):69
+	                 Binary Elementwise (ND)	    2.038	    2.182	  0.430%	 76.065%	     0.000	       24	Delegate/Binary Elementwise (ND):70
+	                 Binary Elementwise (ND)	    1.132	    1.378	  0.271%	 76.337%	     0.000	       24	Delegate/Binary Elementwise (ND):71
+	                 Binary Elementwise (ND)	    1.746	    1.999	  0.394%	 76.730%	     0.000	       24	Delegate/Binary Elementwise (ND):72
+	                                    SIGN	    1.573	    2.227	  0.018%	 76.749%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_0/transformers.activations.GELUActivation_activation_fn;14]:171
+	                                     EXP	   16.918	   18.741	  0.154%	 76.902%	     0.000	        1	[__main__.LMAudioEncoder/moss_td.common.MossAudioEncoder_enc/transformers.models.whisper.modeling_whisper.WhisperEncoder_encoder/transformers.models.whisper.modeling_whisper.WhisperEncoderLayer_0/transformers.activations.GELUActivation_activation_fn;17]:174
+	          Fully Connected (NC, F32) GEMM	   91.741	  117.306	 23.098%	100.000%	     0.000	       24	Delegate/Fully Connected (NC, F32) GEMM:5
+
+============================== Top by Computation Time ==============================
+	                             [node type]	  [first]	 [avg ms]	     [%]	  [cdf%]	  [mem KB]	[times called]	[Name]
+	           Convolution (NHWC, F32) IGEMM	   66.637	  131.248	  1.077%	  1.077%	     0.000	        1	Delegate/Convolution (NHWC, F32) IGEMM:7
+	          Fully Connected (NC, F32) GEMM	   91.741	  117.306	 23.098%	 24.174%	     0.000	       24	Delegate/Fully Connected (NC, F32) GEMM:5
+	          Fully Connected (NC, F32) GEMM	   84.744	  108.409	 21.346%	 45.520%	     0.000	       24	Delegate/Fully Connected (NC, F32) GEMM:55
+	    Batch Matrix Multiply (NC, F32) GEMM	   33.504	   38.642	  7.609%	 53.129%	     0.000	       24	Delegate/Batch Matrix Multiply (NC, F32) GEMM:32
+	    Batch Matrix Multiply (NC, F32) GEMM	   31.630	   37.949	  7.472%	 60.601%	     0.000	       24	Delegate/Batch Matrix Multiply (NC, F32) GEMM:37
+	          Fully Connected (NC, F32) GEMM	   29.288	   35.740	  0.293%	 60.894%	     0.000	        1	Delegate/Fully Connected (NC, F32) GEMM:22
+	          Fully Connected (NC, F32) GEMM	   21.140	   27.988	  5.511%	 66.405%	     0.000	       24	Delegate/Fully Connected (NC, F32) GEMM:26
+	          Fully Connected (NC, F32) GEMM	   19.606	   27.010	  5.318%	 71.723%	     0.000	       24	Delegate/Fully Connected (NC, F32) GEMM:21
+	          Fully Connected (NC, F32) GEMM	   21.114	   26.801	  5.277%	 77.000%	     0.000	       24	Delegate/Fully Connected (NC, F32) GEMM:24
+	          Fully Connected (NC, F32) GEMM	   21.970	   26.269	  5.172%	 82.173%	     0.000	       24	Delegate/Fully Connected (NC, F32) GEMM:41
+
+Number of nodes executed: 215
+============================== Summary by node type ==============================
+	                             [Node type]	  [count]	  [avg ms]	    [avg %]	    [cdf %]	  [mem KB]	[times called]
+	          Fully Connected (NC, F32) GEMM	        9	  8059.652	    66.123%	    66.123%	     0.000	      147
+	    Batch Matrix Multiply (NC, F32) GEMM	        2	  1838.187	    15.081%	    81.204%	     0.000	       48
+	                 Binary Elementwise (ND)	       58	  1001.629	     8.218%	    89.422%	     0.000	      971
+	                                     EXP	       26	   503.011	     4.127%	    93.548%	     0.000	       26
+	                       Softmax (NC, F32)	        1	   371.858	     3.051%	    96.599%	     0.000	       24
+	           Convolution (NHWC, F32) IGEMM	        3	   168.816	     1.385%	    97.984%	     0.000	        3
+	           Transpose (ND, X32) Transpose	       10	    67.519	     0.554%	    98.538%	     0.000	      104
+	                                    SIGN	       26	    60.191	     0.494%	    99.032%	     0.000	       26
+	                  Unary Elementwise (NC)	        7	    43.593	     0.358%	    99.390%	     0.000	       78
+	                          Copy (NC, X32)	       26	    33.762	     0.277%	    99.667%	     0.000	      403
+	                          Mean (ND) Mean	        6	    21.420	     0.176%	    99.842%	     0.000	      100
+	                                     ABS	        2	     7.403	     0.061%	    99.903%	     0.000	        2
+	                               GATHER_ND	        2	     3.572	     0.029%	    99.932%	     0.000	        2
+	                                    LESS	        5	     2.406	     0.020%	    99.952%	     0.000	        5
+	                                     LOG	        1	     1.312	     0.011%	    99.963%	     0.000	        1
+	                                  SELECT	        2	     0.911	     0.007%	    99.970%	     0.000	        2
+	                               SELECT_V2	        1	     0.858	     0.007%	    99.977%	     0.000	        1
+	                         Slice (ND, X32)	        3	     0.797	     0.007%	    99.984%	     0.000	        4
+	                              REDUCE_MAX	        1	     0.561	     0.005%	    99.988%	     0.000	        1
+	                                     SUB	        2	     0.384	     0.003%	    99.992%	     0.000	        2
+	                                     ADD	        2	     0.315	     0.003%	    99.994%	     0.000	        2
+	                                 RESHAPE	        4	     0.301	     0.002%	    99.997%	     0.000	        4
+	                           Sum (ND) Mean	        4	     0.119	     0.001%	    99.998%	     0.000	        4
+	                                    CAST	        5	     0.112	     0.001%	    99.999%	     0.000	        5
+	                             LOGICAL_AND	        2	     0.086	     0.001%	    99.999%	     0.000	        2
+	                                 GREATER	        1	     0.077	     0.001%	   100.000%	     0.000	        1
+	                              REDUCE_ALL	        1	     0.007	     0.000%	   100.000%	     0.000	        1
+	                           GREATER_EQUAL	        2	     0.004	     0.000%	   100.000%	     0.000	        2
+	                              LESS_EQUAL	        1	     0.002	     0.000%	   100.000%	     0.000	        1
+
+Timings (microseconds): count=3 first=10648772 curr=12903037 min=10648772 max=13014981 avg=1.21889e+07 std=1090014
+Memory (bytes): count=0
+215 nodes observed
+
+
+

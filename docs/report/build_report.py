@@ -418,7 +418,7 @@ before/after on the phone.</p>
 meetings). The same tokens greedily cost about 506 ms. <code>verify_8</code> is now the floor at about 1.35× one greedy step for 8 rows.</div>
 {case("2.2 The first drafter port made decoding slower",
       "Speculative decode took 77.7 s on the 90 s clip, slower than greedy. Each draft call took 680 ms in the engine (213 ms isolated).",
-      "Op profile: ~180 of 213 ms went to Copy, Transpose and Broadcast. Attention repeat-interleaved the 2,048-slot cache from 8 to 16 heads and concatenated it with the block, in every layer.",
+      "Op profile: 108 of 213 ms (51%) went to Copy, Transpose and Broadcast, ops that only move data. Attention repeat-interleaved the 2,048-slot cache from 8 to 16 heads and concatenated it with the block, in every layer.",
       "Head-major (pre-transposed) cache, the 2 query heads per KV head folded into rows (GQA folding), context and block scored separately, and only the scores concatenated.",
       "Draft call 213 → 23.6 ms (9×). Spec decode 77.7 → 19.8 s: a regression turned into a 2.1× speed-up.",
       "docs/decision_log.md D12")}
