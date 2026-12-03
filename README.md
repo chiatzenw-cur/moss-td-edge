@@ -36,7 +36,7 @@ bash scripts/run_host_baseline.sh $S/golden_zh_5min.wav zh5min
 | --- | --- | --- |
 | Accuracy vs Google's Gallery audio models (FLEURS, 100 clips/lang, same phone + stock LiteRT-LM) | zh CER **4.9%** vs 15.0% (Gemma-4-E4B) / 31.4% (Gemma-3n-E2B); en WER **7.2%** vs 10.0% / 10.1% | [docs/asr_head_to_head.md](docs/asr_head_to_head.md) |
 | Memory / size in the stock runtime | **1.46 GB** peak, 1.1 GB file (Gemma: 2.8-2.9 GB, 3.7 GB) | same |
-| Whole meetings vs human labels, Mandarin far-field (AISHELL-4, 4 meetings, 154 min) | DER **10.4%** (best 5.5%), cpCER 25.7% | [docs/diarization_results.md](docs/diarization_results.md) |
+| Whole meetings vs human labels, Mandarin far-field (AISHELL-4, 4 meetings, 154 min) | DER **10.7%** (best 5.5%), cpCER 26.3% | [docs/diarization_results.md](docs/diarization_results.md) |
 | Whole meetings vs human labels, English (AMI, 4 meetings, 92 min) | DER 22.8%, cpWER 22.2% | same |
 | Speculative decoding (DFlash2), lossless | decode 8.8 -> **18.6 tok/s**, token-identical | [docs/spec_decode_results.md](docs/spec_decode_results.md) |
 | 90 s, 3-speaker clip, end to end | RTF **0.38** (34 s) | same |

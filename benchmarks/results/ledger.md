@@ -56,6 +56,8 @@ Normalized scores (numerals, glosses, Whisper EN normalizer; raw in the doc). Ge
 | 2026-12-03 | AMI en | found: windows that stop mid-segment | 7 of 26 windows in EN2002a, 5.5% of audio untranscribed; cause: output hits the 2,048-token decoder context | `diar_analyze.py` | `s23/diar/ami_analysis.txt` |
 | 2026-12-03 | **Fix: resume window at last closed timestamp** | EN2002a untranscribed / DER / cpWER / RTF | 117 s / 32.4% / 29.5% / 0.81 -> **0 s / 28.2% / 25.8% / 0.84** | engine rerun, same phone | `s23/diar/resume/` |
 | 2026-12-03 | Fix: resume (pooled AMI, 4 meetings) | DER / cpWER / WER ignoring speakers | 24.8% / 24.2% / 23.2% -> **22.8% / 22.2% / 21.2%** | EN2002a rerun, others unchanged | `docs/diarization_results.md` |
+| 2026-12-03 | Fix: resume, AISHELL-4 large room | untranscribed / CER / DER / confusion | 35 s / 22.4% / 19.1% / 10.1% -> **0 s / 21.6%** / 20.3% / 12.0% (linking noise from shifted windows) | engine rerun | `s23/diar/resume/` |
+| 2026-12-03 | Fix: resume (pooled AISHELL-4) | DER / cpCER / CER | 10.4% / 25.7% / 14.5% -> 10.7% / 26.3% / 14.3% | L rerun, others unchanged | `docs/diarization_results.md` |
 | 2026-12-03 | Attempted: speaker-linking retune (30+ settings, offline replay) | large-room confusion; oracle-linking bound | no setting helps without hurting others (kept); oracle 10.1% -> 2.6% = embedding-limited | `relink.py` | `docs/diarization_results.md` |
 | 2026-12-03 | AISHELL-4 zh far-field, 4 meetings, 154 min | DER | **10.4%** (small/medium rooms 5.5-9.2%; large room 19.1%) | same | `docs/diarization_results.md` |
 | 2026-12-03 | AISHELL-4 zh | cpCER / CER ignoring speakers | **25.7% / 14.5%** (best meeting 9.9% / 6.9%) | same | `s23/diar/summary.jsonl` |

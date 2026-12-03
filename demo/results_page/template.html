@@ -65,7 +65,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 </div>
 <div class="nums">
 <div class="num"><b>4.9%</b><span>Mandarin character error on FLEURS (Gemma-4-E4B in Google's Gallery: 15.0%)</span></div>
-<div class="num"><b>10.4%</b><span>diarization error over 2.5 h of far-field Mandarin meetings, single mic</span></div>
+<div class="num"><b>10.7%</b><span>diarization error over 2.5 h of far-field Mandarin meetings, single mic</span></div>
 <div class="num"><b>2.1×</b><span>faster decoding from speculative decoding, output token-identical</span></div>
 <div class="num"><b>1.46 GB</b><span>peak RAM in Google's stock LiteRT-LM runtime (Gemma: 2.8-2.9 GB)</span></div>
 </div>
@@ -104,7 +104,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 <div>
 <h2>Where it still falls short</h2>
 <p><b>Overlapping talk.</b> The model writes one speaker at a time. In the most informal English meeting, 27% of the speech overlaps, and that is most of its 28% DER.</p>
-<p><b>Large, echoey rooms.</b> In the large-room meeting the voice embeddings blur: six people became eleven labels and confusion is 10%. With perfect cross-window linking it would be 2.6%, so the transcription itself is fine and the speaker embedding is the bottleneck. Retuning the clustering did not close the gap; it needs a better embedding.</p>
+<p><b>Large, echoey rooms.</b> In the large-room meeting the voice embeddings blur: six people became eleven labels and confusion is 10-12%, depending on where the windows fall. With perfect cross-window linking it would be 2.6%, so the transcription itself is fine and the speaker embedding is the bottleneck. Retuning the clustering did not close the gap; it needs a better embedding.</p>
 <p><b>Dense dialogue (fixed).</b> Fast back-and-forth produced more timestamp and speaker tokens than the decoder's 2,048-token context holds, and the rest of the window went unwritten. __RESUME_NOTE__</p>
 </div>
 </div>

@@ -1,1 +1,2 @@
 {"set": "ami", "meeting": "EN2002a", "system": "moss-td-edge+resume", "minutes": 35.7, "ref_speakers": 4, "hyp_speakers": 5, "DER": 28.23, "missed": 26.83, "false_alarm": 0.36, "confusion": 1.04, "cpWER": 25.76, "WER_no_speakers": 26.77, "ref_units": 7839}
+{"set": "aishell4", "meeting": "L_R003S01C02", "system": "moss-td-edge+resume", "minutes": 39.4, "ref_speakers": 6, "hyp_speakers": 11, "DER": 20.3, "missed": 5.32, "false_alarm": 2.99, "confusion": 11.99, "cpCER": 46.1, "CER_no_speakers": 21.63, "ref_units": 8663}

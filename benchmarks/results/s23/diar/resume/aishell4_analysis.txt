@@ -1,0 +1,3 @@
+aishell4 L_R003S01C02: speech 35.2 min, overlapped 9.0%
+  speech with no hypothesis: 139 s (6.6%) = single-speaker 136 s + overlapped 3 s; 455 pieces, 0 s in gaps >= 3 s
+  windows stopped mid-segment: 0, audio left untranscribed 0 s (0.0% of meeting)

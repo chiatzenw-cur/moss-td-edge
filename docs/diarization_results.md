@@ -8,7 +8,7 @@ a speaker and timestamps. This page scores that output against **human labels** 
 | set | audio | DER | cpWER / cpCER | WER / CER ignoring speakers | speed | RAM |
 | --- | --- | --- | --- | --- | --- | --- |
 | AMI (English, headset mix) | 92 min | 22.8% | 22.2% | 21.2% | 0.54-0.84× real time | ~2.1 GB |
-| AISHELL-4 (Mandarin, far-field) | 154 min | 10.4% | 25.7% | 14.5% | 0.59-0.77× real time | ~2.1 GB |
+| AISHELL-4 (Mandarin, far-field) | 154 min | 10.7% | 26.3% | 14.3% | 0.59-0.80× real time | ~2.1 GB |
 
 On English, the DER is mostly missed speech: tight segment edges and overlapped talk. Who-said-what is reliable.
 The English numbers include the resume fix below (EN2002a: DER 32.4% -> 28.2%; pooled 24.8% -> 22.8%). On Mandarin, the DER is low, and the error that remains is speaker confusion in the large room.
@@ -75,8 +75,10 @@ How to read it:
 | S_R003S01C01 (small) | 37.0 | 5 / 6 | 9.2% | 1.6% | 1.2% | 6.3% | 25.6% | 12.5% | 0.68 | 2.17 GB |
 | S_R004S01C01 (small) | 39.1 | 5 / 5 | 5.5% | 4.0% | 0.1% | 1.4% | 9.9% | 6.9% | 0.59 | 2.14 GB |
 | M_R003S01C01 (medium) | 38.0 | 6 / 7 | 7.7% | 3.6% | 0.3% | 3.8% | 22.7% | 16.0% | 0.70 | 2.12 GB |
-| L_R003S01C02 (large) | 39.4 | 6 / 11 | 19.1% | 5.9% | 3.1% | 10.1% | 43.7% | 22.4% | 0.77 | 2.11 GB |
-| **pooled** | 153.5 | | **10.4%** | | | | **25.7%** | 14.5% | 0.59-0.77 | ~2.1 GB |
+| L_R003S01C02 (large), before the fix | 39.4 | 6 / 11 | 19.1% | 5.9% | 3.1% | 10.1% | 43.7% | 22.4% | 0.77 | 2.11 GB |
+| L_R003S01C02 (large), with resume | 39.4 | 6 / 11 | 20.3% | 5.3% | 3.0% | 12.0% | 46.1% | 21.6% | 0.80 | 2.12 GB |
+| **pooled** (with resume) | 153.5 | | **10.7%** | | | | **26.3%** | 14.3% | 0.59-0.80 | ~2.1 GB |
+| pooled, before the fix | 153.5 | | 10.4% | | | | 25.7% | 14.5% | 0.59-0.77 | ~2.1 GB |
 
 How to read it:
 - **Low DER even from a single far-field mic**: 5.5-9.2% in the small and medium rooms. These meetings have little
@@ -113,7 +115,19 @@ at least 10 s) prevents loops; `--no-resume 1` restores the old behaviour.
 | WER ignoring speakers | 30.6% | **26.8%** |
 | speed | 0.81× real time | 0.84× real time |
 
-Log: `benchmarks/results/s23/diar/resume/`. The other AMI meetings had 0-1 early stops (≤ 3 s) and were not rerun.
+| L_R003S01C02 (large room, Mandarin) | before | with resume |
+| --- | --- | --- |
+| windows / resumed | 29 / 0 | 30 / 6 |
+| audio left untranscribed | 35 s | **0 s** |
+| CER ignoring speakers | 22.4% | **21.6%** |
+| missed speech | 5.9% | 5.3% |
+| speaker confusion | 10.1% | 12.0% |
+| DER / cpCER | 19.1% / 43.7% | 20.3% / 46.1% |
+
+On the large-room meeting, more of the transcript was recovered, but speaker confusion went up. The shifted
+windows produced different speaker units, and linking in this room is unstable (see the next section). This is
+embedding noise, not lost content, so resume stays on. Logs: `benchmarks/results/s23/diar/resume/`. The other
+meetings had 0-2 early stops (≤ 12 s) and were not rerun; their rows are from the engine before the fix.
 
 ## Attempted: better speaker linking (no change shipped)
 
