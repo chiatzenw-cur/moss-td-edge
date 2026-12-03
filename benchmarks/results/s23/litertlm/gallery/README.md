@@ -29,6 +29,22 @@ in this audio.": identical output, TTFT 8.5 s, prefill 155.9 tok/s, decode 21.9 
 the text item, so the output did not change.) Files: `moss_v2_meeting_result.png`, `moss_v2_meeting.mp4` (repo size),
 `docs/media/moss_v2_gallery_meeting.mp4` (720 px, for sharing).
 
+## English clip (README image)
+
+`meeting_en_3spk_30s.wav`: AMI Meeting Corpus IS1009a, headset mix, 57.5-87.0 s (29.5 s; AMI is CC BY 4.0, Carletta et
+al., 2005). Same settings and prompt as above, fresh chat: TTFT 8.1 s, prefill 178.2 tok/s, decode 22.0 tok/s,
+454 / 222 tokens, RAM 1.59 GB. Three speakers separated:
+
+```
+[0.12][S01] Uh, I think the first thing we do is introduce ourselves.[3.42][3.99][S02] Yeah, that's a good plan.[4.99]
+[4.45][S01] And uh, misname and what your function is. So maybe we start with you.[9.83][9.86][S03] Yeah, my name is
+Franzena and I'm a user interface. My role is uh, the main responsibility is user interface.[18.58][18.59][S02] Mm hmm.[19.05]
+[19.06][S03] And my role is to design a a television remote control.[23.41][23.48][S01] Mm hmm. Okay.[24.72]
+[25.84][S02] And I'm a marketing person. I wanna figure.[28.68]
+```
+
+The last line is cut where the clip ends. Files: `docs/media/moss_v2_gallery_meeting_en.jpg`, `.mp4`.
+
 ## Gemma-4-E4B-it (Gallery download, Gallery defaults: GPU)
 
 - Selecting it shows Gallery's "Memory Warning" dialog.

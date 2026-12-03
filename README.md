@@ -14,10 +14,11 @@ It ships two ways:
   [AI Edge Gallery](https://github.com/google-ai-edge/gallery) app, with no custom code (clips up to 30 s).
 
 <p align="center">
-  <img src="docs/media/moss_v2_gallery_meeting.png" width="340" alt="MOSS-TD Edge v2 in the AI Edge Gallery app, five speakers separated with timestamps">
+  <img src="docs/media/moss_v2_gallery_meeting_en.jpg" width="340" alt="MOSS-TD Edge v2 in the AI Edge Gallery app: a 3-speaker English meeting clip transcribed with speaker labels and timestamps">
 </p>
-<p align="center"><sub>The stock AI Edge Gallery app on the S23+. A 26 s meeting clip of five people introducing themselves:
-every speaker separated, 1.5-1.7 GB of RAM. <a href="docs/media/moss_v2_gallery_meeting.mp4">Screen recording (26 s)</a>.</sub></p>
+<p align="center"><sub>The stock AI Edge Gallery app on the S23+, CPU only. A 29.5 s clip from the AMI meeting corpus (IS1009a, 0:57-1:27):
+three people agree to introduce themselves, then give their names and roles. Three speakers separated, 1.59 GB of RAM,
+first token in 8.1 s. <a href="docs/media/moss_v2_gallery_meeting_en.mp4">Screen recording (30 s)</a>.</sub></p>
 
 **Technical report (PDF):** [MOSS-TD-Edge_report.pdf](docs/report/MOSS-TD-Edge_report.pdf). It covers the
 optimization log, accuracy, negative results and the full metrics ledger.
@@ -148,6 +149,6 @@ Apache-2.0 (see [LICENSE](LICENSE)).
   speculators).
 - Runtime: Google LiteRT and LiteRT-LM (Apache-2.0). Speaker embedding: WeSpeaker ResNet34.
 - Evaluation data is downloaded by the scripts, not redistributed: FLEURS (CC BY 4.0), AMI Meeting Corpus (CC BY 4.0),
-  AISHELL-4 (CC BY-SA 4.0). One 26 s AISHELL-4 cut is included as test evidence in
-  `benchmarks/results/s23/litertlm/gallery/` under CC BY-SA 4.0.
+  AISHELL-4 (CC BY-SA 4.0). Two short cuts are included as test evidence in
+  `benchmarks/results/s23/litertlm/gallery/`: 26 s of AISHELL-4 (CC BY-SA 4.0) and 29.5 s of AMI IS1009a (CC BY 4.0).
 - Gemma models were used only as benchmark comparisons.
