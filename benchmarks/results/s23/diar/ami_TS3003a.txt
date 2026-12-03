@@ -1,0 +1,346 @@
+[  13.31 -   14.83] S01   Uh, morning.
+[  15.28 -   15.81] S02   Morning.
+[  16.35 -   16.74] S03   Morning.
+[  16.65 -   18.91] S01   I see you all find your places.
+[  19.52 -   21.63] S01   So everybody's sitting on the right place, yeah?
+[  23.28 -   24.01] S01   I guess so.
+[  26.22 -   26.75] S01   So.
+[  32.56 -   33.12] S01   Let's see.
+[  35.94 -   37.51] S01   First I'll introduce myself.
+[  38.04 -   41.11] S01   I don't know if everybody knows me, so I'm Bart.
+[  41.58 -   41.95] S01   Hello?
+[  42.67 -   42.96] S01   Hello?
+[  43.73 -   44.66] S01   Bart, hello?
+[  45.29 -   45.78] S02   Yoast.
+[  45.84 -   46.17] S01   Bart.
+[  46.96 -   47.48] S01   Welcome.
+[  48.02 -   48.45] S02   Thank you.
+[  50.04 -   52.11] S01   Uh, let's see.
+[  54.02 -   57.98] S01   Uh, let's start off, um, with a little presentation.
+[  65.53 -   67.88] S01   Uh, first I'll tell you a little bit about the setting.
+[  68.28 -   72.65] S01   You can see the few cameras here, they'll record, uh, our actions.
+[  73.24 -   76.91] S01   And you all have wires and microphones, they will record your voice.
+[  77.91 -   79.86] S01   Uh, there are also some microphones there.
+[  80.65 -   87.31] S01   But, um, you don't have to pay a lot of attention on those, because it will, uh, disappear when you
+[  88.53 -   89.66] S01   don't intend to it.
+[  90.08 -   93.42] S01   So, this is our project documents folder.
+[  94.18 -   97.68] S01   There are some notes in it already, I see, some documents.
+[  99.13 -  101.41] S01   Uh, I'll start with the presentation kickoff.
+[ 106.81 -  108.78] S01   It's being modified by the administrator.
+[ 110.39 -  110.91] S01   Okay.
+[ 111.98 -  113.14] S01   Let's do it read only.
+[ 116.62 -  121.82] S01   Well, I don't know if you've noticed, but uh, we're working for Real Reaction.
+[ 122.22 -  124.68] S01   Uh, it's a company in electronics.
+[ 125.24 -  134.34] S01   We put fashion in electronics, uh, we make it work, uh, we put a lot of effort in design and in the product itself.
+[ 134.72 -  138.54] S01   I'm Bart Beuth, I'm the project manager, so I'll direct you through the project.
+[ 140.58 -  141.76] S01   This is our agenda.
+[ 143.36 -  147.71] S01   Uh, we have our opening, acquaintance, tool training, project plan discussion, closing.
+[ 149.62 -  155.31] S01   Uh, maybe I can sit down, then I can take some notes, or...
+[ 157.52 -  158.14] S01   Let's see.
+[ 161.27 -  163.31] S01   Maybe you can take the minutes, once in a while?
+[ 163.68 -  164.04] S03   Sure.
+[ 164.37 -  170.31] S01   I don't know, it's not a lot of work, but just, uh, if you hear something, uh, you can write down, just write it down.
+[ 171.31 -  173.71] S01   Uh, as you can see, uh, it's the opening.
+[ 174.02 -  178.14] S01   Acquaintance tools already, no, acquaintance is a point we've done a bit.
+[ 179.12 -  182.31] S01   Um, have you all seen the corporate website already?
+[ 182.38 -  182.71] S04   Yep.
+[ 182.66 -  182.95] S05   Yep.
+[ 183.08 -  183.45] S01   Yeah.
+[ 183.15 -  183.56] S04   This is it.
+[ 184.21 -  186.22] S01   Have you seen any flaws in it?
+[ 186.96 -  188.05] S01   I think I found one.
+[ 189.44 -  189.78] S01   No?
+[ 190.84 -  192.65] S04   I can't say I paid much attention to it, but.
+[ 193.39 -  193.94] S01   I can.
+[ 195.94 -  197.38] S01   See if it works this way.
+[ 197.44 -  199.06] S01   No, it doesn't work here.
+[ 200.51 -  200.92] S01   Okay.
+[ 201.96 -  202.66] S01   No problem.
+[ 203.28 -  211.69] S01   But, um, on the corporate information side, there's, uh, there was Real Remote instead of Real Reaction.
+[ 212.11 -  212.68] S04   Oh, yeah.
+[ 212.72 -  216.78] S01   Real Remote is not really the company we're, we are, but it's just a little.
+[ 217.62 -  218.11] S01   Beautiful.
+[ 219.24 -  222.08] S01   Um, okay, what are we going to do?
+[ 223.28 -  226.62] S01   Uh, our project aim is, as you can see, a new remote control.
+[ 227.22 -  230.38] S01   It has to be original, trendy, and user-friendly.
+[ 231.08 -  237.32] S01   So, these are, uh, the points why, uh, we also hired you.
+[ 238.04 -  245.28] S01   We've got the marketing expert for, uh, the trendy and user-friendly look.
+[ 246.23 -  252.11] S01   And the industrial designer, uh, that's also user-friendly and a bit original.
+[ 253.34 -  256.13] S01   And we've got our user interface designer.
+[ 257.14 -  257.41] S05   Yep.
+[ 257.76 -  258.62] S01   It's also, uh.
+[ 260.32 -  262.05] S01   That's about the new remote control.
+[ 263.11 -  270.41] S01   Uh, project method um is uh, there are three phases we're going through.
+[ 270.84 -  274.71] S01   First is functional dis- uh, design, individual work meetings.
+[ 275.58 -  279.98] S01   After the functional design, then the conceptual design and the detailed design.
+[ 281.28 -  285.94] S01   I had some role indications on here.
+[ 288.14 -  290.74] S01   But I think you know it already by yourself.
+[ 291.71 -  300.11] S01   The industrial designer is going to work on the working design, uh, components design and a bit of the look and feel design.
+[ 301.21 -  309.78] S01   Uh, the user interface designer is going to do the technical function design, user interface concept and user interface design.
+[ 310.96 -  320.56] S01   And the marketing expert is doing a little bit of user requirement specification, trend watching and project uh, product ev- evaluation.
+[ 321.84 -  323.51] S01   So that's a bit what you're going to do.
+[ 324.64 -  328.11] S01   But that will be all worked out in uh, other meetings.
+[ 332.11 -  334.24] S01   Then we've got our first tool training.
+[ 335.18 -  341.94] S01   We're going to work with a lot of high-tech tools here, so it's uh, it's handy if we have a little bit of training first.
+[ 342.58 -  347.34] S01   As you can see, we've got the smartboards here and here and the whiteboards.
+[ 348.65 -  354.82] S01   Um, in the whiteboard here, there's a little toolbar on this side.
+[ 355.75 -  360.51] S01   Here are some functions you can save, uh, these functions we don't have anything to do with.
+[ 360.68 -  364.94] S01   Only undo, you can undo a little, uh, piece of drawing.
+[ 365.52 -  368.01] S01   A blank new document for each person.
+[ 368.88 -  373.18] S01   Uh, select a pen, razor, capture, we don't have to do anything with.
+[ 374.18 -  377.31] S01   Uh, then we've got our pen.
+[ 378.62 -  382.67] S01   This pen, it's really funny because you can draw with it on this page.
+[ 383.42 -  388.67] S01   Um, in the, I think it is format.
+[ 389.24 -  392.22] S01   You can also select the current color and the line width.
+[ 392.98 -  395.75] S01   But then first you have to select the pen function.
+[ 396.65 -  400.91] S01   But we're going to work with it in a minute, so, okay.
+[ 402.56 -  408.77] S01   Uh, that's very simple and it's easy to, uh, draw your findings and drawings on there.
+[ 409.94 -  414.51] S01   Uh, then, a short thing about documents.
+[ 415.08 -  419.31] S01   We've got our shared folder, uh, project, project, what was it?
+[ 419.34 -  422.05] S01   Project documents, I think.
+[ 422.72 -  427.71] S01   But all, you all found that already because there were a lot of documents in it already, so that will be okay.
+[ 428.84 -  432.41] S01   And these are available on the smartboards as well.
+[ 432.78 -  436.79] S01   So if you have a document you wanna show, just open it from the folder.
+[ 439.38 -  446.74] S01   Here's the simple toolbar, that's what I just said, it's save, print, move back or forward one page.
+[ 447.48 -  449.51] S01   You can switch between the different drawings.
+[ 452.62 -  454.88] S01   And then we're going to try out the whiteboard.
+[ 456.69 -  465.32] S01   So, as you can see, we're go- going to draw an animal, just to, uh, yeah, just to get a bit familiar with it.
+[ 467.28 -  469.18] S01   Hmm, mouse wasn't running away.
+[ 471.28 -  474.32] S01   Is everybody, is anybody playing with the mouse? No, okay.
+[ 475.17 -  477.22] S01   But we're going to, uh, draw an animal.
+[ 478.24 -  482.76] S01   And, uh, just sum up, uh, a few of its favorite characteristics.
+[ 483.58 -  491.64] S01   Um, the only thing we have to, uh, look after is that we use different colors and different line width.
+[ 492.06 -  495.54] S01   Uh, this, I can start from now.
+[ 496.04 -  496.64] S01   I will.
+[ 497.82 -  503.18] S01   You can use this pen by holding it like, uh, like a little child, because if you hold it like this,
+[ 503.71 -  508.04] S01   the sensors will get blocked and then the drawing won't get good.
+[ 509.25 -  518.04] S01   Another thing is you have to be, uh, a bit slow, because if you're going to draw it like really fast, then the pen won't hold up.
+[ 518.91 -  520.51] S01   So, we choose format.
+[ 521.18 -  527.24] S01   Current color, uh, I think gray is appropriate.
+[ 528.93 -  533.22] S01   Then the line width, I think seven will be nice.
+[ 534.96 -  537.38] S01   Now you will see my drawing capabilities.
+[ 538.61 -  539.85] S01   These are not very much, but.
+[ 543.58 -  545.78] S01   Uh, see here you have to do it real slow.
+[ 554.28 -  554.81] S01   How was it?
+[ 569.78 -  570.24] S04   Shark.
+[ 571.07 -  577.71] S01   Ah, I was trying to draw a dolphin, but I think his nose has to be a little bit, but it's close.
+[ 577.58 -  578.91] S04   I was thinking about a swordfish.
+[ 579.58 -  583.28] S01   Sword, yeah, it's a bit of a swordfish. Yeah, he's got an eye.
+[ 583.94 -  584.24] S04   Alright.
+[ 584.88 -  585.21] S01   Well.
+[ 586.51 -  588.71] S01   Now we've got another function, we've got the eraser.
+[ 590.56 -  595.71] S01   And then you can undo this easily.
+[ 596.78 -  597.58] S01   Alright, it's okay.
+[ 598.75 -  603.24] S01   And I've got to write down a few of his characteristics.
+[ 604.18 -  605.08] S01   Uh.
+[ 606.39 -  606.93] S01   It's.
+[ 612.34 -  613.99] S01   He's got no text tool, no.
+[ 629.43 -  633.62] S01   Okay, this is typically a undo action, I think.
+[ 633.88 -  634.25] S03   Yeah.
+[ 636.73 -  637.11] S01   Pen.
+[ 639.85 -  641.04] S01   Maybe I have to hold it a bit.
+[ 642.95 -  644.04] S01   Upside down.
+[ 645.12 -  650.14] S01   I think that's it, because if you wanna are going to do it like this, then it will be a stripe.
+[ 651.12 -  652.64] S01   I don't know, just trying.
+[ 658.34 -  660.68] S01   This is not my work, okay.
+[ 661.15 -  661.48] S03   Hmm.
+[ 661.78 -  662.88] S01   Maybe I have to just.
+[ 685.68 -  689.81] S01   I think it's w- it wants to draw another animal, I don't know.
+[ 691.71 -  692.88] S01   It lives for the fun.
+[ 694.96 -  695.24] S01   So
+[ 700.18 -  704.04] S01   It's my characteristic uh characteristic about the dolphin, it lives for the fun.
+[ 704.54 -  705.04] S04   Okay.
+[ 704.75 -  707.61] S01   So now I'm gonna hand over the pen
+[ 709.06 -  712.31] S01   on a new blank sheet to you, go ahead.
+[ 711.95 -  712.41] S04   Thank you.
+[ 714.32 -  714.68] S04   Okay.
+[ 721.23 -  722.42] S04   Can you use a different line width?
+[ 724.61 -  726.08] S04   And I'm gonna draw in black.
+[ 729.59 -  729.85] S04   There.
+[ 732.23 -  735.81] S04   Okay, I'm not much of an artist, but here we go.
+[ 743.52 -  747.96] S01   Maybe it's easier to draw with a smaller line width, I think.
+[ 748.17 -  748.43] S04   Hmm.
+[ 748.34 -  751.26] S01   Because this is going a lot better than I did.
+[ 767.01 -  767.46] S04   A sheet.
+[ 783.84 -  784.34] S03   Mm.
+[ 804.44 -  807.04] S03   Okay, this is my um hmm.
+[ 812.18 -  812.61] S03   Sheep.
+[ 818.21 -  818.81] S01   It's nice.
+[ 820.47 -  821.31] S03   With of course.
+[ 829.92 -  833.21] S03   Little blue dot they always get sprayed on their butts.
+[ 830.01 -  830.44] S01   Uh.
+[ 834.98 -  836.21] S01   It's a real Dutch sheep, yeah.
+[ 836.41 -  836.81] S03   Yeah.
+[ 836.91 -  838.74] S01   For recognition, yeah, I see.
+[ 843.01 -  844.84] S01   Uh maybe you can also write your name somewhere.
+[ 843.54 -  843.94] S03   Okay.
+[ 845.74 -  846.24] S01   Just uh.
+[ 846.44 -  846.94] S03   They are.
+[ 849.34 -  849.84] S03   Come on.
+[ 858.74 -  860.54] S03   You have to go really slow when you're writing.
+[ 861.58 -  861.94] S01   Yeah.
+[ 879.41 -  884.74] S04   They're brilliant animal animals, and that's just a little me thingy. So.
+[ 888.52 -  891.31] S04   Guess I'll pass the pen to our user interface designer.
+[ 889.55 -  890.14] S03   Okay.
+[ 890.86 -  898.34] S03   Uh I'm just gonna draw it ahead, but mm let's see.
+[ 915.15 -  915.54] S03   Uh.
+[ 925.84 -  926.08] S03   Yeah.
+[ 969.89 -  970.42] S01   Sweet.
+[ 971.48 -  971.74] S05   Yeah.
+[ 972.37 -  973.21] S05   You know what that is?
+[ 975.01 -  975.41] S01   Or who?
+[ 975.48 -  975.61] S05   Uh.
+[ 975.69 -  976.29] S01   Garfield.
+[ 976.48 -  977.08] S05   Garfield.
+[ 977.12 -  977.41] S03   Yeah.
+[ 977.26 -  977.58] S01   Yeah.
+[ 978.44 -  978.88] S03   Use that.
+[ 983.11 -  983.38] S03   Mm.
+[ 983.92 -  984.24] S03   Get.
+[ 986.46 -  986.76] S03   So.
+[ 986.83 -  987.24] S05   Uh.
+[ 990.14 -  990.48] S03   Yeah.
+[ 990.96 -  991.44] S03   That's enough.
+[ 993.01 -  994.96] S05   Um, use a blank or?
+[ 994.92 -  995.98] S01   Yeah, use the blank.
+[ 996.36 -  996.74] S03   Okay.
+[1009.33 - 1011.14] S03   Well, I was gonna draw a cat too, so.
+[1014.46 - 1015.56] S03   I'll just try something else.
+[1017.48 - 1017.74] S05   Yeah.
+[1018.14 - 1020.51] S03   Something different than Garfield.
+[1039.81 - 1041.05] S03   Mine is a bit more skinny.
+[1041.08 - 1041.55] S01   Yeah.
+[1041.57 - 1041.94] S02   Yeah.
+[1041.96 - 1042.61] S01   Skinny cat.
+[1044.36 - 1044.98] S03   But uh.
+[1045.62 - 1047.04] S04   But the most interesting too.
+[1048.45 - 1050.62] S01   Is it your cat, or did you find him on the street?
+[1056.87 - 1057.24] S03   Well.
+[1058.54 - 1060.98] S03   It's supposed to be a cat. I like cats because uh.
+[1064.03 - 1064.66] S03   They are uh.
+[1067.47 - 1068.18] S03   Independent.
+[1080.73 - 1081.11] S03   So.
+[1081.54 - 1081.92] S01   Okay.
+[1083.64 - 1087.91] S01   That's pretty clear. So, everybody knows how to work with the whiteboard now?
+[1088.15 - 1094.01] S01   So, if you have any ideas, or if you wanna draw anything on the whiteboard, just ask and go ahead.
+[1095.06 - 1096.48] S01   It's pretty uh, easy.
+[1100.82 - 1101.18] S01   Okay.
+[1101.71 - 1102.08] S01   Let's see.
+[1103.83 - 1105.11] S01   A haunted whiteboard.
+[1106.73 - 1109.48] S01   So, we've got the tool uh introduction.
+[1109.85 - 1113.88] S01   We move along to the project finance.
+[1115.04 - 1125.31] S01   Um, as you can see, we, um, for a remote control, a selling price is, uh, twenty five euros, our selling price.
+[1126.41 - 1133.62] S01   Uh, our profit aim is fifty million euros, uh, that's the least we have to get from our remote controls.
+[1134.04 - 1139.58] S01   So we have to work together to reach our aims. Uh, we can do it international.
+[1139.98 - 1146.64] S01   So we have to focus on different kind of users, different kind of cultures, and different kind of trends as well.
+[1147.12 - 1151.29] S01   Um, but that's all in the later stadium.
+[1152.28 - 1158.64] S01   Our production cost, um, can be maximal twelve and a half euros.
+[1159.28 - 1169.68] S01   So that's also a point we have to keep in mind, that we won't make remote controls with small televisions inside and stuff like that, it won't work.
+[1170.54 - 1177.08] S01   So just try to remember these points. Selling price twenty five, profit aims fifty million.
+[1177.27 - 1183.04] S01   Um, but more important is the in- international market we're trying to focus on.
+[1183.86 - 1187.51] S01   And production cost, uh, maximum twelve and a half euros.
+[1189.42 - 1196.81] S01   So that leads us to our little discussion. We've got about five or ten minutes left for discussion.
+[1197.75 - 1201.93] S01   So, I'm gonna sit down and think, it's easier.
+[1204.36 - 1205.32] S01   I've got a message.
+[1206.23 - 1208.78] S01   Five minutes, okay, that's uh good timing.
+[1209.95 - 1214.18] S02   So just on a side note, why is it my laptop is only giving me a black screen?
+[1214.46 - 1214.72] S01   Hmm?
+[1215.13 - 1217.44] S01   Uh maybe you have to say the magic word.
+[1218.51 - 1219.94] S02   Yeah, right.
+[1220.98 - 1222.04] S01   Does it do anything?
+[1222.65 - 1222.96] S02   No.
+[1223.35 - 1225.54] S01   Maybe you have to just clap it down.
+[1227.82 - 1229.16] S01   Hmm, back up again?
+[1233.85 - 1234.81] S01   In the slideshow.
+[1235.61 - 1235.92] S01   Hmm.
+[1236.04 - 1236.64] S02   It's off now.
+[1237.26 - 1240.48] S01   It's off, I have to put it back on, yeah, it'll be okay, I think.
+[1240.48 - 1241.61] S02   Well, it was on, but.
+[1243.59 - 1245.44] S01   Well, it's those laptops.
+[1246.98 - 1247.81] S02   Oh, there we are.
+[1248.33 - 1256.58] S01   Nice, okay, but some, does everybody has um experiences with uh remote controls?
+[1256.59 - 1261.61] S01   And I mean not the ordinary remote controls, but also a little bit different ones.
+[1261.92 - 1262.28] S02   Mm.
+[1262.34 - 1264.21] S01   Like you can use for other.
+[1264.24 - 1264.78] S02   No really.
+[1265.48 - 1265.88] S01   No?
+[1265.98 - 1266.25] S02   Hmm.
+[1267.12 - 1267.45] S01   You?
+[1267.45 - 1279.14] S02   Well, we kinda brought TV at home and a DVD player, so we got like a lot of remote controls, one for the TV, one for the video recorder, one for the DVD player.
+[1267.71 - 1268.46] S04   No, me neither.
+[1279.22 - 1279.56] S01   Yeah.
+[1280.22 - 1284.42] S04   And I think it's, it would be best to just make one remote control that can operate them all.
+[1284.62 - 1292.74] S01   Yeah, yeah, I've, I've got one at home and you can, uh, program, I think, eight different devices in it.
+[1286.09 - 1286.51] S04   Yeah.
+[1292.98 - 1296.06] S01   And you can use it for your television, anything else.
+[1293.34 - 1293.84] S04   Okay.
+[1294.68 - 1295.34] S04   Okay, yeah.
+[1296.46 - 1302.64] S01   And it also operates on infrared, so you have to got a little device inside your room.
+[1303.16 - 1307.56] S01   And then you can operate it from the third or th- or second floor.
+[1308.02 - 1308.54] S04   Oh, really?
+[1308.64 - 1313.62] S01   So that's pretty handy when you have a video recorder or DVD player downstairs.
+[1313.74 - 1316.24] S01   And you've got a link to your TV on the second floor.
+[1316.68 - 1317.04] S04   Yeah.
+[1317.08 - 1320.54] S01   So that's a pretty handy, uh, thing.
+[1321.76 - 1330.86] S01   Um, but only the, I think the, if you can put different kind of devices in one remote control.
+[1331.76 - 1334.82] S01   It makes it a lot easier as well. That's, uh.
+[1334.04 - 1334.54] S04   Yeah.
+[1335.02 - 1335.52] S03   Hmm.
+[1336.38 - 1337.62] S01   That's good to remember.
+[1337.68 - 1339.74] S04   So I think you can take minutes again.
+[1339.84 - 1341.64] S01   Yeah, it's nice, thank you.
+[1341.66 - 1342.42] S04   It's your job.
+[1342.44 - 1344.88] S01   So we, we want different functions.
+[1346.02 - 1346.52] S04   Yeah.
+[1346.70 - 1353.24] S01   Uh, and we can maybe see if we can do something with infrared.
+[1354.12 - 1360.22] S01   But I don't know if that will exceed the production cost, so that, uh, that's something we have to find out, I think.
+[1360.42 - 1363.74] S04   Yeah, but that would be really good, if we could do that.
+[1365.78 - 1368.92] S01   And other functions for a remote control.
+[1370.32 - 1372.28] S01   Maybe we can make it uh.
+[1370.98 - 1372.24] S04   Um.
+[1374.12 - 1375.42] S04   I think it has to be shockproof.
+[1375.92 - 1376.32] S05   Sure.
+[1376.44 - 1376.94] S04   Because.
+[1377.14 - 1378.08] S01   Shockproof.
+[1378.31 - 1380.52] S04   My remote control tends to fall a lot.
+[1379.71 - 1380.84] S05   Waterproof or uh.
+[1381.74 - 1382.24] S04   So.
+[1382.11 - 1384.94] S05   Hey, never know. No, I g- I b- I mean uh.
+[1382.42 - 1382.84] S01   Sure.
+[1386.76 - 1387.64] S01   Waterproof.
+[1389.66 - 1393.72] S01   Okay, so these are um a few things we can think of.
+[1394.81 - 1400.34] S01   Um, I will put the minutes from this meeting uh in our project folder.
+[1401.22 - 1401.54] S05   Okay.
+[1401.41 - 1407.68] S04   Yeah, one other little thing. I thought it might be handy to put a battery status display on it.
+[1408.64 - 1409.44] S04   So you can see.
+[1408.68 - 1410.42] S01   Battery status.
+[1410.28 - 1410.74] S05   Okay.
+[1410.72 - 1412.14] S04   How much is left in the battery.
+[1414.18 - 1418.02] S04   But they'll also really drag up the production costs, so.
+[1418.55 - 1418.98] S01   Yeah.
+[1418.64 - 1419.94] S04   We'll have to see about that too.
+[1420.21 - 1420.62] S05   Hmm.
+[1421.47 - 1421.84] S01   Yeah.
+[1422.05 - 1424.42] S04   But maybe just a little lead. I don't know.
+[1425.53 - 1427.92] S01   That's an idea as well. Other ideas?
+[1429.16 - 1429.94] S01   Quick ideas?
+[1430.31 - 1432.54] S05   Nope. They were all mentioned, so.
+[1432.44 - 1437.92] S01   Okay. Any questions about this uh presentation? Kickoff presentation?
+[1438.35 - 1438.94] S04   Um.
+[1440.68 - 1442.14] S04   Nope, don't think so.
+[1442.41 - 1442.71] S01   No.
+[1442.84 - 1443.11] S03   Hmm.
+[1443.73 - 1447.88] S01   Okay, then I'll put the minutes from this meeting in the project folder.
+[1449.28 - 1450.48] S01   And then we can all work.
+[1451.88 - 1453.06] S01   Finish meeting now.
+[1453.61 - 1454.04] S03   Okay.
+[1454.04 - 1454.36] S01   Okay.
+[1455.11 - 1456.58] S01   And we can all work uh.
+[1457.68 - 1459.18] S01   On our own projects.
+[1468.14 - 1473.32] S01   Okay, then I'll meet you in about a half an hour, I think.
+[1471.98 - 1472.54] S03   Okay.
+[1473.98 - 1474.41] S01   Okay.
+[1474.21 - 1474.54] S03   Okay.
+[1474.54 - 1475.12] S01   So, good luck.
+[1475.38 - 1475.61] S03   Yep.
+[1475.71 - 1475.94] S01   Yep.

@@ -2,7 +2,7 @@
 
 One row per change, numbers as measured on the Samsung S23+ (SM8550) unless noted. Keep adding rows; this is the
 source for the final write-up (`docs/linkedin_story.md`). "Same output" means the transcript text is identical.
-References for speaker attribution are full-context model output, not human labels (human-labeled eval pending).
+Long-audio speaker-attribution rows use full-context model output as the reference; the meeting section uses human labels.
 
 ## C++ engine (our runtime)
 
@@ -46,6 +46,16 @@ References for speaker attribution are full-context model output, not human labe
 
 Normalized scores (numerals, glosses, Whisper EN normalizer; raw in the doc). Gemma used its shipped default sampler.
 
+## Multi-speaker meetings vs human labels (C++ engine, whole meetings on the phone)
+
+| date | set | metric | result | how measured | evidence |
+| --- | --- | --- | --- | --- | --- |
+| 2026-12-03 | AMI en, 4 meetings, 92 min | DER (missed / false alarm / confusion) | **24.8%** (missed is nearly all of it; confusion 0.4-3.2% per meeting) | pyannote.metrics, ±0.25 s collar, overlap scored | `docs/diarization_results.md` |
+| 2026-12-03 | AMI en | cpWER / WER ignoring speakers | **24.2% / 23.2%** | min-permutation over speakers | `s23/diar/summary.jsonl` |
+| 2026-12-03 | AMI en | RTF / peak RAM | 0.54-0.81 (thermal) / ~2.1 GB | engine e2e | `s23/diar/ami_*.log` |
+| 2026-12-03 | AMI en | found: windows that stop mid-segment | 7 of 26 windows in EN2002a, 5.5% of audio untranscribed (fix: re-decode from last timestamp) | `diar_analyze.py` | `s23/diar/ami_analysis.txt` |
+
 ## Pending rows
 - v2 inside Gallery (TTFT on the same kind of clip as v1's 13.8 s).
-- Multi-speaker accuracy with human labels (AISHELL-4 / AMI): diarization error, speaker-attributed CER/WER.
+- AISHELL-4 (zh) human-labeled meetings: running on the phone.
+- Early-stop fix (re-decode from last timestamp): before/after on EN2002a.
