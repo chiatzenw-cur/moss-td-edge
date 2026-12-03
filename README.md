@@ -6,20 +6,26 @@ built on [MOSS-Transcribe-Diarize](https://huggingface.co/OpenMOSS-Team/MOSS-Tra
 
 > Status: **Fully on-device on a Galaxy S23+:** WAV -> native front end -> speculative decoding (DFlash2) -> speaker-labelled transcript, with windowing + cross-window speaker linking for long meetings. Also packaged as a stock `.litertlm` that runs in Google AI Edge Gallery. Results below.
 
+**Technical report (PDF):** [docs/report/MOSS-TD-Edge_report.pdf](docs/report/MOSS-TD-Edge_report.pdf): optimization log, accuracy, negative results, full metrics ledger.
+
+<p align="center"><img src="docs/media/moss_v2_gallery_meeting.png" width="360" alt="MOSS-TD Edge v2 in the AI Edge Gallery app: five speakers separated, with timestamps, on a 26 s meeting clip"></p>
+<p align="center"><sub>The stock AI Edge Gallery app (Audio Scribe) on the S23+: a 26 s AISHELL-4 meeting cut, five speakers separated, 1.5-1.7 GB RAM.
+<a href="docs/media/moss_v2_gallery_meeting.mp4">Screen recording</a>.</sub></p>
+
 ## Layout
 
 ```
-runtime/      native pipeline (audio front end, encoder, decoder, kv_cache, speaker_tracker)
-android/      app + JNI
-conversion/   export / quantize / verify
-benchmarks/   run_bench, evaluate, results/
+runtime/      C++ engine (runtime/engine/moss_td_engine.cc) and native front end (runtime/frontend/)
+conversion/   graph export, .litertlm builder (conversion/litertlm/), speculative-decoding export (conversion/spec/)
+benchmarks/   phone scripts, evaluation (benchmarks/eval/), raw results and logs (benchmarks/results/)
 scripts/      download_models.sh, setup_wsl_env.sh, run_host_baseline.sh
-docs/         upstreams.md (pinned sources + what already exists)
+demo/         results page (demo/results_page/)
+docs/         design notes, results write-ups, report/, upstreams.md (pinned sources)
 third_party/  upstream clones (git-ignored)
 models/       weights (git-ignored, see scripts/download_models.sh)
 ```
 
-## Phase 0 quickstart (Windows + WSL2 Ubuntu 24.04)
+## Host quickstart (Windows + WSL2 Ubuntu 24.04)
 
 ```bash
 # in WSL, from /mnt/e/MOSS-TD-EDGE
@@ -41,7 +47,7 @@ bash scripts/run_host_baseline.sh $S/golden_zh_5min.wav zh5min
 | Speculative decoding (DFlash2), lossless | decode 8.8 -> **18.6 tok/s**, token-identical | [docs/spec_decode_results.md](docs/spec_decode_results.md) |
 | 90 s, 3-speaker clip, end to end | RTF **0.38** (34 s) | same |
 | Meetings, end to end | 0.54-0.84x real time, ~2.1 GB peak | [docs/diarization_results.md](docs/diarization_results.md) |
-| Runs in the unmodified Google AI Edge Gallery app | yes (`.litertlm`, Audio Scribe) | [docs/litertlm_design.md](docs/litertlm_design.md) |
+| Runs in the unmodified Google AI Edge Gallery app | yes (`.litertlm`, Audio Scribe): 26 s 5-speaker clip, all speakers separated, first token 8.1 s, **1.69 GB** RAM. Gemma-4-E4B on the same clip: 4.06 GB, app killed by Android for low memory | [gallery/README.md](benchmarks/results/s23/litertlm/gallery/README.md) |
 
 Every number, before and after each change: [benchmarks/results/ledger.md](benchmarks/results/ledger.md).
 

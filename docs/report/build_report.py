@@ -590,7 +590,7 @@ AMI (CC BY 4.0), AISHELL-4 (CC BY-SA 4.0). Gemma models were used only as benchm
     a(f"""<section class=sec>
 <div class=kicker>Appendix A</div>
 <h2>LinkedIn post (final text)</h2>
-<p class=mute small>Placeholders for the repository and results-page links are filled at posting time.</p>
+<p class=mute small>Repository: github.com/chiatzenw-cur/moss-td-edge. The results-page link is filled at posting time.</p>
 <div class=post>{post_html()}</div>
 </section>""")
     a(f"""<section class=sec>
